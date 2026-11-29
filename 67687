@@ -1,3 +1,32 @@
+
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "dahl": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Dahl",
+      "options": {
+        "baseURL": "https://inference.dahl.global/v1",
+        "apiKey": "{env:DAHL_API_KEY}"
+      },
+      "models": {
+        "MiniMaxAI/MiniMax-M2.7": {
+          "name": "MiniMax M2.7"
+        }
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
 https://github.com/rwarx/opencode-computer-use?utm_source=chatgpt.com
 
 https://github.com/JyotirmoyLaha/MyRobloxGame?utm_source=chatgpt.com
