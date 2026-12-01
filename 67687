@@ -1,22 +1,222 @@
+TASK: EXPLORE FANTASY MINE — COMPLETE VISUAL COLOR & LIGHTING ENHANCEMENT
 
-{
-  "$schema": "https://opencode.ai/config.json",
-  "provider": {
-    "dahl": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "Dahl",
-      "options": {
-        "baseURL": "https://inference.dahl.global/v1",
-        "apiKey": "{env:DAHL_API_KEY}"
-      },
-      "models": {
-        "MiniMaxAI/MiniMax-M2.7": {
-          "name": "MiniMax M2.7"
-        }
-      }
-    }
-  }
-}
+1. MISSION
+
+Perform a complete visual audit and improvement of the existing Roblox game Explore Fantasy Mine.
+
+The entire game currently looks washed out, dull and insufficiently saturated.
+
+Your mission is to transform its visual presentation into a polished, vibrant, colorful fantasy game through professional lighting configuration, color grading, material adjustments and atmosphere improvements.
+
+Target visual direction: Vibrant Fantasy Adventure.
+
+The result should feel colorful, magical, rich and visually appealing without becoming oversaturated, neon-like or childish.
+
+IMPORTANT: This is an existing PUBLISHED game. Preserve the current game and all existing gameplay systems.
+
+2. STRICT RESTRICTIONS
+
+- DO NOT rebuild the map.
+- DO NOT change the map layout.
+- DO NOT replace the central hub.
+- DO NOT move player plots, shops, mine entrances or roads.
+- DO NOT delete existing assets.
+- DO NOT introduce new Toolbox assets.
+- DO NOT generate new models or textures.
+- DO NOT modify gameplay logic.
+- DO NOT modify inventory, vehicles, mining, economy or DataStores.
+- DO NOT create duplicate Lighting effects.
+- DO NOT blindly overwrite existing Lighting configuration.
+- Preserve all existing scripts and functionality.
+
+Only modify visual settings that are necessary for the task.
+
+3. PHASE 1 — COMPLETE VISUAL AUDIT
+
+Before making changes, inspect:
+
+1. Lighting service configuration.
+2. Existing ColorCorrectionEffect instances.
+3. BloomEffect, SunRaysEffect and Atmosphere.
+4. Ambient and OutdoorAmbient.
+5. ClockTime and GeographicLatitude.
+6. EnvironmentDiffuseScale and EnvironmentSpecularScale.
+7. Technology and GlobalShadows.
+8. Terrain material colors.
+9. Existing BasePart and MeshPart colors.
+10. Material properties and transparency.
+11. Existing lights and their brightness/range.
+12. Color conflicts between different visual systems.
+
+Identify the actual causes of the washed-out appearance.
+
+Check whether existing scripts dynamically modify Lighting. Avoid conflicts with them.
+
+Create a backup of every configuration you intend to modify.
+
+4. PHASE 2 — GLOBAL COLOR GRADING
+
+Implement one centralized and non-duplicated color grading system.
+
+Suggested starting configuration:
+
+ColorCorrectionEffect:
+
+- Brightness: 0.03
+- Contrast: 0.18
+- Saturation: 0.30
+- TintColor: RGB(255, 250, 245)
+
+BloomEffect:
+
+- Intensity: 0.25
+- Size: 24
+- Threshold: 1.2
+
+These are initial values, not mandatory final values. Test and adjust according to actual game visuals.
+
+Requirements:
+
+- Richer and more natural colors.
+- Better separation between foreground and background.
+- Clearer visual definition.
+- More vibrant vegetation and environmental objects.
+- More expressive mineral and crystal colors.
+- No excessive brightness.
+- No clipping of highlights.
+- No artificial color cast.
+- No excessive bloom.
+
+Use existing effects whenever possible instead of creating duplicates.
+
+5. PHASE 3 — LIGHTING IMPROVEMENT
+
+Inspect the current lighting and select the most suitable configuration.
+
+Priorities:
+
+- Consistent illumination.
+- More attractive ambient lighting.
+- Balanced shadows.
+- Natural color reproduction.
+- Better visibility in both bright and dark areas.
+- Preserve the intended fantasy atmosphere.
+
+Do not blindly switch to Future if it creates performance or visual problems.
+
+The game must remain suitable for low-end PCs and mobile devices.
+
+6. PHASE 4 — MATERIAL AND COLOR AUDIT
+
+Identify objects that look gray, muddy, faded or excessively dark.
+
+Inspect:
+
+- Terrain.
+- Buildings.
+- Roads.
+- Vegetation.
+- Decorative objects.
+- Mining equipment.
+- Ores.
+- Crystals.
+- Treasure objects.
+- Hub decorations.
+- Personal plots.
+
+Only adjust existing object colors where there is a clear visual problem.
+
+Preserve the original art direction and material identity.
+
+Do not turn every object into a highly saturated object.
+
+7. PHASE 5 — VISUAL STYLE
+
+Establish the following overall visual direction:
+
+Vibrant Fantasy:
+
+- Rich natural colors.
+- Warm sunlight.
+- Soft atmospheric depth.
+- Clear material separation.
+- Colorful environmental details.
+- Pleasant contrast.
+- Subtle magical lighting.
+- Distinctive crystal and mineral colors.
+
+Avoid:
+
+- Neon colors.
+- Acid green.
+- Excessive purple tint.
+- Overexposed surfaces.
+- Excessive bloom.
+- Plastic-looking materials.
+- Flat low-contrast lighting.
+- Excessive fog.
+- Washed-out colors.
+
+8. PHASE 6 — PERFORMANCE
+
+Check performance impact.
+
+Requirements:
+
+- Avoid unnecessary additional lights.
+- Avoid excessive post-processing.
+- Preserve mobile compatibility.
+- Avoid expensive visual effects.
+- Avoid increasing rendering complexity without justification.
+
+9. PHASE 7 — TESTING
+
+Use Roblox Studio and available MCP tools.
+
+Inspect the actual game environment.
+
+Test:
+
+1. Central fantasy hub.
+2. All six personal plots.
+3. Vehicle selection area.
+4. Mine entrance.
+5. Main mining areas.
+6. Existing forge and crafting area.
+7. Shops and decorative areas.
+
+Check different camera angles and lighting conditions.
+
+Do not declare the task complete based only on changing numerical properties.
+
+If visual inspection reveals excessive saturation, clipping or poor contrast, correct it.
+
+10. FINAL DELIVERABLES
+
+Provide:
+
+1. Initial visual audit.
+2. Identified causes of washed-out colors.
+3. Exact changes made.
+4. Final Lighting configuration.
+5. List of modified objects and scripts.
+6. Performance considerations.
+7. Testing results.
+8. Backup and rollback instructions.
+
+11. EXECUTION RULE
+
+Work autonomously.
+
+Do not stop after the audit.
+Do not provide only recommendations.
+Do not ask me to manually change settings.
+
+Inspect, implement, test and refine the actual existing project.
+
+Do not touch unrelated gameplay systems.
+
+The final result must be a visibly improved, polished and colorful Explore Fantasy Mine while preserving its existing content and functionality.
 
 
 
