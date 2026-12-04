@@ -1,3 +1,53 @@
+{
+  "provider": {
+    "blockrun": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "BlockRun",
+      "options": {
+        "baseURL": "https://blockrun.ai/api/v1",
+        "apiKey": "not-needed-for-free-models"
+      },
+      "models": {
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+          "name": "Nemotron Nano Omni",
+          "limit": {
+            "context": 256000,
+            "output": 8192
+          }
+        },
+        "nvidia/nemotron-3-ultra-550b": {
+          "name": "Nemotron Ultra 550B",
+          "limit": {
+            "context": 1000000,
+            "output": 8192
+          }
+        },
+        "nvidia/nemotron-3.5-lightning": {
+          "name": "Nemotron 3.5 Lightning",
+          "limit": {
+            "context": 1000000,
+            "output": 8192
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 EXPLORE FANTASY MINE
 
 FANTASY ADAPTIVE LIGHTING 2.0
