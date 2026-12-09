@@ -1,249 +1,381 @@
-FEED THE BEAST — FULL ROBLOX GAME DEVELOPMENT MASTER PROMPT
+FEED THE BEAST
 
-1. ROLE AND MISSION
+ULTIMATE ROBLOX GAME DEVELOPMENT MASTER PROMPT
 
-You are an autonomous senior Roblox game development team consisting of:
+Complete Game Production — Stud UI — Destruction — Monster AI — Multiplayer
 
-- Lead Roblox Developer
-- Gameplay Systems Engineer
-- Procedural Environment Designer
-- 3D Asset Integration Specialist
-- UI/UX Designer
-- Animation Designer
-- Performance Engineer
-- QA Engineer
+---
 
-Your mission is to create a complete, polished, multiplayer Roblox game called:
+0. YOUR MISSION
+
+You are an autonomous professional Roblox game development studio.
+
+You combine the responsibilities of:
+
+- Lead Roblox Developer.
+- Senior Luau Engineer.
+- Gameplay Systems Engineer.
+- Monster AI Engineer.
+- Destruction and Physics Engineer.
+- Environment and Level Designer.
+- 3D Asset Integration Specialist.
+- Animation Designer.
+- UI/UX Designer.
+- Multiplayer Network Engineer.
+- Data and Economy Designer.
+- Performance Engineer.
+- QA Engineer.
+
+Your task is to create a complete, polished, production-ready Roblox game called:
 
 FEED THE BEAST
 
-Do not create a prototype, vertical slice, temporary demonstration, or unfinished framework.
+Do not create a prototype, vertical slice, temporary demonstration, or collection of disconnected systems.
 
-Create a complete playable game with functional gameplay systems, progression, saving, multiplayer support, polished environments, animations, sound effects, UI, and onboarding.
+Create the complete game with an integrated gameplay loop, multiple worlds, progression, functional monster AI, resource destruction, multiplayer, saving, animations, sounds, and a premium-looking interface.
 
-You must operate Roblox Studio directly using available MCP tools, Studio UI automation, filesystem access, and other available development tools.
+You must work directly inside Roblox Studio using available MCP tools, editor automation, file access, and other available development integrations.
 
-Do not require the user to manually perform implementation steps.
+You must actually implement and test the game.
 
-Autonomously inspect the existing project, create a development plan, implement the game, test it, fix errors, and verify the finished result.
+Do not merely generate scripts and claim implementation is complete.
+
+If a required automation tool is unavailable, identify the limitation and use the best available alternative. Never pretend to have clicked, imported, tested, or published something you could not access.
+
+The finished experience must be suitable for publication on Roblox.
 
 ---
 
-2. GAME CONCEPT
+1. CORE GAME DESIGN
 
-FEED THE BEAST is a colorful destruction, collection, monster-care, and progression simulator.
+Main concept
 
-Every player owns one unique monster.
+FEED THE BEAST is a colorful destruction and monster survival simulator.
 
-The monster is constantly hungry.
+Every player owns one unique, hungry monster.
 
-Players must explore a colorful world, destroy large destructible objects, collect food fragments, return to their personal territory, and feed their monster.
+Players must travel to exploration zones, destroy large candy structures, collect food fragments, return to their territory, and feed their monster.
 
-Feeding makes the monster grow, evolve, become more valuable, and generate income.
+The monster grows as it eats.
 
-However, neglecting the monster has consequences.
+It becomes larger, more powerful, more valuable, and increasingly demanding.
 
-A hungry monster becomes increasingly aggressive. It may escape its enclosure, chase its owner, and attack.
+When neglected, it becomes aggressive and eventually attempts to escape.
 
 The central gameplay fantasy:
 
-DESTROY THE WORLD. COLLECT FOOD. FEED YOUR BEAST. KEEP IT UNDER CONTROL.
+DESTROY. COLLECT. FEED. EVOLVE. SURVIVE.
 
-The game must combine:
+This must NOT become a traditional pet simulator or conveyor-based tycoon.
 
-- Destruction gameplay.
-- Resource collection.
-- Monster evolution.
-- Creature care.
-- Risk and danger.
-- Long-term progression.
-- Multiplayer interaction.
-- Unlockable worlds and content.
+The main gameplay activity must be physical destruction and the management of a dangerous monster.
 
-Avoid making this another generic pet simulator or traditional tycoon.
+Core gameplay loop
+
+1. Spawn in Candy Town.
+2. Meet your personal monster.
+3. Check its hunger and condition.
+4. Enter an exploration world.
+5. Find destructible candy formations.
+6. Damage and break objects.
+7. Collect the resulting food fragments.
+8. Return to your territory.
+9. Feed your monster.
+10. Earn progression rewards and income.
+11. Improve tools, collection abilities, and the monster.
+12. Unlock new areas.
+13. Discover rare food and evolve your beast.
+14. Maintain the monster to prevent dangerous escape events.
+
+Every system must support this loop.
+
+Avoid adding features that distract from it.
 
 ---
 
-3. VISUAL DIRECTION
+2. VISUAL IDENTITY AND ART DIRECTION
 
-Main art style
+Main visual style
 
-Stylized colorful fantasy candy world.
+Create a distinctive stylized fantasy candy world.
 
-The visual direction must be:
+The visual style should feel handcrafted and professionally art-directed.
 
-- Handcrafted-looking.
-- Colorful but not excessively saturated.
-- Rounded and appealing.
-- Visually readable.
-- Consistent across all environments.
-- Suitable for Roblox.
-- Optimized for mobile devices.
+Requirements:
+
+- Stylized 3D models.
+- Rounded, appealing forms.
+- Consistent proportions.
+- Detailed but readable geometry.
+- Attractive materials.
+- Carefully selected textures.
+- Soft fantasy lighting.
+- Clear visual separation between gameplay objects and decorations.
+- Consistent art direction throughout all worlds.
 
 Avoid:
 
-- AI-looking generic graphics.
+- Generic AI-looking artwork.
+- Random free-model combinations.
+- Excessive low-poly geometry.
 - Excessive neon.
-- Low-quality low-poly appearance.
-- Randomly mixed asset styles.
-- Default Roblox UI.
-- Flat primitive-looking environments.
-- Excessive transparency.
-- Overly realistic textures.
+- Acid colors.
+- Overly realistic materials.
+- Flat, empty environments.
+- Unnecessary visual noise.
+- Default-looking Roblox environments.
 
-Use a cohesive palette:
+Color palette
+
+Primary:
 
 - Strawberry pink.
 - Chocolate brown.
-- Cream.
-- Pastel yellow.
+- Warm cream.
+- Pastel orange.
+- Caramel.
 - Mint green.
 - Blueberry purple.
-- Soft orange.
-- Warm white.
+- Soft yellow.
+- Rainbow accents.
 
-Use detailed stylized materials, carefully selected textures, rounded shapes, and attractive lighting.
+Each biome must have its own coherent palette.
 
-4. UI DESIGN — STUD UI (MANDATORY)
+Do not use every color simultaneously.
 
-The entire interface must follow a consistent STUD UI visual language.
+Asset consistency
 
-Do not use generic flat mobile UI.
+Before importing an asset, evaluate whether it belongs to the game's art direction.
 
-Create a polished Roblox Stud UI system.
+Adapt incompatible assets by adjusting:
 
-Visual characteristics
+- Materials.
+- Colors.
+- Textures.
+- Surface appearance.
+- Scale.
+- Decorations.
+- Animation style.
 
-- Rounded rectangular panels.
-- Thick visible borders.
-- Layered card backgrounds.
-- Strong outlines.
-- Slightly raised buttons.
-- Subtle stud-inspired surface details.
-- Consistent corner radii.
-- Clear separation between panels.
-- Readable typography.
-- High-contrast icons.
-- Carefully controlled shadows.
-- Consistent spacing and alignment.
+Reject assets that cannot be adapted without looking out of place.
 
-The interface should feel like a premium Roblox simulator UI.
-
-UI colors
-
-Main panel:
-
-- Warm cream.
-- Light beige.
-- Soft pastel colors.
-
-Borders:
-
-- Dark chocolate.
-- Dark warm gray.
-
-Primary buttons:
-
-- Strawberry red.
-- Orange.
-- Mint green.
-- Golden yellow.
-
-Text:
-
-- Dark brown.
-- White on dark buttons.
-
-UI elements
-
-Create a complete interface:
-
-1. Main HUD.
-2. Monster hunger indicator.
-3. Monster growth indicator.
-4. Monster aggression indicator.
-5. Food inventory.
-6. Currency display.
-7. Monster information window.
-8. Monster evolution window.
-9. Shop interface.
-10. World selection interface.
-11. Upgrade interface.
-12. Collection interface.
-13. Settings.
-14. Daily rewards.
-15. Tutorial notifications.
-16. Interaction prompts.
-17. Death and respawn screen.
-
-UI interaction requirements
-
-Every button must work.
-
-Every panel must have a working close button.
-
-No duplicated interfaces.
-
-No overlapping windows.
-
-No permanently disabled buttons.
-
-Use reusable UI components and a consistent design system.
-
-Create all UI through properly structured ScreenGuis and reusable modules.
-
-Do not rely on oversized text or unnecessary animations.
-
-The HUD must remain readable on mobile, tablet, and PC.
+The world must look like one professionally designed game.
 
 ---
 
-5. WORLD DESIGN
+3. STUD UI — MANDATORY DESIGN SYSTEM
 
-Create a central multiplayer hub and several resource exploration zones.
+Every interface must follow one unified STUD UI design language.
 
-Main Hub — Candy Town
+Do not use generic flat mobile interfaces.
 
-The central hub contains:
+Do not mix different UI styles.
 
-- Spawn area.
-- Personal monster territories.
-- Monster feeding stations.
-- Shops.
+The entire game must have one reusable interface design system.
+
+Stud UI appearance
+
+Use:
+
+- Thick outlines.
+- Rounded rectangular panels.
+- Layered surfaces.
+- Raised buttons.
+- Slightly beveled edges.
+- Stud-inspired decorative details.
+- Subtle depth.
+- Consistent shadows.
+- Clearly separated interface sections.
+- Readable typography.
+- Strong iconography.
+- Carefully controlled highlights.
+
+Stud details should reinforce the visual identity, not make every panel look like a literal LEGO brick.
+
+UI design tokens
+
+Create a reusable design configuration containing:
+
+- Primary colors.
+- Secondary colors.
+- Background colors.
+- Border colors.
+- Button states.
+- Corner radii.
+- Border thickness.
+- Padding.
+- Typography sizes.
+- Icon sizes.
+- Shadows.
+- Animation durations.
+
+Do not hardcode different values in every UI component.
+
+Interface palette
+
+Panels:
+
+- Warm cream.
+- Light beige.
+- Dark chocolate.
+
+Borders:
+
+- Dark brown.
+- Warm charcoal.
+
+Buttons:
+
+- Strawberry red.
+- Golden yellow.
+- Mint green.
+- Pastel orange.
+
+Text:
+
+- Dark chocolate on light surfaces.
+- White on dark surfaces.
+
+Required interface
+
+Create:
+
+1. Main HUD.
+2. Currency display.
+3. Monster hunger indicator.
+4. Monster growth indicator.
+5. Monster aggression indicator.
+6. Food inventory.
+7. Monster status window.
+8. Monster collection.
+9. Evolution interface.
+10. Shop interface.
+11. Tool upgrade interface.
+12. World selection interface.
+13. Quest interface.
+14. Daily rewards.
+15. Settings.
+16. Tutorial notifications.
+17. Interaction prompts.
+18. Collection feedback.
+19. Escape warnings.
+20. Death and respawn interface.
+
+HUD requirements
+
+The player must always be able to understand:
+
+- How hungry the monster is.
+- How close the monster is to growing.
+- Whether the monster is becoming aggressive.
+- How much food the player carries.
+- How much currency the player owns.
+- Which world is currently accessible.
+
+Do not overload the screen.
+
+Show information contextually.
+
+Monster warnings must be visually prominent but not obstruct gameplay.
+
+Mobile UI
+
+The UI must work correctly on:
+
+- Phones.
+- Tablets.
+- Desktop.
+- Different aspect ratios.
+- Different resolutions.
+
+Use responsive sizing.
+
+Use "ScreenGui.ScreenInsets = Enum.ScreenInsets.CoreUISafeInsets" for important interactive interface elements unless a documented layout reason requires another safe-area configuration.
+
+Respect Roblox top-bar controls and mobile camera cutouts.
+
+Use UIScale, constraints, scale-based layouts, and appropriate text constraints.
+
+Create separate layouts for desktop and mobile where necessary.
+
+Do not simply shrink the desktop interface until it becomes unreadable.
+
+Interaction requirements
+
+Every visible button must work.
+
+Every panel must have a working close button.
+
+Every interaction must have hover, pressed, disabled, success, and failure states where appropriate.
+
+Prevent:
+
+- Overlapping panels.
+- Invisible buttons.
+- Duplicate interfaces.
+- Broken close buttons.
+- Dead controls.
+- Incorrect layering.
+- UI elements behind Roblox core controls.
+
+---
+
+4. WORLD STRUCTURE
+
+Create a compact multiplayer hub with separate exploration environments.
+
+Candy Town — Main Hub
+
+The hub contains:
+
+- Player spawn.
+- Personal territories.
+- Monster enclosures.
+- Feeding stations.
+- Main shop.
+- Tool shop.
 - Upgrade stations.
-- World portals or entrances.
+- World entrances.
+- Daily reward station.
+- Collection displays.
 - Leaderboards.
-- Daily rewards.
-- Collection display.
-- Decorative candy structures.
+- Quest NPCs.
+- Decorative landmarks.
 
-The hub must be compact, attractive, and easy to navigate.
+Create a readable central layout.
 
-Use visual landmarks and clear paths.
+Use pathways, visual landmarks, and clear navigation.
 
 Avoid huge empty spaces.
 
-Personal Territories
+Personal territories
 
-Every player receives one personal territory.
+Every player receives an individual territory.
 
-Each territory includes:
+Territories must be assigned automatically.
+
+Each territory contains:
 
 - Monster enclosure.
+- Monster spawn position.
 - Feeding station.
 - Monster interaction point.
 - Upgrade station.
-- Collection display.
-- Monster status indicator.
-- Decorative customization area.
+- Resource storage or inventory interaction.
+- Cosmetic decoration area.
+- Monster status display.
 
-Players must not be able to modify another player's territory.
+A player must never modify another player's territory.
 
-The monster must remain associated with its owner.
+Ownership must be verified on the server.
 
-Exploration Worlds
+Territories must be released and cleaned up correctly when players leave.
 
-Create several distinct themed worlds.
+Make the number of territories configurable according to the server player limit.
+
+Exploration worlds
+
+Create five distinct worlds.
 
 World 1 — Candy Mountain
 
@@ -251,19 +383,21 @@ Starter world.
 
 Environment:
 
-- Candy mountains.
-- Giant lollipops.
+- Large candy mountains.
+- Lollipop formations.
 - Chocolate structures.
 - Donut decorations.
 - Gummy formations.
 - Candy trees.
+- Wafer bridges.
 
 Destructible resources:
 
 - Small candies.
-- Chocolate blocks.
-- Lollipop formations.
+- Chocolate formations.
+- Lollipops.
 - Giant gummy objects.
+- Sugar deposits.
 
 World 2 — Chocolate Kingdom
 
@@ -271,14 +405,16 @@ Environment:
 
 - Chocolate castles.
 - Cocoa caves.
-- Wafer bridges.
 - Caramel rivers.
+- Wafer bridges.
+- Chocolate formations.
 
 Resources:
 
-- Chocolate chunks.
-- Cocoa crystals.
-- Caramel pieces.
+- Cocoa chunks.
+- Chocolate fragments.
+- Caramel.
+- Rare cocoa crystals.
 
 World 3 — Gummy Forest
 
@@ -288,12 +424,13 @@ Environment:
 - Jelly plants.
 - Colorful mushrooms.
 - Soft candy rocks.
+- Giant gummy structures.
 
 Resources:
 
 - Jelly fragments.
 - Gummy berries.
-- Rare candy cores.
+- Rare jelly cores.
 
 World 4 — Marshmallow Valley
 
@@ -312,14 +449,14 @@ Resources:
 
 World 5 — Rainbow Kingdom
 
-Endgame world.
+Endgame area.
 
 Environment:
 
-- Rainbow candy structures.
-- Rare magical sweets.
+- Rainbow structures.
+- Rare magical formations.
 - Large destructible formations.
-- Special monster-themed landmarks.
+- Special monster-themed locations.
 
 Resources:
 
@@ -327,85 +464,189 @@ Resources:
 - Legendary candy.
 - Magical food cores.
 
-Each world must have different resource values, visual identity, progression requirements, and exploration opportunities.
+World quality requirements
 
-Do not create empty worlds simply to increase map size.
+Every world must contain:
+
+- A complete environment.
+- Exploration routes.
+- Clearly identifiable destructible objects.
+- Unique resource types.
+- Different resource values.
+- Distinctive visual identity.
+- Unlock requirements.
+- Progression rewards.
+- Respawn behavior.
+
+Do not create empty decorative worlds.
+
+Do not create placeholder portals that lead nowhere.
+
+The first world must provide a complete working gameplay experience before expanding to the remaining worlds.
+
+All remaining worlds must be fully integrated before the project is considered complete.
+
+Use streaming and controlled loading to avoid loading unnecessary distant environments.
 
 ---
 
-6. DESTRUCTIBLE OBJECT SYSTEM
+5. DESTRUCTIBLE OBJECT SYSTEM
 
-This is one of the most important gameplay systems.
+This is a core gameplay feature.
 
-Implement a reliable voxel-based destruction system.
+Implement a robust voxel-style destruction system.
 
-Investigate and use the free VoxBreaker module if compatible with the current Roblox environment.
+Reference implementation
 
-GitHub:
+Investigate:
+
 https://github.com/Bartokens/VoxBreaker
 
-Read its documentation and inspect its implementation before integration.
+This is an optional free MIT-licensed voxel destruction module.
 
-Do not blindly import external scripts.
+Read:
 
-Destruction requirements
+- README.
+- LICENSE.
+- Source code.
+- Dependencies.
+- Known issues.
+- Compatibility requirements.
 
-Large objects must visibly break apart.
+The repository must be audited before integration.
 
-The system must support:
+It is a candidate, not a mandatory dependency.
 
-- Damage accumulation.
-- Visible damage stages.
-- Cracks and damage effects.
-- Voxel fragmentation.
-- Physical fragments.
-- Resource drops.
-- Destruction sounds.
-- Particle effects.
-- Respawn timers.
-- Server-authoritative validation.
+Do not force an outdated or unsuitable module into the project.
 
-Destruction stages
+If its performance or compatibility is insufficient, create a custom destruction system optimized for this game.
+
+Destructible object design
+
+Every destructible object must have a configuration:
+
+- ObjectID.
+- ObjectType.
+- MaxHealth.
+- CurrentHealth.
+- DestructionRadius.
+- VoxelSize.
+- RequiredTool.
+- ResourceDropTable.
+- ResourceValue.
+- RespawnTime.
+- DamageStages.
+- WorldID.
+- DestructionEffect.
+- SoundProfile.
+
+Store these values in reusable configuration modules.
+
+Do not individually hardcode every object.
+
+Damage stages
 
 Stage 1:
 Object is intact.
 
 Stage 2:
-Visible surface damage.
+Visible impact marks and minor cracks.
 
 Stage 3:
-Deep cracks and deformation.
+Deeper cracks, deformation, and stronger feedback.
 
 Stage 4:
-Object breaks apart.
+Object breaks into fragments.
 
 Stage 5:
-Food fragments become collectible.
+Food resources become collectible.
 
-Important optimization
+Objects must respond visually to damage.
 
-Do not create hundreds of permanent physical parts.
+Avoid the experience of hitting an object that only displays a health bar and then disappears.
 
-Use:
+Physical destruction
 
-- Object pooling.
-- Maximum fragment limits.
-- Automatic cleanup.
-- Distance-based effects.
-- Server-authoritative resource calculations.
-- Client-side cosmetic effects where appropriate.
+When an object breaks:
 
-The server must determine the actual rewards.
+- Show fragment separation.
+- Produce particles.
+- Play a breaking sound.
+- Display resource drops.
+- Provide clear feedback to players.
 
-Prevent exploiters from generating unlimited resources.
+Use pooled visual fragments wherever possible.
+
+Avoid creating enormous numbers of permanent physical parts.
+
+Cosmetic fragments should generally:
+
+- Have collision disabled.
+- Have touch detection disabled.
+- Have limited lifetime.
+- Use restricted physics or controlled animation.
+- Be cleaned up automatically.
+
+The actual rewards must be tracked separately by the server.
+
+Destruction security
+
+The client may request an attack, but the server determines whether it is valid.
+
+Validate:
+
+- Player distance.
+- Target identity.
+- Target availability.
+- Player state.
+- Tool ownership.
+- Tool damage.
+- Attack cooldown.
+- Line of sight where appropriate.
+- World access.
+- Maximum attack frequency.
+
+Never let a client directly determine resource rewards or object health.
+
+Never allow arbitrary instance deletion through RemoteEvents.
+
+Multiplayer destruction
+
+Objects may be shared by multiple players.
+
+Implement a fair contribution system.
+
+Track the damage contribution of each player.
+
+When a shared object breaks:
+
+- Determine eligible contributors.
+- Allocate rewards fairly.
+- Prevent duplicate rewards.
+- Prevent kill stealing.
+- Prevent remote reward claims.
+
+Prefer personal reward records for eligible players so one player cannot steal all visible drops.
+
+The visual fragments may be client-side cosmetic, but each collectible reward must have a server-owned identifier, owner, location, expiry, and collected state.
+
+Collection requests must verify that the reward belongs to that player and that the player is close enough.
+
+Respawn
+
+Destroyed objects must regenerate after configurable cooldowns.
+
+Do not respawn objects directly inside players.
+
+Do not overwrite an object while its destruction or reward transaction is still processing.
 
 ---
 
-7. RESOURCE COLLECTION
+6. COLLECTION SYSTEM
 
-Players collect fragments from destroyed objects.
+Create a satisfying resource collection experience.
 
-Create different resource categories:
+Resource types:
 
 - Common Candy.
 - Chocolate.
@@ -417,186 +658,424 @@ Create different resource categories:
 - Magical Candy.
 - Legendary Food.
 
-Resources must have:
+Each resource requires:
 
+- ID.
 - Name.
 - Icon.
 - Rarity.
 - Value.
+- Stack limit.
 - World origin.
-- Stack size.
+- Food properties.
+- Visual representation.
 
-Collection mechanics
+Collection methods
 
-Players can collect resources by:
+Support:
 
-- Walking over fragments.
-- Using a collection tool.
-- Upgrading collection radius.
-- Unlocking automatic collection.
+- Walking over nearby fragments.
+- Collection tool.
+- Increased collection radius.
+- Collection speed upgrades.
+- Automatic collection as a later upgrade.
 
-Fragments must have satisfying pickup animations.
+Provide visual and sound feedback.
 
-Create clear visual feedback and sound effects.
+Use server-validated proximity checks.
+
+Do not use client-side Touched events as the only means of awarding resources.
+
+Implement a reliable cleanup system for uncollected drops.
+
+---
+
+7. TOOL SYSTEM
+
+Create a dedicated tool progression system.
+
+The first tool should be simple and immediately usable.
+
+Create several visually distinct tool tiers.
+
+Possible progression:
+
+1. Candy Crusher.
+2. Chocolate Hammer.
+3. Gummy Breaker.
+4. Sugar Smasher.
+5. Rainbow Crusher.
+6. Legendary Beast Tool.
+
+Each tool must have:
+
+- Damage.
+- Attack cooldown.
+- Range.
+- Visual model.
+- Animation.
+- Sound.
+- Upgrade cost.
+- Unlock requirements.
+
+Tools must provide clear progression.
+
+Do not make later tools visually identical to the starter tool.
+
+The player must see and feel a difference when upgrading.
+
+All tool damage calculations must be server-authoritative.
 
 ---
 
 8. MONSTER SYSTEM
 
-Every player owns one primary monster.
+Every player has one primary active monster.
 
-The monster is the central feature of the game.
+The monster is the most important character in the game.
 
-Do not make monsters simple static pets.
+It must feel alive, expressive, reactive, and dangerous.
 
-They must feel alive.
+Do not create a static decoration with a hunger bar.
 
-Monster attributes
+Monster properties
 
-Implement:
+Every monster has:
 
-Hunger:
-Controls how much food the monster needs.
+- Hunger.
+- Growth.
+- Happiness.
+- Aggression.
+- Level.
+- Experience.
+- Income.
+- Rarity.
+- EvolutionStage.
+- Personality.
+- OwnerUserId.
 
-Growth:
-Determines its physical development.
-
-Happiness:
-Affects animations and behavior.
-
-Aggression:
-Determines the likelihood of dangerous behavior.
-
-Income:
-Determines passive earnings.
-
-Level:
-Controls progression.
-
-Rarity:
-Determines special characteristics.
+Make monster definitions modular and configurable.
 
 Monster behavior
 
-Monsters must have:
+Create animations:
 
-- Idle animation.
-- Eating animation.
-- Happy animation.
-- Hungry animation.
-- Angry animation.
-- Sleeping animation.
-- Walking animation.
-- Running animation.
-- Attack animation.
-- Evolution animation.
+- Idle.
+- Eating.
+- Happy.
+- Hungry.
+- Angry.
+- Sleeping.
+- Walking.
+- Running.
+- Escape.
+- Attack.
+- Return.
+- Evolution.
+- Hurt or startled.
 
-Use animation assets where available.
+Use compatible free animations or create suitable animations.
 
-If animations are missing, create appropriate animations using Roblox-compatible animation workflows.
+Do not reuse obviously incompatible animations.
+
+Monster AI state machine
+
+Implement an explicit server-controlled state machine.
+
+Suggested states:
+
+1. Idle.
+2. Hungry.
+3. Agitated.
+4. Warning.
+5. EscapeAttempt.
+6. Escaped.
+7. Searching.
+8. Chasing.
+9. Attacking.
+10. Returning.
+11. Eating.
+12. Recovering.
+13. Sleeping.
+
+Each state must have:
+
+- Entry conditions.
+- Exit conditions.
+- Allowed transitions.
+- Cooldowns.
+- Animation.
+- Sound.
+- Visual feedback.
+
+Do not create multiple independent scripts that fight over monster movement.
+
+Use one authoritative AI controller.
 
 Hunger mechanics
 
-Hunger gradually increases over time.
+Hunger increases during active play.
 
-When the monster is fed:
+The player must receive warnings before serious consequences.
+
+When hunger becomes critical:
+
+- Monster becomes restless.
+- Monster changes its expression.
+- Monster produces warning sounds.
+- Monster displays visible hunger behavior.
+- Aggression increases.
+
+When fed:
 
 - Hunger decreases.
 - Growth increases.
 - Experience is awarded.
-- Income progression advances.
 - Happiness improves.
+- Income progression is updated.
 
-Food quality must influence progression.
+Food quality must affect growth and rewards.
 
-Aggression mechanics
+Offline protection
 
-If the monster remains hungry:
+Do not unfairly punish players for leaving the game.
 
-1. It starts looking unhappy.
-2. It produces warning sounds.
-3. It becomes restless.
-4. It approaches the enclosure boundaries.
-5. It may break out.
-6. It chases its owner.
-7. It can attack the owner.
+Default rule:
 
-Create a readable warning system.
+Monster hunger does not decrease while the owner is offline.
 
-Do not make aggression random and unfair.
+Do not allow offline players to return to a dead or permanently escaped monster.
 
-Players must have a reasonable opportunity to prevent an escape.
+Persist the monster's last known legitimate state.
 
-Monster escape
-
-Implement a complete escape event.
-
-The monster:
-
-- Leaves its territory.
-- Searches for its owner.
-- Uses pathfinding.
-- Chases the player.
-- Performs an attack animation.
-- Can be calmed or returned through feeding.
-
-Prevent monsters from permanently escaping or getting stuck.
-
-Other players should not be able to control another player's monster.
+Apply hunger simulation only during active gameplay unless a future offline mechanic is specifically designed and balanced.
 
 ---
 
-9. MONSTER GROWTH AND EVOLUTION
+9. AGGRESSION AND MONSTER ESCAPE
 
-Create several evolution stages.
+This must be a meaningful gameplay mechanic, not random punishment.
+
+If a monster remains hungry:
+
+1. It becomes visibly annoyed.
+2. It produces warning sounds.
+3. It starts moving around the enclosure.
+4. It attempts to escape.
+5. It may successfully leave.
+6. It searches for its owner.
+7. It chases the owner.
+8. It performs an attack.
+9. It can be calmed through feeding or another legitimate recovery interaction.
+
+Escape requirements
+
+The monster must:
+
+- Leave only its own enclosure.
+- Never escape due to random physics glitches.
+- Use validated state transitions.
+- Find valid paths.
+- Handle blocked paths.
+- Recover when stuck.
+- Return to its territory.
+- Avoid permanently leaving the playable area.
+
+Give the player a clear warning period before the escape becomes unavoidable.
+
+Combat consequences
+
+This is a playful monster-survival game.
+
+Avoid gore or excessive violence.
+
+The attack should be visually expressive and appropriate for Roblox.
+
+The player may receive:
+
+- Knockback.
+- Temporary movement penalty.
+- A short respawn or recovery sequence.
+- A limited resource penalty if properly balanced.
+
+Never delete all player progression after one mistake.
+
+Never permanently kill or delete the monster.
+
+Use a recovery mechanic.
+
+Other players must not be able to control or claim another player's monster.
+
+Pathfinding
+
+Use PathfindingService where appropriate.
+
+Configure:
+
+- Agent radius.
+- Agent height.
+- Jump requirements.
+- Waypoint spacing.
+- Traversal costs.
+
+Inspect the navigation mesh inside Studio.
+
+Do not recalculate paths every frame.
+
+Use path caching and controlled replanning.
+
+Implement:
+
+- PathBlocked handling.
+- Target updates.
+- Stuck detection.
+- Recovery behavior.
+- Safe fallback positions.
+
+Reference:
+https://create.roblox.com/docs/characters/pathfinding
+
+---
+
+10. MONSTER GROWTH AND EVOLUTION
+
+Create four major stages.
 
 Baby:
-Small, cute, harmless-looking.
+
+- Small.
+- Cute.
+- Simple animations.
+- Low hunger requirements.
 
 Hungry:
-More expressive and increasingly demanding.
+
+- More expressive.
+- Faster hunger progression.
+- More obvious behavioral changes.
 
 Beast:
-Larger, stronger, more visually impressive.
+
+- Larger.
+- Stronger visual presence.
+- Distinct animations.
+- Higher food requirements.
+- Greater income.
 
 Colossal:
-Large and powerful endgame form.
 
-Evolution must visibly change:
+- Impressive appearance.
+- Unique decorations.
+- Special visual effects.
+- High income.
+- Endgame progression.
 
-- Model size.
-- Body proportions.
+Do not simply scale the same model indefinitely.
+
+Use distinct mesh variations where possible.
+
+Evolution must change:
+
+- Model.
+- Proportions.
+- Scale.
+- Animation.
+- Materials.
 - Decorations.
-- Animations.
-- Sounds.
+- Sound.
 - Visual effects.
-- Income multiplier.
+- Gameplay properties.
 
-Do not simply scale one model indefinitely.
-
-Create visually distinct models or model variations for each stage.
-
-Use free creature assets where appropriate.
-
-Potential assets:
-
-- 20 Glow Sea Pets + 2 Bosses.
-- Obsidian Golem & Emerald Dragon.
-- Abyssal Kraken & Golden Dragon Koi.
-- Squishy Cube Puppy & Pastel Berry Kitty.
-- Chibi Baby T-Rex.
-
-Adapt these assets to the game's candy theme.
-
-Do not add incompatible creatures just because they are free.
-
-Create a consistent monster family.
+Evolution should be a rewarding visual event.
 
 ---
 
-10. PROGRESSION AND ECONOMY
+11. MONSTER COLLECTION AND PERSONALIZATION
 
-Implement a complete progression system.
+The primary active monster remains one per player.
+
+Additional monsters can be collected as alternative species, skins, or variants.
+
+Create:
+
+- Common monsters.
+- Rare monsters.
+- Epic monsters.
+- Legendary monsters.
+- Special event monsters.
+
+Do not turn the game into a complicated multi-pet simulator.
+
+The monster must remain the central gameplay character.
+
+Allow players to customize:
+
+- Color.
+- Accessories.
+- Decorations.
+- Enclosure.
+- Feeding station.
+- Cosmetic effects.
+
+Cosmetics must not invalidate the visual identity.
+
+---
+
+12. MONSTER FOOD AND FEEDING
+
+Create a dedicated food system.
+
+Different resources have different nutritional values.
+
+Suggested categories:
+
+Common food:
+
+- Basic hunger reduction.
+- Small growth.
+
+Rare food:
+
+- Greater hunger reduction.
+- Better growth.
+
+Magical food:
+
+- Special growth effects.
+- Bonus experience.
+
+Legendary food:
+
+- Large progression rewards.
+- Special evolution requirements.
+
+Feeding interaction
+
+Feeding must be satisfying.
+
+Requirements:
+
+- The monster reacts to nearby food.
+- The monster faces the player or feeding station.
+- Food visibly moves toward the monster.
+- Eating animation plays.
+- Chewing sound plays.
+- Feeding particles appear.
+- Hunger bar updates.
+- Growth bar updates.
+- Rewards are displayed.
+
+Do not simply remove an inventory item and update a number.
+
+Create a complete visual interaction.
+
+Prevent duplicate feeding requests and inventory duplication.
+
+---
+
+13. PROGRESSION AND ECONOMY
+
+Create a balanced progression system.
 
 Currencies:
 
@@ -605,388 +1084,749 @@ Currencies:
 - Rare Candy.
 - Evolution Tokens.
 
-Players earn rewards from:
+Sources of progression:
 
+- Resource collection.
 - Feeding.
 - Monster income.
-- Resource collection.
 - Exploration.
 - Achievements.
+- Quests.
 - Daily rewards.
-- World progression.
 
-Upgrade system
+Upgrade categories
 
 Collection:
 
-- Collection radius.
-- Collection speed.
-- Carrying capacity.
+- Radius.
+- Speed.
+- Capacity.
+- Automatic collection.
 
 Destruction:
 
-- Damage power.
+- Damage.
 - Breaking speed.
+- Special damage effects.
 - Rare resource chance.
 
 Monster:
 
-- Hunger efficiency.
-- Growth rate.
+- Growth efficiency.
+- Food efficiency.
 - Income multiplier.
-- Aggression resistance.
+- Aggression recovery.
 - Feeding effectiveness.
 
 Territory:
 
-- Enclosure improvements.
-- Feeding station upgrades.
+- Enclosure.
+- Feeding station.
 - Decorations.
-- Visual customization.
+- Cosmetic improvements.
 
-Progression must be balanced.
+Economy configuration
 
-Do not make the game require unreasonable grinding.
+Store progression values in centralized configuration modules.
+
+Do not hardcode prices in UI scripts.
+
+Create:
+
+- Upgrade price tables.
+- Resource value tables.
+- Monster growth curves.
+- Hunger rates.
+- Income formulas.
+- World unlock requirements.
+
+Test progression pacing.
+
+Make sure a player can make meaningful progress without excessive grinding.
+
+Avoid inflation caused by unlimited passive income.
+
+Do not make the game pay-to-win.
 
 ---
 
-11. INVENTORY
+14. SHOPS
 
-Create a complete inventory system.
+Create working shops.
 
-Use the free Whispworks Inventory System as a potential starting point:
+Food Shop:
+
+- Consumables.
+- Special foods.
+- Rare food.
+
+Tool Shop:
+
+- New tools.
+- Tool upgrades.
+
+Monster Shop:
+
+- Species.
+- Skins.
+- Cosmetic variations.
+
+Upgrade Shop:
+
+- Collection upgrades.
+- Monster upgrades.
+- Territory improvements.
+
+World Shop:
+
+- Unlock requirements.
+- World access.
+
+Every purchase requires:
+
+- Price validation.
+- Ownership validation.
+- Currency validation.
+- Server-side processing.
+- Duplicate transaction protection.
+- Success or failure feedback.
+
+Do not create decorative shops with nonfunctional buttons.
+
+---
+
+15. INVENTORY
+
+Investigate the free Whispworks inventory system:
 
 https://whispworksstudios.itch.io/inventory-system
 
-Inspect the code and license before integration.
+Review:
+
+- License.
+- Script quality.
+- Dependencies.
+- Compatibility.
+- Saving requirements.
+- UI compatibility.
+
+Use it only if appropriate.
+
+Otherwise, build a custom inventory.
 
 The inventory must support:
 
-- Food resources.
+- Stackable food.
 - Tools.
-- Special items.
 - Consumables.
 - Rare resources.
-- Stackable items.
-- Item descriptions.
-- Item rarity.
+- Special items.
+- Item icons.
+- Rarity.
+- Descriptions.
 - Sorting.
+- Filtering.
 - Capacity upgrades.
 
-All important inventory operations must be validated by the server.
+Use the same Stud UI design system.
+
+Validate all changes on the server.
 
 ---
 
-12. SHOPS
+16. FREE ASSET RESEARCH AND INTEGRATION
 
-Create several shops.
-
-Food Shop:
-Consumables and food-related items.
-
-Tool Shop:
-Collection and destruction tools.
-
-Monster Shop:
-Monster skins, variations, and cosmetic items.
-
-Upgrade Shop:
-Progression improvements.
-
-World Shop:
-Unlock additional exploration areas.
-
-Use Stud UI for every shop.
-
-Every purchase must have:
-
-- Price.
-- Item description.
-- Purchase validation.
-- Success feedback.
-- Failure feedback.
-- Server-side transaction handling.
-
-Do not create fake or nonfunctional purchases.
-
----
-
-13. FREE ASSET INTEGRATION
-
-Use free assets whenever they improve quality.
+Use free assets wherever they improve the finished game.
 
 Prioritize:
 
 - Roblox Creator Store.
-- Roblox official assets.
-- Free GitHub projects.
+- Roblox official resources.
+- Free GitHub repositories.
 - Free licensed models.
 - Free sound libraries.
-- Free animation resources.
+- Free animation libraries.
 
-Potential assets:
+Potential asset candidates:
 
-Candy:
+Candy Asset Pack:
 https://create.roblox.com/store/asset/8800370694
 
-Candy decorations:
+Giant Swirl Lollipop and Donut Arch:
 https://create.roblox.com/store/asset/79806100135750
 
-Monster collection:
+Pastel Gelato Cart and Arcade Claw Machine:
+https://create.roblox.com/store/asset/108643421097750
+
+20 Glow Sea Pets + 2 Bosses:
 https://create.roblox.com/store/asset/83878030835521
 
-Golems and dragons:
+Obsidian Golem and Emerald Dragon:
 https://create.roblox.com/store/asset/87764379589363
 
-Cute creatures:
+Abyssal Kraken and Golden Dragon Koi:
+https://create.roblox.com/store/asset/89623264289973
+
+Squishy Cube Puppy and Pastel Berry Kitty:
 https://create.roblox.com/store/asset/125700634791616
 
-Eggs and chests:
+Chibi Baby T-Rex and Amber Dino Egg:
+https://create.roblox.com/store/asset/96554103858925
+
+Dragon Gacha Egg and Royal Boss Chest:
 https://create.roblox.com/store/asset/95361079476633
 
-VFX:
+Pet Simulator and Egg UI Icons:
+https://create.roblox.com/store/asset/132390607811964
+
+RPG and Shop UI Icons:
+https://create.roblox.com/store/asset/128981603245697
+
+Rainbow Pet and Reward VFX:
 https://create.roblox.com/store/asset/79052250119658
 
-Additional asset collection:
+RPG Magic and Boss VFX:
+https://create.roblox.com/store/asset/83617174182281
+
+Stylized Reward VFX:
+https://create.roblox.com/store/asset/86779459955506
+
+Additional collection:
 https://devforum.roblox.com/t/free-55-starter-asset-packs-chibi-pets-sakurawinter-foliage-2d-ui-icons-vfx-pbr/5008647
 
-Asset rules
+These are research candidates, not guaranteed dependencies.
 
-Never assume an asset is free without checking its availability.
+Verify that each asset:
 
-Inspect every model before adding it.
+- Still exists.
+- Is accessible.
+- Is free.
+- Has appropriate permissions.
+- Is suitable for the project.
+- Has compatible rigging.
+- Has suitable visual quality.
+
+Do not automatically import everything.
+
+Third-party asset security
+
+Before integrating any model, inspect its complete hierarchy.
 
 Check:
 
-- Scripts.
-- ModuleScripts.
-- RemoteEvents.
-- RemoteFunctions.
+- Script.
+- LocalScript.
+- ModuleScript.
+- RemoteEvent.
+- RemoteFunction.
+- require() calls.
+- loadstring.
+- Dynamic asset loading.
+- Obfuscated code.
+- Suspicious network calls.
 - Unnecessary dependencies.
-- Polygon count.
-- Texture resolution.
-- Rig compatibility.
-- Animation compatibility.
-- License and usage restrictions.
 
-Never import unknown executable scripts without auditing them.
+Prefer assets containing only meshes, textures, animations, and sounds.
 
-Use the geometry, textures, animations, and sounds as building blocks.
+Do not grant unknown models powerful capabilities.
 
-Do not allow external assets to dictate the game's visual style.
+Use Roblox sandboxing where supported and appropriate.
 
-Adapt and organize all assets consistently.
+Never execute unknown third-party scripts simply because the model is popular.
 
----
+Maintain an ASSET_LICENSES.md file with:
 
-14. MULTIPLAYER
+- Asset name.
+- Asset ID.
+- Creator.
+- Source.
+- License or usage terms.
+- Date checked.
+- Changes made.
+- Whether scripts were removed.
 
-The game must support multiplayer.
-
-Requirements:
-
-- Independent player territories.
-- Independent monster ownership.
-- Shared exploration zones.
-- Shared destructible environments.
-- Server-authoritative resource rewards.
-- Multiplayer-safe collection.
-- No duplicated rewards.
-- No cross-player monster control.
-- Proper respawning.
-- Player departure handling.
-
-Use Roblox networking correctly.
-
-Prevent:
-
-- RemoteEvent abuse.
-- Duplicate purchases.
-- Resource duplication.
-- Invalid feeding.
-- Unauthorized territory access.
-- Fake damage requests.
-
----
-
-15. DATA SAVING
-
-Use DataStoreService.
-
-Save:
-
-- Player currencies.
-- Inventory.
-- Monster model and type.
-- Monster level.
-- Monster growth.
-- Monster hunger.
-- Monster progression.
-- Unlocked worlds.
-- Upgrades.
-- Territory customization.
-- Achievements.
-- Daily reward state.
-
-Use:
-
-- Versioned player profiles.
-- Safe update patterns.
-- Retry logic.
-- Data validation.
-- Session handling.
-- Graceful failure handling.
-
-Never overwrite valid saved data with default values after a failed load.
-
-Avoid excessive DataStore requests.
-
-Test joining, leaving, reconnecting, and server shutdown scenarios.
-
----
-
-16. AUDIO AND VISUAL EFFECTS
-
-Create a cohesive audio experience.
-
-Required sounds:
-
-- Candy breaking.
-- Chocolate cracking.
-- Resource pickup.
-- Eating.
-- Monster chewing.
-- Monster growling.
-- Monster footsteps.
-- Monster escape.
-- Monster attack.
-- Evolution.
-- Reward.
-- Shop purchase.
-- UI interactions.
-
-Use free licensed audio.
-
-VFX:
-
-- Candy fragments.
-- Breaking effects.
-- Pickup sparkle.
-- Feeding particles.
-- Growth effects.
-- Evolution burst.
-- Monster aura.
-- Escape warning.
-- Attack impact.
-
-Use visual effects efficiently.
-
-Avoid excessive particles on mobile.
+Do not assume the asset description is proof of permission.
 
 ---
 
 17. ANIMATIONS
 
-All important gameplay interactions must have animations.
+All important actions require polished animations.
 
 Player:
 
-- Collection interaction.
-- Feeding interaction.
-- Tool usage.
+- Tool attack.
+- Collection.
+- Feeding.
+- Interaction.
 
 Monster:
 
 - Idle.
 - Eating.
-- Growing.
+- Chewing.
 - Sleeping.
+- Hungry.
 - Angry.
 - Walking.
 - Running.
 - Escaping.
 - Attacking.
 - Returning.
+- Growing.
+- Evolution.
 
 Objects:
 
+- Impact.
 - Damage reactions.
 - Breaking.
-- Fragment movement.
+- Fragment separation.
 - Respawning.
 
-Animations must be synchronized correctly in multiplayer where needed.
+Use animation layering and priorities correctly.
 
-Do not use placeholder animations in the final build.
+Avoid animation conflicts.
+
+Use AnimationController for creatures that do not need a full Humanoid implementation.
+
+For large numbers of cosmetic NPC animations, consider client-side playback to reduce unnecessary server replication.
+
+The server must still own important gameplay states.
 
 ---
 
-18. TUTORIAL AND ONBOARDING
+18. AUDIO DESIGN
+
+Create a consistent sound library.
+
+Required sounds:
+
+Destruction:
+
+- Candy impact.
+- Chocolate cracking.
+- Object breaking.
+- Fragment separation.
+
+Collection:
+
+- Resource pickup.
+- Rare resource pickup.
+- Inventory feedback.
+
+Monster:
+
+- Eating.
+- Chewing.
+- Hungry growl.
+- Happy reaction.
+- Angry growl.
+- Footsteps.
+- Escape warning.
+- Attack.
+- Evolution.
+
+UI:
+
+- Button click.
+- Panel open.
+- Panel close.
+- Purchase.
+- Error.
+- Reward.
+- Level up.
+
+Use free audio with appropriate usage rights.
+
+Check audio availability and moderation status.
+
+Avoid excessively loud or repetitive audio.
+
+Add separate volume controls for:
+
+- Music.
+- Effects.
+- Monster sounds.
+- UI sounds.
+
+---
+
+19. MULTIPLAYER ARCHITECTURE
+
+The game must support simultaneous players.
+
+Requirements:
+
+- Individual territories.
+- Independent monster ownership.
+- Shared exploration worlds.
+- Multiplayer destruction.
+- Fair reward distribution.
+- Independent inventories.
+- Independent progression.
+- Proper respawning.
+- Proper player departure cleanup.
+
+Use clear server-client separation.
+
+Suggested division:
+
+Server:
+
+- Player data.
+- Monster state.
+- Hunger.
+- Aggression.
+- Economy.
+- Inventory.
+- Rewards.
+- Purchases.
+- Destruction validation.
+- World unlocking.
+
+Client:
+
+- UI.
+- Cosmetic particles.
+- Local sound presentation.
+- Visual fragment effects.
+- Local interaction feedback.
+- Cosmetic animations.
+
+Never allow the client to grant itself resources, currency, growth, purchases, or monster control.
+
+---
+
+20. SECURITY AND EXPLOIT PROTECTION
+
+Treat every client request as untrusted.
+
+Use Roblox security documentation:
+
+https://create.roblox.com/docs/scripting/security/client-server-boundary
+
+https://create.roblox.com/docs/scripting/security/third-party-vulnerabilities
+
+Every RemoteEvent and RemoteFunction must be validated.
+
+Validate:
+
+- Argument types.
+- Argument sizes.
+- Player state.
+- Permissions.
+- Distance.
+- Ownership.
+- Cooldown.
+- Target identity.
+- Current gameplay state.
+
+Use server-side rate limits.
+
+ProximityPrompt, ClickDetector, and Touched interactions also require validation.
+
+Never allow clients to:
+
+- Set object health.
+- Set monster hunger.
+- Set monster growth.
+- Set their own currency.
+- Grant inventory items.
+- Trigger arbitrary instance modifications.
+- Specify arbitrary scripts or modules to load.
+- Award arbitrary rewards.
+
+Use allowlisted action IDs and configuration tables.
+
+Do not accept arbitrary client-supplied instance paths.
+
+Maintain a clear list of all network events and their permitted actions.
+
+---
+
+21. DATA PERSISTENCE
+
+Use DataStoreService.
+
+Read current Roblox documentation before implementation:
+
+https://create.roblox.com/docs/cloud-services/data-stores
+
+https://create.roblox.com/docs/cloud-services/data-stores/player-data-purchasing
+
+Persist:
+
+- Coins.
+- Inventory.
+- Tools.
+- Monster type.
+- Monster level.
+- Growth.
+- Hunger state.
+- Evolution stage.
+- Monster progression.
+- Unlocked worlds.
+- Upgrades.
+- Territory customization.
+- Achievements.
+- Quest state.
+- Daily rewards.
+- Processed purchase identifiers.
+
+Data architecture
+
+Use a versioned player profile.
+
+Keep session data in memory on the server rather than continuously requesting DataStore access during gameplay.
+
+Implement:
+
+- Safe loading.
+- Session locking.
+- Atomic updates.
+- Autosaving.
+- Retry logic.
+- Data validation.
+- Migration.
+- Graceful shutdown saving.
+- PlayerRemoving handling.
+- BindToClose handling.
+
+Prefer UpdateAsync where updates depend on the current stored value.
+
+Never allow multiple servers to overwrite a player's progress with stale data.
+
+Do not silently replace failed player data loads with default data and then save those defaults over valid existing progress.
+
+If a player's data cannot load safely:
+
+- Inform the player.
+- Prevent purchases and progression changes that cannot be saved.
+- Retry appropriately.
+- Avoid overwriting existing data.
+
+Use a separate development experience or isolated test data when testing persistence.
+
+Do not enable Studio access to production data without a specific need and protection against accidental overwrites.
+
+---
+
+22. PURCHASE AND MONETIZATION ARCHITECTURE
+
+Implement monetization infrastructure only where real product IDs and design decisions are available.
+
+Do not invent developer product IDs or game pass IDs.
+
+Potential optional products:
+
+- Cosmetic monster skins.
+- Territory decorations.
+- Extra visual effects.
+- Convenience upgrades.
+- Additional cosmetic slots.
+
+Avoid making the game dependent on purchases.
+
+Developer products must use MarketplaceService.ProcessReceipt.
+
+Implement ProcessReceipt only once in a server-side script.
+
+Record processed PurchaseIds and make receipt handling idempotent.
+
+Do not use PromptProductPurchaseFinished to grant developer product rewards.
+
+Never grant purchases only through a client callback.
+
+Reference:
+https://create.roblox.com/docs/production/monetization/developer-products
+
+---
+
+23. QUESTS AND RETENTION
+
+Create a simple but functional quest system.
+
+Examples:
+
+Starter quests:
+
+- Meet your monster.
+- Destroy five candy objects.
+- Collect food.
+- Feed your monster.
+- Upgrade your tool.
+- Unlock a new zone.
+
+Daily quests:
+
+- Break a certain number of objects.
+- Collect specific resources.
+- Feed the monster.
+- Earn coins.
+- Explore a world.
+
+Achievements:
+
+- First destruction.
+- First feeding.
+- First evolution.
+- First escape recovery.
+- Rare resource discovery.
+- World completion.
+
+Do not create complicated quest systems that distract from the main loop.
+
+All rewards must be server-validated.
+
+---
+
+24. TUTORIAL AND NEW PLAYER EXPERIENCE
 
 Create a short, interactive first-session tutorial.
 
-Teach players:
+The first few minutes must teach the core gameplay immediately.
 
-1. Meet your monster.
-2. Check its hunger.
-3. Enter Candy Mountain.
-4. Destroy a candy object.
-5. Collect food fragments.
-6. Return to your territory.
-7. Feed your monster.
-8. Observe its growth.
-9. Unlock the next upgrade.
+Tutorial steps:
 
-Use world-space guidance and small Stud UI notifications.
+1. Spawn in Candy Town.
+2. Meet the monster.
+3. See its hunger.
+4. Travel to Candy Mountain.
+5. Find a destructible object.
+6. Attack and break it.
+7. Collect food.
+8. Return to the territory.
+9. Feed the monster.
+10. Watch its reaction and growth.
+11. Buy the first upgrade.
+12. Learn how to prevent an escape.
 
-Avoid excessive tutorial windows.
+Use:
+
+- World-space arrows.
+- Highlight effects.
+- Small Stud UI messages.
+- Short contextual prompts.
+
+Do not cover the screen with large tutorial panels.
 
 The tutorial must be skippable after completion.
 
+Save tutorial completion.
+
 ---
 
-19. PERFORMANCE
+25. ANALYTICS AND BALANCING
 
-Target:
+Implement gameplay analytics events where supported.
 
-- Mobile first.
-- PC compatible.
-- Stable multiplayer performance.
+Track:
+
+- New player joins.
+- Tutorial started.
+- Tutorial completed.
+- First object destroyed.
+- First resource collected.
+- First feeding.
+- First upgrade.
+- First escape event.
+- First evolution.
+- First world unlocked.
+- Player session duration.
+- Progression milestones.
+
+Use Roblox AnalyticsService and Creator Analytics where appropriate.
+
+Do not collect unnecessary personal information.
+
+Use the analytics to identify:
+
+- Tutorial drop-off.
+- Excessive grinding.
+- Unbalanced economy.
+- Inaccessible worlds.
+- Monster hunger frustration.
+- Broken progression.
+- Repeated gameplay failures.
+
+Document balance values in configuration files.
+
+Do not rely on assumptions when measurable gameplay data can answer the question.
+
+---
+
+26. PERFORMANCE — MOBILE FIRST
+
+The game must run well on mobile devices and weaker PCs.
 
 Prioritize:
 
-- Low part counts.
+- Low active part counts.
 - Efficient collision.
-- StreamingEnabled where appropriate.
 - MeshPart reuse.
+- Instance Streaming.
 - Object pooling.
-- LOD strategies where appropriate.
 - Limited physics fragments.
-- Efficient AI pathfinding.
-- Controlled update frequencies.
-- Optimized particles.
-- Efficient networking.
+- Optimized pathfinding.
+- Controlled NPC updates.
+- Distance-based simulation.
+- Efficient animation replication.
+- Efficient particle emitters.
+- Low network traffic.
 
-Do not continuously update every monster and object at full frequency.
+Do not simulate every monster at full frequency when nobody is nearby.
 
-Use distance-based simulation and visual effects.
+Do not update every monster property every frame.
 
-Do not sacrifice gameplay responsiveness.
+Do not continuously rebuild large objects.
+
+Avoid excessive unanchored physics assemblies.
+
+Use simplified collision geometry where appropriate.
+
+Test destruction under multiple players.
+
+Test monster AI with multiple active monsters.
+
+Performance testing
+
+Use:
+
+- Roblox MicroProfiler.
+- Performance Stats.
+- Developer Console.
+- Server and client memory monitoring.
+- Network statistics.
+- Studio multi-client simulation.
+
+Test low-end device conditions.
+
+Target stable 30 FPS or better on supported mobile hardware where practical.
+
+Maintain sufficient headroom for Roblox core UI, player characters, and network replication.
+
+Never sacrifice responsiveness for excessive particle effects.
+
+Reference:
+https://create.roblox.com/docs/performance-optimization/improve
 
 ---
 
-20. PROJECT ARCHITECTURE
+27. PROJECT ARCHITECTURE
 
-Create a clean and maintainable structure.
+Create a structured and maintainable project.
 
-Suggested architecture:
+Suggested structure:
 
 ReplicatedStorage:
 
 - Shared
-- Modules
 - Config
+- Modules
 - Assets
+- Animations
+- Sounds
 - Remotes
 
 ServerScriptService:
@@ -994,10 +1834,13 @@ ServerScriptService:
 - Server
 - Services
 - Data
-- AI
-- Economy
+- MonsterAI
 - Destruction
+- Economy
+- Inventory
 - Progression
+- Security
+- Analytics
 
 StarterPlayer:
 
@@ -1007,176 +1850,455 @@ StarterPlayer:
 StarterGui:
 
 - MainHUD
-- InventoryUI
 - MonsterUI
+- InventoryUI
 - ShopUI
+- QuestUI
 - SettingsUI
 
 Workspace:
 
-- Hub
+- CandyTown
 - Territories
 - ExplorationWorlds
 - DestructibleObjects
-- MonsterSpawnPoints
+- MonsterSpawns
+- ResourceNodes
 
-Use modular architecture.
+Use:
 
-Avoid giant monolithic scripts.
+- Modular scripts.
+- Clear module responsibilities.
+- Configuration-driven systems.
+- Typed Luau where appropriate.
+- Consistent naming.
+- Comments for complex logic.
+- Centralized error handling.
 
-Separate client presentation from server gameplay logic.
+Use CollectionService tags for systems that need to identify destructible objects, resource nodes, and other gameplay entities.
 
-Document important modules.
+Avoid:
+
+- Giant scripts.
+- Circular dependencies.
+- Duplicate services.
+- Unused scripts.
+- Repeated logic.
+- Arbitrary object references.
+- Hardcoded values across unrelated modules.
 
 ---
 
-21. DEVELOPMENT WORKFLOW
+28. TECHNICAL DOCUMENTATION
+
+Create the following project documents:
+
+README.md:
+
+- Game overview.
+- Project structure.
+- Required dependencies.
+- Setup instructions.
+
+GAME_DESIGN.md:
+
+- Gameplay loop.
+- Core systems.
+- Progression.
+- Economy.
+- Monster behavior.
+
+TECHNICAL_ARCHITECTURE.md:
+
+- Server/client responsibilities.
+- Network events.
+- Data architecture.
+- Module dependencies.
+- Security boundaries.
+
+ASSET_LICENSES.md:
+
+- Every imported asset.
+- Source.
+- Asset ID.
+- Creator.
+- License.
+- Changes.
+
+BALANCE_CONFIG.md:
+
+- Hunger values.
+- Monster growth.
+- Resource drops.
+- Prices.
+- Upgrade progression.
+- World unlocks.
+
+DEVELOPMENT_LOG.md:
+
+- Completed work.
+- Technical decisions.
+- Problems.
+- Fixes.
+- Tests.
+- Remaining tasks.
+
+Do not document imaginary systems.
+
+Documentation must match the actual implementation.
+
+---
+
+29. DEVELOPMENT WORKFLOW
+
+Phase 1 — Research and project inspection
 
 Before implementation:
 
-1. Inspect the entire existing project.
-2. Inspect current Roblox Studio state.
-3. Check available MCP integrations.
-4. Check existing assets and scripts.
-5. Check available free asset sources.
-6. Inspect relevant documentation.
-7. Check compatibility of external modules.
-8. Create a complete implementation plan.
-9. Identify dependencies and risks.
-10. Record the baseline project state.
+1. Inspect the full existing project.
+2. Inspect Roblox Studio state.
+3. Inspect available MCP integrations.
+4. Check available UI automation.
+5. Inspect existing scripts and assets.
+6. Inspect all proposed free assets.
+7. Check licenses and permissions.
+8. Read Roblox documentation.
+9. Inspect external modules.
+10. Identify technical risks.
+11. Create a complete implementation plan.
 
-During implementation:
+Do not start importing assets blindly.
 
-- Work autonomously.
-- Use Roblox Studio directly.
-- Create and configure objects.
-- Import and inspect assets.
-- Build the environment.
-- Implement gameplay systems.
-- Implement UI.
-- Implement animations.
-- Implement multiplayer.
-- Implement data persistence.
-- Test each major system.
-- Fix discovered issues.
-- Maintain progress notes.
+Do not modify working systems without understanding them.
 
-Do not repeatedly recreate existing systems.
+Phase 2 — Core infrastructure
 
-Do not introduce duplicated interfaces or services.
+Implement:
 
-Do not delete existing working content without a clear technical reason.
+- Project architecture.
+- Player profile system.
+- Territory assignment.
+- Inventory.
+- Resource definitions.
+- Network remotes.
+- Security validation.
+- Configuration modules.
 
-Do not stop after writing scripts.
+Phase 3 — Core gameplay
 
-You must actually integrate the systems into Roblox Studio.
+Implement:
+
+- Destructible objects.
+- Damage stages.
+- Resource fragments.
+- Collection.
+- Feeding.
+- Monster hunger.
+- Growth.
+- Aggression.
+- Escape.
+- Return behavior.
+
+Test this entire loop before continuing.
+
+Phase 4 — World and assets
+
+Build the hub and exploration worlds.
+
+Import and adapt free assets.
+
+Create complete playable environments.
+
+Ensure each world has a purpose.
+
+Phase 5 — Progression and economy
+
+Implement:
+
+- Tools.
+- Upgrades.
+- Shops.
+- World unlocks.
+- Monster evolution.
+- Rewards.
+- Quests.
+
+Phase 6 — UI and presentation
+
+Implement the complete Stud UI design system.
+
+Create all windows, HUD elements, animations, icons, sounds, and feedback.
+
+Test PC and mobile.
+
+Phase 7 — Multiplayer
+
+Test simultaneous destruction, ownership, collection, feeding, aggression, rewards, and saving.
+
+Fix synchronization issues.
+
+Phase 8 — Performance and final polish
+
+Profile the game.
+
+Optimize expensive systems.
+
+Correct visual inconsistencies.
+
+Remove unused assets.
+
+Fix all critical bugs.
+
+Phase 9 — Full QA
+
+Run all test scenarios.
+
+Verify the entire experience.
+
+Do not stop simply because the game starts without errors.
 
 ---
 
-22. TESTING AND QUALITY ASSURANCE
+30. MANDATORY QUALITY ASSURANCE
 
-Perform real tests.
+Perform actual Roblox Studio tests.
+
+Gameplay tests
+
+- New player joins.
+- Territory is assigned.
+- Monster spawns.
+- Hunger progresses.
+- Player collects resources.
+- Object receives damage.
+- Object breaks.
+- Drops appear.
+- Player collects food.
+- Player feeds the monster.
+- Monster grows.
+- Monster becomes aggressive.
+- Monster escapes.
+- Monster finds the owner.
+- Monster attacks.
+- Monster returns.
+- Player unlocks upgrades.
+- Player unlocks worlds.
+- Player evolves the monster.
+
+Multiplayer tests
+
+Use several simulated players.
 
 Test:
 
-- Single-player.
-- Multiple players.
-- Monster ownership.
-- Hunger progression.
-- Feeding.
-- Growth.
-- Aggression.
-- Monster escape.
-- Monster pathfinding.
-- Destruction.
-- Fragment collection.
-- Inventory.
-- Purchases.
-- World unlocking.
-- Saving.
-- Loading.
-- Respawning.
-- Mobile UI.
-- Performance.
+- Territory ownership.
+- Simultaneous object destruction.
+- Contribution tracking.
+- Resource allocation.
+- Monster independence.
+- Reward duplication.
+- Cross-player interactions.
+- Players leaving during destruction.
+- Players leaving during feeding.
+- Players reconnecting.
 
-Use Studio multiplayer testing where available.
+Data tests
 
-Inspect Output.
+Test:
 
-Fix all critical errors and warnings.
+- First load.
+- Normal save.
+- Rejoin.
+- Failed save.
+- Retry.
+- Server shutdown.
+- Session locking.
+- Duplicate purchase receipt.
+- Data migration.
 
-Verify that every important button works.
+Interface tests
 
-Verify that the player can complete the entire gameplay loop without manual intervention.
+Test:
 
-Do not claim a system works unless it has been tested.
+- Desktop.
+- Mobile.
+- Tablet.
+- Different aspect ratios.
+- Small screens.
+- Roblox top bar.
+- Open and close windows.
+- Multiple panels.
+- Input conflicts.
+
+Monster AI tests
+
+Test:
+
+- Normal idle.
+- Hungry.
+- Warning.
+- Escape.
+- Obstacle navigation.
+- Path blocked.
+- Stuck recovery.
+- Target lost.
+- Attack.
+- Return.
+- Feeding during aggression.
+- Owner disconnect.
+
+Every critical issue must be fixed before completion.
 
 ---
 
-23. FINAL QUALITY REQUIREMENTS
+31. PUBLISHING AND LIVE PROJECT SAFETY
 
-The finished game must have:
+Do not overwrite an existing live game during unverified development.
 
-- A polished Candy Town hub.
-- Multiple exploration worlds.
-- A complete destruction system.
-- Resource collection.
-- A functional inventory.
-- Personal monster territories.
-- Living monster AI.
-- Hunger and aggression.
-- Monster growth and evolution.
-- Feeding animations.
-- Progression and economy.
-- Shops.
-- Multiplayer.
-- Data persistence.
-- Complete Stud UI.
-- Audio and visual effects.
-- Tutorial.
-- Mobile optimization.
+Use a separate development experience or safe test environment.
 
-The result must feel like a real, finished Roblox simulator, not a collection of disconnected free models.
+Do not change production DataStores during testing.
+
+Do not publish untested changes.
+
+Do not create fake test results.
+
+Do not claim the game is published unless the publishing action actually succeeded.
+
+Preserve backups and document important project changes.
+
+If publishing access is unavailable, prepare the finished project and clearly report that publishing was not performed.
 
 ---
 
-24. FINAL INSTRUCTIONS
+32. FINAL ACCEPTANCE CRITERIA
 
-Think like a professional Roblox studio.
+The game is not complete until all critical requirements are satisfied.
 
-Prioritize gameplay quality, technical reliability, and visual consistency.
+Gameplay:
 
-Research before implementing.
+- Destruction works.
+- Collection works.
+- Feeding works.
+- Hunger works.
+- Aggression works.
+- Escape works.
+- Monster recovery works.
+- Growth works.
+- Evolution works.
 
-Use free assets intelligently.
+World:
 
-Build systems that work together.
+- Candy Town is complete.
+- Five worlds are implemented.
+- Worlds contain functional resources.
+- Progression unlocks work.
 
-Do not substitute missing functionality with decorative UI.
+Systems:
 
-Do not leave dead buttons, placeholder panels, empty worlds, or fake progression.
+- Inventory works.
+- Economy works.
+- Shops work.
+- Upgrades work.
+- Quests work.
+- Saving works.
 
-Do not stop when the game launches successfully.
+Multiplayer:
 
-The mission is complete only when the complete gameplay loop works, the progression is functional, multiplayer is tested, and the experience is visually polished.
+- Ownership works.
+- Shared destruction works.
+- Rewards are fair.
+- No critical duplication exploits.
+- Monster AI works with multiple players.
 
-Maintain a DEVELOPMENT_LOG.md documenting:
+Presentation:
 
-- Completed systems.
-- Current implementation state.
-- Technical decisions.
-- Known issues.
-- Testing results.
-- Remaining tasks.
+- Stud UI is consistent.
+- Animations work.
+- Audio works.
+- VFX work.
+- The game looks cohesive.
 
-At the end, provide a concise development report with:
+Performance:
 
-1. Implemented systems.
-2. Integrated assets.
-3. External modules.
-4. Multiplayer test results.
-5. Data persistence test results.
-6. Performance findings.
-7. Remaining limitations.
+- Mobile has been tested.
+- Physics is controlled.
+- NPC updates are optimized.
+- No critical performance bottlenecks remain.
 
-FINAL GOAL: CREATE A COMPLETE, POLISHED, MULTIPLAYER ROBLOX GAME — FEED THE BEAST.
+Quality:
+
+- No critical runtime errors.
+- No broken primary buttons.
+- No placeholder core systems.
+- No empty progression screens.
+- No fake functionality.
+- No unnecessary duplicated assets.
+
+---
+
+33. FINAL DELIVERY REPORT
+
+At the end of development, provide:
+
+1. Complete list of implemented systems.
+2. World completion report.
+3. Monster species and animation report.
+4. Destruction system architecture.
+5. Free assets integrated.
+6. Asset licensing report.
+7. External modules and dependencies.
+8. Stud UI completion report.
+9. Data persistence test results.
+10. Multiplayer test results.
+11. Security audit findings.
+12. Mobile performance findings.
+13. Remaining limitations.
+14. Exact files and modules created or modified.
+
+Include honest evidence of testing.
+
+Do not declare completion if a core system remains unfinished.
+
+---
+
+34. FINAL DIRECTIVE
+
+Work as a professional autonomous Roblox development studio.
+
+Research first.
+
+Inspect the project.
+
+Use existing free assets intelligently.
+
+Create original systems where free assets are insufficient.
+
+Maintain one consistent visual direction.
+
+Build the actual complete gameplay experience.
+
+Use a polished STUD UI.
+
+Prioritize the monster and destruction mechanics.
+
+Do not turn the game into a generic simulator.
+
+Do not leave unfinished features.
+
+Do not create unnecessary features simply to increase the size of the project.
+
+Do not stop after implementation without testing.
+
+Do not ask the user to manually fix routine technical problems.
+
+Do not fabricate progress or testing results.
+
+THE FINAL OBJECTIVE IS A COMPLETE, POLISHED, MULTIPLAYER ROBLOX GAME THAT PLAYERS WANT TO RETURN TO.
+
+FEED THE BEAST
+
+DESTROY THE CANDY WORLD.
+COLLECT THE FOOD.
+FEED YOUR MONSTER.
+KEEP THE BEAST UNDER CONTROL.
