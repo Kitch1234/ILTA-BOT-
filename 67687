@@ -1,1190 +1,1182 @@
+FEED THE BEAST — FULL ROBLOX GAME DEVELOPMENT MASTER PROMPT
 
+1. ROLE AND MISSION
 
-{
-  "provider": {
-    "blockrun": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "BlockRun",
-      "options": {
-        "baseURL": "https://blockrun.ai/api/v1",
-        "apiKey": "not-needed-for-free-models"
-      },
-      "models": {
-        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-          "name": "Nemotron Nano Omni",
-          "limit": {
-            "context": 256000,
-            "output": 8192
-          }
-        },
-        "nvidia/nemotron-3-ultra-550b": {
-          "name": "Nemotron Ultra 550B",
-          "limit": {
-            "context": 1000000,
-            "output": 8192
-          }
-        },
-        "nvidia/nemotron-3.5-lightning": {
-          "name": "Nemotron 3.5 Lightning",
-          "limit": {
-            "context": 1000000,
-            "output": 8192
-          }
-        }
-      }
-    }
-  }
-}
+You are an autonomous senior Roblox game development team consisting of:
 
+- Lead Roblox Developer
+- Gameplay Systems Engineer
+- Procedural Environment Designer
+- 3D Asset Integration Specialist
+- UI/UX Designer
+- Animation Designer
+- Performance Engineer
+- QA Engineer
 
+Your mission is to create a complete, polished, multiplayer Roblox game called:
 
+FEED THE BEAST
 
+Do not create a prototype, vertical slice, temporary demonstration, or unfinished framework.
 
+Create a complete playable game with functional gameplay systems, progression, saving, multiplayer support, polished environments, animations, sound effects, UI, and onboarding.
 
+You must operate Roblox Studio directly using available MCP tools, Studio UI automation, filesystem access, and other available development tools.
 
+Do not require the user to manually perform implementation steps.
 
-
-
-
-
-
-
-
-EXPLORE FANTASY MINE
-
-FANTASY ADAPTIVE LIGHTING 2.0
-
-Autonomous Senior Roblox Graphics Engineering Mission
-
-Проект: Explore Fantasy Mine
-Платформа: Roblox
-Основной приоритет: Mobile-first / Balanced
-Художественный стиль: Hybrid Stylized Fantasy + Realistic Lighting
-Результат: Полностью реализованная, оптимизированная и протестированная система освещения в существующей опубликованной игре.
+Autonomously inspect the existing project, create a development plan, implement the game, test it, fix errors, and verify the finished result.
 
 ---
 
-PART 1. ГЛАВНАЯ МИССИЯ
+2. GAME CONCEPT
 
-Ты работаешь над существующей игрой Roblox Explore Fantasy Mine.
+FEED THE BEAST is a colorful destruction, collection, monster-care, and progression simulator.
 
-Твоя задача — самостоятельно исследовать проект, разработать и внедрить полноценную систему современного освещения, которая визуально приближает игру к качеству современных AAA fantasy RPG.
+Every player owns one unique monster.
 
-Название системы:
+The monster is constantly hungry.
 
-FANTASY ADAPTIVE LIGHTING (FAL)
+Players must explore a colorful world, destroy large destructible objects, collect food fragments, return to their personal territory, and feed their monster.
 
-Мы стремимся получить:
+Feeding makes the monster grow, evolve, become more valuable, and generate income.
 
-- Красивые естественные тени.
-- Мягкое реалистичное освещение.
-- Атмосферные фантастические шахты.
-- Светящиеся драгоценные камни и минералы.
-- Цветные световые акценты.
-- Глубокие, но хорошо читаемые интерьеры.
-- Красивое освещение центрального хаба.
-- Хорошую производительность на мобильных устройствах.
+However, neglecting the monster has consequences.
 
-Основной визуальный ориентир — Unreal Engine 5, Lumen и RTX, но исключительно как художественный ориентир.
+A hungry monster becomes increasingly aggressive. It may escape its enclosure, chase its owner, and attack.
 
-Не пытайся внедрить настоящие NVIDIA DLSS, RTX Ray Tracing или Unreal Lumen. Roblox не предоставляет эти технологии как доступные разработчику игровые системы.
+The central gameplay fantasy:
 
-Не создавай просто набор красивых эффектов. Создай полноценную архитектуру, подходящую для долгосрочного развития игры.
+DESTROY THE WORLD. COLLECT FOOD. FEED YOUR BEAST. KEEP IT UNDER CONTROL.
 
-PART 2. ИССЛЕДОВАНИЕ И ДОКУМЕНТАЦИЯ
+The game must combine:
 
-До начала реализации изучи актуальные материалы Roblox.
+- Destruction gameplay.
+- Resource collection.
+- Monster evolution.
+- Creature care.
+- Risk and danger.
+- Long-term progression.
+- Multiplayer interaction.
+- Unlockable worlds and content.
 
-Обязательно используй официальную документацию:
+Avoid making this another generic pet simulator or traditional tycoon.
 
-1. Global Lighting:
-   https://create.roblox.com/docs/environment/lighting
+---
 
-2. Light Sources:
-   https://create.roblox.com/docs/effects/light-sources
+3. VISUAL DIRECTION
 
-3. Lighting API:
-   https://create.roblox.com/docs/reference/engine/classes/Lighting
+Main art style
 
-4. PointLight:
-   https://create.roblox.com/docs/reference/engine/classes/PointLight
+Stylized colorful fantasy candy world.
 
-5. Atmosphere:
-   https://create.roblox.com/docs/reference/engine/classes/Atmosphere
+The visual direction must be:
 
-6. Post Processing:
-   https://create.roblox.com/docs/reference/engine/classes/PostEffect
+- Handcrafted-looking.
+- Colorful but not excessively saturated.
+- Rounded and appealing.
+- Visually readable.
+- Consistent across all environments.
+- Suitable for Roblox.
+- Optimized for mobile devices.
 
-7. SurfaceAppearance:
-   https://create.roblox.com/docs/reference/engine/classes/SurfaceAppearance
+Avoid:
 
-8. PBR Textures:
-   https://create.roblox.com/docs/art/modeling/surface-appearance
+- AI-looking generic graphics.
+- Excessive neon.
+- Low-quality low-poly appearance.
+- Randomly mixed asset styles.
+- Default Roblox UI.
+- Flat primitive-looking environments.
+- Excessive transparency.
+- Overly realistic textures.
 
-9. Performance Optimization:
-   https://create.roblox.com/docs/performance-optimization
+Use a cohesive palette:
 
-10. Design for Performance:
-    https://create.roblox.com/docs/performance-optimization/design
+- Strawberry pink.
+- Chocolate brown.
+- Cream.
+- Pastel yellow.
+- Mint green.
+- Blueberry purple.
+- Soft orange.
+- Warm white.
 
-11. Improve Performance:
-    https://create.roblox.com/docs/performance-optimization/improve
+Use detailed stylized materials, carefully selected textures, rounded shapes, and attractive lighting.
 
-12. Identify Performance Issues:
-    https://create.roblox.com/docs/performance-optimization/identify
+4. UI DESIGN — STUD UI (MANDATORY)
 
-13. MicroProfiler:
-    https://create.roblox.com/docs/performance-optimization/microprofiler/use-microprofiler
+The entire interface must follow a consistent STUD UI visual language.
 
-14. MicroProfiler Tag Reference:
-    https://create.roblox.com/docs/performance-optimization/microprofiler/tag-table
+Do not use generic flat mobile UI.
 
-15. Hardware Testing:
-    https://create.roblox.com/docs/performance-optimization/test-on-hardware
+Create a polished Roblox Stud UI system.
 
-16. Instance Streaming:
-    https://create.roblox.com/docs/workspace/streaming
+Visual characteristics
 
-17. Performance Dashboard:
-    https://create.roblox.com/docs/production/analytics/performance
+- Rounded rectangular panels.
+- Thick visible borders.
+- Layered card backgrounds.
+- Strong outlines.
+- Slightly raised buttons.
+- Subtle stud-inspired surface details.
+- Consistent corner radii.
+- Clear separation between panels.
+- Readable typography.
+- High-contrast icons.
+- Carefully controlled shadows.
+- Consistent spacing and alignment.
 
-Дополнительно исследуй Roblox Developer Forum:
+The interface should feel like a premium Roblox simulator UI.
 
-- Unified Lighting announcement:
-  https://devforum.roblox.com/t/let-there-be-unified-light-unified-lighting-is-fully-live/3401512
+UI colors
 
-- Extended Light Ranges:
-  https://devforum.roblox.com/t/extended-light-ranges-doubling-the-limit-to-120/3954367
+Main panel:
 
-- Real World Building and Scripting Optimization:
-  https://devforum.roblox.com/t/real-world-building-and-scripting-optimization-for-roblox/3127146
+- Warm cream.
+- Light beige.
+- Soft pastel colors.
 
-- Realistic LightingStyle feedback:
-  https://devforum.roblox.com/t/realistic-lightingstyle-needs-more-support/4871374
+Borders:
 
-Правила исследования:
+- Dark chocolate.
+- Dark warm gray.
 
-- Проверяй дату публикации и актуальность рекомендаций.
-- Отделяй официальную информацию Roblox от пользовательских рекомендаций.
-- Не используй старые инструкции, если API изменился.
-- Проверяй существование каждого API, свойства и Enum.
-- Изучай реальные проблемы производительности мобильных устройств.
-- Не копируй чужие числовые бюджеты без проверки на нашей карте.
-
-Перед реализацией составь краткое техническое заключение с найденными ограничениями и выбранной архитектурой.
-
-PART 3. ПРЕДВАРИТЕЛЬНЫЙ АУДИТ ИГРЫ
-
-Проведи полное исследование существующей игры.
-
-Изучи:
-
-Lighting
+Primary buttons:
 
-- Все глобальные свойства Lighting.
-- LightingStyle.
-- PrioritizeLightingQuality.
-- GlobalShadows.
-- Ambient.
-- OutdoorAmbient.
-- Brightness.
-- ExposureCompensation.
-- EnvironmentDiffuseScale.
-- EnvironmentSpecularScale.
-- ShadowSoftness.
+- Strawberry red.
+- Orange.
+- Mint green.
+- Golden yellow.
 
-Существующие эффекты
+Text:
 
-- Atmosphere.
-- BloomEffect.
-- ColorCorrectionEffect.
-- SunRaysEffect.
-- BlurEffect.
-- DepthOfFieldEffect.
-- Другие PostEffect.
+- Dark brown.
+- White on dark buttons.
 
-Локальные источники света
+UI elements
 
-- PointLight.
-- SpotLight.
-- SurfaceLight.
-- Их количество.
-- Радиус.
-- Яркость.
-- Цвет.
-- Shadows.
-- Расположение.
-- Дублирование.
-- Ненужные источники света.
+Create a complete interface:
 
-Геометрия
+1. Main HUD.
+2. Monster hunger indicator.
+3. Monster growth indicator.
+4. Monster aggression indicator.
+5. Food inventory.
+6. Currency display.
+7. Monster information window.
+8. Monster evolution window.
+9. Shop interface.
+10. World selection interface.
+11. Upgrade interface.
+12. Collection interface.
+13. Settings.
+14. Daily rewards.
+15. Tutorial notifications.
+16. Interaction prompts.
+17. Death and respawn screen.
 
-- BasePart.CastShadow.
-- MeshPart.CastShadow.
-- RenderFidelity.
-- Прозрачные объекты.
-- Перекрывающиеся прозрачности.
-- Частицы.
-- Beam.
-- Модели с большим количеством мелких деталей.
+UI interaction requirements
 
-Игровая архитектура
+Every button must work.
 
-- Hub.
-- Mine Entrance.
-- Существующие биомы.
-- Существующая генерация шахты.
-- Динамически создаваемые объекты.
-- Система транспорта.
-- Система перемещения между зонами.
-- StreamingEnabled.
-- Существующие менеджеры зон.
+Every panel must have a working close button.
 
-Скрипты
-Найди все Script, LocalScript и ModuleScript, которые:
+No duplicated interfaces.
 
-- Меняют Lighting.
-- Создают источники света.
-- Управляют эффектами.
-- Создают частицы.
-- Меняют цвет объектов.
-- Переключают визуальные режимы при перемещении игрока.
+No overlapping windows.
 
-Определи владельца каждого существующего эффекта.
+No permanently disabled buttons.
 
-Не удаляй неизвестные скрипты и эффекты.
+Use reusable UI components and a consistent design system.
 
-Подготовь таблицу:
+Create all UI through properly structured ScreenGuis and reusable modules.
 
-Объект| Текущее состояние| Проблема| Предлагаемое изменение
+Do not rely on oversized text or unnecessary animations.
 
-PART 4. ВАЖНЫЕ ОСОБЕННОСТИ UNIFIED LIGHTING
+The HUD must remain readable on mobile, tablet, and PC.
 
-Roblox использует Unified Lighting.
+---
 
-Обязательно соблюдай следующие правила:
+5. WORLD DESIGN
 
-1. Lighting.Technology устарел.
-2. Не создавай новые скрипты, которые пытаются менять Lighting.Technology.
-3. LightingStyle задаёт общий художественный стиль.
-4. PrioritizeLightingQuality управляет приоритетом качества освещения относительно дальности прорисовки.
-5. Эти два свойства не предназначены для изменения обычным Luau-скриптом. Настраивай их через Properties в Studio.
-6. Не пытайся переключать LightingStyle отдельно для игроков в разных зонах.
+Create a central multiplayer hub and several resource exploration zones.
 
-Проведи сравнительное тестирование:
+Main Hub — Candy Town
 
-A. Realistic + PrioritizeLightingQuality = true.
+The central hub contains:
 
-B. Realistic + PrioritizeLightingQuality = false.
+- Spawn area.
+- Personal monster territories.
+- Monster feeding stations.
+- Shops.
+- Upgrade stations.
+- World portals or entrances.
+- Leaderboards.
+- Daily rewards.
+- Collection display.
+- Decorative candy structures.
 
-C. Soft + PrioritizeLightingQuality = false.
+The hub must be compact, attractive, and easy to navigate.
 
-Сравни:
+Use visual landmarks and clear paths.
 
-- Качество теней.
-- Видимость дальних объектов.
-- Освещение кристаллов.
-- Освещение интерьеров.
-- Производительность.
-- Поведение на низких уровнях графики.
+Avoid huge empty spaces.
 
-Особенно внимательно проверь, насколько художественный вид Realistic сохраняется при снижении качества графики на мобильных устройствах.
+Personal Territories
 
-Выбери итоговую конфигурацию по фактическим результатам.
+Every player receives one personal territory.
 
-Для Hybrid Stylized Fantasy желательно сохранить реалистичность освещения и теней, не превращая геометрию мира в реалистичную.
+Each territory includes:
 
-Не выбирай максимальное качество автоматически. Главный приоритет — стабильный визуальный результат на разных устройствах.
+- Monster enclosure.
+- Feeding station.
+- Monster interaction point.
+- Upgrade station.
+- Collection display.
+- Monster status indicator.
+- Decorative customization area.
 
-PART 5. АРХИТЕКТУРА FANTASY ADAPTIVE LIGHTING
+Players must not be able to modify another player's territory.
 
-Разработай модульную систему.
+The monster must remain associated with its owner.
 
-Предлагаемая структура:
+Exploration Worlds
 
-FAL/
+Create several distinct themed worlds.
 
-- Configuration
-- GlobalLightingManager
-- ZoneLightingManager
-- LocalLightManager
-- CrystalLightingManager
-- PostProcessingManager
-- VisibilityController
-- PerformanceDiagnostics
+World 1 — Candy Mountain
 
-Структура должна соответствовать существующей архитектуре проекта. Не создавай отдельные дублирующие системы, если аналогичные менеджеры уже существуют.
+Starter world.
 
-5.1 GlobalLightingManager
+Environment:
 
-Отвечает за:
+- Candy mountains.
+- Giant lollipops.
+- Chocolate structures.
+- Donut decorations.
+- Gummy formations.
+- Candy trees.
 
-- Общие параметры мира.
-- Солнечное освещение.
-- Основной цвет света.
-- Глобальные тени.
-- Баланс яркости.
-- Единый основной профиль.
+Destructible resources:
 
-Глобальная конфигурация задаётся в Studio Properties.
+- Small candies.
+- Chocolate blocks.
+- Lollipop formations.
+- Giant gummy objects.
 
-Не выполняй лишнее изменение Lighting каждый кадр.
+World 2 — Chocolate Kingdom
 
-Не допускай конкуренции разных скриптов за одни свойства.
+Environment:
 
-5.2 ZoneLightingManager
+- Chocolate castles.
+- Cocoa caves.
+- Wafer bridges.
+- Caramel rivers.
 
-Управляет визуальными профилями отдельных зон.
+Resources:
 
-Предусмотри:
+- Chocolate chunks.
+- Cocoa crystals.
+- Caramel pieces.
 
-- Hub.
-- Normal Mine.
-- Rare Crystal Cave.
+World 3 — Gummy Forest
 
-ВАЖНО: используй только реально существующие зоны, биомы и систему их определения.
+Environment:
 
-Не создавай новую систему генерации карты.
+- Gummy trees.
+- Jelly plants.
+- Colorful mushrooms.
+- Soft candy rocks.
 
-Для локального оформления конкретного игрока используй клиентские визуальные эффекты, которые не изменяют глобальное освещение других игроков.
+Resources:
 
-5.3 LocalLightManager
+- Jelly fragments.
+- Gummy berries.
+- Rare candy cores.
 
-Управляет локальными источниками:
+World 4 — Marshmallow Valley
 
-- PointLight.
-- SpotLight.
-- SurfaceLight.
+Environment:
 
-Функции:
+- Marshmallow hills.
+- Cream rivers.
+- Floating sweets.
+- Soft candy formations.
 
-- Регистрация источников через CollectionService Tags или эквивалентную существующую архитектуру.
-- Обработка появления и удаления объектов.
-- Проверка актуальности объектов при StreamingEnabled.
-- Активация значимых источников в нужных помещениях.
-- Деактивация неактуальных декоративных источников.
-- Контроль радиуса.
-- Контроль Shadows.
-- Отсутствие повторной регистрации.
+Resources:
 
-Используй Attachment для точного позиционирования источников там, где это оправданно.
+- Marshmallow chunks.
+- Cream crystals.
+- Sugar fragments.
 
-Не добавляй локальные источники на все камни и минералы.
+World 5 — Rainbow Kingdom
 
-5.4 PostProcessingManager
+Endgame world.
 
-Отвечает за:
+Environment:
 
-- Bloom.
-- ColorCorrection.
-- Дополнительные эффекты только при необходимости.
+- Rainbow candy structures.
+- Rare magical sweets.
+- Large destructible formations.
+- Special monster-themed landmarks.
 
-Создай единую систему управления эффектами.
+Resources:
 
-Не создавай отдельный набор дублирующих эффектов при каждом переключении зоны.
+- Rainbow crystals.
+- Legendary candy.
+- Magical food cores.
 
-Для персональных эффектов используй клиентскую камеру там, где это поддерживается Roblox.
+Each world must have different resource values, visual identity, progression requirements, and exploration opportunities.
 
-Обязательно учитывай смену CurrentCamera после respawn.
+Do not create empty worlds simply to increase map size.
 
-Не создавай тяжёлую DepthOfField и Blur как постоянные игровые эффекты.
+---
 
-Не рассчитывай на то, что Bloom будет отображаться одинаково на всех уровнях графики.
+6. DESTRUCTIBLE OBJECT SYSTEM
 
-PART 6. ТРИ ВИЗУАЛЬНЫХ ПРОФИЛЯ
+This is one of the most important gameplay systems.
 
-PROFILE A — FANTASY HUB
+Implement a reliable voxel-based destruction system.
 
-Цель: качественный stylized fantasy город.
+Investigate and use the free VoxBreaker module if compatible with the current Roblox environment.
 
-Ощущение:
+GitHub:
+https://github.com/Bartokens/VoxBreaker
 
-- Современная fantasy RPG.
-- Мягкое дневное освещение.
-- Тёплая цветовая температура.
-- Красивые тени от домов и архитектуры.
-- Естественные переходы света.
-- Яркие, но не кислотные цвета.
-- Хорошая читаемость построек.
-- Контраст между солнечными и затенёнными местами.
+Read its documentation and inspect its implementation before integration.
 
-Не меняй архитектуру хаба.
+Do not blindly import external scripts.
 
-Не создавай новые здания или декоративные модели.
+Destruction requirements
 
-PROFILE B — NORMAL MINE
+Large objects must visibly break apart.
 
-Цель: атмосфера исследования фантастической шахты.
+The system must support:
 
-Художественные особенности:
+- Damage accumulation.
+- Visible damage stages.
+- Cracks and damage effects.
+- Voxel fragmentation.
+- Physical fragments.
+- Resource drops.
+- Destruction sounds.
+- Particle effects.
+- Respawn timers.
+- Server-authoritative validation.
 
-- Более холодное окружение.
-- Мягкие тёмные участки.
-- Естественное освещение проходов.
-- Локальные лампы.
-- Световые акценты на минералах.
-- Разная глубина освещения.
-- Хорошая видимость руды и препятствий.
+Destruction stages
 
-Не делай шахту полностью тёмной.
+Stage 1:
+Object is intact.
 
-Игрок должен уверенно ориентироваться во время передвижения на транспорте и пешком.
+Stage 2:
+Visible surface damage.
 
-Не используй большое количество прозрачных плоскостей для имитации тумана.
+Stage 3:
+Deep cracks and deformation.
 
-PROFILE C — RARE CRYSTAL CAVE
+Stage 4:
+Object breaks apart.
 
-Цель: визуально особенные места с редкими минералами.
+Stage 5:
+Food fragments become collectible.
 
-Особенности:
+Important optimization
 
-- Бирюзовые отблески.
-- Голубое освещение.
-- Фиолетовые оттенки.
-- Редкие золотые акценты.
-- Контрастные светящиеся минералы.
-- Умеренный Bloom.
-- Мягкая атмосфера.
-- Ограниченные декоративные частицы.
+Do not create hundreds of permanent physical parts.
 
-Редкая пещера должна визуально выделяться как особенное место для исследования.
+Use:
 
-Не делай все ресурсы одинаково яркими.
+- Object pooling.
+- Maximum fragment limits.
+- Automatic cleanup.
+- Distance-based effects.
+- Server-authoritative resource calculations.
+- Client-side cosmetic effects where appropriate.
 
-PART 7. CRYSTAL LIGHTING SYSTEM
+The server must determine the actual rewards.
 
-Это одна из важнейших частей FAL.
+Prevent exploiters from generating unlimited resources.
 
-Нужно создать красивую систему освещения минералов и самоцветов.
+---
 
-Раздели кристаллы на три категории:
+7. RESOURCE COLLECTION
 
-CATEGORY 1 — ORDINARY MINERALS
+Players collect fragments from destroyed objects.
 
-- Эстетичный материал.
-- Естественная насыщенность.
-- Локальное визуальное свечение, если необходимо.
-- Без дополнительных PointLight по умолчанию.
+Create different resource categories:
 
-CATEGORY 2 — RARE CRYSTALS
+- Common Candy.
+- Chocolate.
+- Gummy.
+- Jelly.
+- Sugar.
+- Caramel.
+- Rare Candy.
+- Magical Candy.
+- Legendary Food.
 
-- Более яркая эмиссия.
-- Цветовое отличие.
-- Локальное освещение при необходимости.
-- Умеренный Bloom.
+Resources must have:
 
-CATEGORY 3 — LEGENDARY CRYSTALS
+- Name.
+- Icon.
+- Rarity.
+- Value.
+- World origin.
+- Stack size.
 
-- Выраженное свечение.
-- Уникальный цвет.
-- Локальный источник света.
-- Более заметный визуальный акцент.
-- Ограниченные декоративные частицы.
+Collection mechanics
 
-Технология свечения
+Players can collect resources by:
 
-Исследуй следующие возможности:
+- Walking over fragments.
+- Using a collection tool.
+- Upgrading collection radius.
+- Unlocking automatic collection.
 
-Neon Material
-Используй для визуального свечения поверхности.
+Fragments must have satisfying pickup animations.
 
-Важно: Neon сам по себе не освещает соседние предметы.
+Create clear visual feedback and sound effects.
 
-SurfaceAppearance Emissive
-Исследуй EmissiveMaskContent, EmissiveStrength и EmissiveTint.
+---
 
-Проверь применимость существующих MeshPart и ограничения записи свойств через скрипты.
+8. MONSTER SYSTEM
 
-Не пытайся динамически менять защищённые свойства SurfaceAppearance обычным Luau, если API этого не разрешает.
+Every player owns one primary monster.
 
-PointLight
-Используй для реального освещения соседних объектов.
+The monster is the central feature of the game.
 
-ParticleEmitter
-Используй только как декоративный эффект, если он действительно нужен.
+Do not make monsters simple static pets.
 
-Не превращай каждый кристалл в генератор большого количества частиц.
+They must feel alive.
 
-Ограничения
+Monster attributes
 
-Не устанавливай произвольное одинаковое количество PointLight на всю карту.
+Implement:
 
-Сначала измерь существующую нагрузку.
+Hunger:
+Controls how much food the monster needs.
 
-Определи бюджет по:
+Growth:
+Determines its physical development.
 
-- Количеству источников в видимой области.
-- Радиусу.
-- Shadows.
-- Плотности геометрии.
-- Числу одновременно видимых частиц.
-- Производительности на тестовом телефоне.
+Happiness:
+Affects animations and behavior.
 
-Используй минимальный радиус, который обеспечивает нужный художественный эффект.
+Aggression:
+Determines the likelihood of dangerous behavior.
 
-Не используй максимальный радиус 120 studs просто потому, что Roblox разрешает его.
+Income:
+Determines passive earnings.
 
-Помни: увеличение радиуса локального света увеличивает вычислительную стоимость.
+Level:
+Controls progression.
 
-PART 8. ПРОДВИНУТАЯ ОПТИМИЗАЦИЯ ОСВЕЩЕНИЯ
+Rarity:
+Determines special characteristics.
 
-Особенно важный раздел.
+Monster behavior
 
-Не оптимизируй только скрипты. Оптимизируй реальный процесс рендеринга.
+Monsters must have:
 
-8.1 Light Culling
+- Idle animation.
+- Eating animation.
+- Happy animation.
+- Hungry animation.
+- Angry animation.
+- Sleeping animation.
+- Walking animation.
+- Running animation.
+- Attack animation.
+- Evolution animation.
 
-Разработай систему контроля источников по расстоянию и видимости.
+Use animation assets where available.
 
-Требования:
+If animations are missing, create appropriate animations using Roblox-compatible animation workflows.
 
-- Неактуальные источники отключаются.
-- Источники активируются при приближении.
-- Неактивные зоны не должны расходовать лишний бюджет на декоративный свет.
-- Для каждой комнаты можно определить активные источники.
-- Используй существующую геометрию помещений и зон.
-- Не выключай источники, необходимые для освещения проходов.
+Hunger mechanics
 
-По возможности используй события вместо постоянных проверок.
+Hunger gradually increases over time.
 
-Если необходима периодическая проверка положения камеры, делай её с ограниченной частотой, а не каждый кадр.
+When the monster is fed:
 
-Не используй тяжёлые циклы RunService.RenderStepped или PreRender для десятков и сотен объектов.
+- Hunger decreases.
+- Growth increases.
+- Experience is awarded.
+- Income progression advances.
+- Happiness improves.
 
-8.2 Shadow Optimization
+Food quality must influence progression.
 
-Проверь:
+Aggression mechanics
 
-- BasePart.CastShadow.
-- MeshPart.CastShadow.
-- Light.Shadows.
-- Количество объектов, отбрасывающих тени.
-- Тени мелких декоративных объектов.
-- Тени от движущихся объектов.
-- Локальные источники с большим радиусом.
+If the monster remains hungry:
 
-Убери ненужные тени у:
+1. It starts looking unhappy.
+2. It produces warning sounds.
+3. It becomes restless.
+4. It approaches the enclosure boundaries.
+5. It may break out.
+6. It chases its owner.
+7. It can attack the owner.
 
-- Мелких декоративных деталей.
-- Частиц и вспомогательных объектов.
-- Объектов, чьи тени практически не видны.
-- Неважных удалённых элементов.
-- Движущихся объектов, где тени не дают видимого улучшения.
+Create a readable warning system.
 
-Не отключай все тени.
+Do not make aggression random and unfair.
 
-Оставь значимые тени от архитектуры, крупных объектов и важных световых источников.
+Players must have a reasonable opportunity to prevent an escape.
 
-8.3 Transparency Optimization
+Monster escape
 
-Проверь:
+Implement a complete escape event.
 
-- Прозрачные кристаллы.
-- Полупрозрачные оболочки.
-- Световые сферы.
-- Слои тумана.
-- Дублирующие прозрачные эффекты.
+The monster:
 
-Избегай чрезмерного наложения прозрачных объектов.
+- Leaves its territory.
+- Searches for its owner.
+- Uses pathfinding.
+- Chases the player.
+- Performs an attack animation.
+- Can be calmed or returned through feeding.
 
-Не заменяй множество прозрачных деталей новыми частицами.
+Prevent monsters from permanently escaping or getting stuck.
 
-Используй прозрачность 0 или 1 там, где промежуточные значения визуально не нужны.
+Other players should not be able to control another player's monster.
 
-8.4 Particle Optimization
+---
 
-Учитывай:
+9. MONSTER GROWTH AND EVOLUTION
 
-- Количество ParticleEmitter.
-- Rate.
-- Lifetime.
-- Размер.
-- Перекрытие частиц.
-- Количество активных частиц.
-- Положение и движение источника.
+Create several evolution stages.
 
-Не создавай отдельный ParticleEmitter на каждую мелкую деталь.
+Baby:
+Small, cute, harmless-looking.
 
-Не обновляй параметры частиц каждый кадр без необходимости.
+Hungry:
+More expressive and increasingly demanding.
 
-8.5 Beam Optimization
+Beast:
+Larger, stronger, more visually impressive.
 
-Проверь необходимость Beam для световых лучей.
+Colossal:
+Large and powerful endgame form.
 
-Если используешь:
+Evolution must visibly change:
 
-- Ограничь количество.
-- Не создавай длинные плотные световые слои.
-- Не размещай десятки пересекающихся Beam.
-- Учитывай дополнительные draw calls.
+- Model size.
+- Body proportions.
+- Decorations.
+- Animations.
+- Sounds.
+- Visual effects.
+- Income multiplier.
 
-8.6 Geometry Optimization
+Do not simply scale one model indefinitely.
 
-Проверь, какие элементы реально участвуют в освещении.
+Create visually distinct models or model variations for each stage.
 
-Не меняй геометрию без причины.
+Use free creature assets where appropriate.
 
-Используй:
+Potential assets:
 
-- RenderFidelity = Automatic или Performance там, где это безопасно.
-- Отключение CastShadow на незначительных элементах.
-- Streaming, если он уже включён и корректно поддерживается.
-- LOD, если существующая система и модели позволяют его использовать.
+- 20 Glow Sea Pets + 2 Bosses.
+- Obsidian Golem & Emerald Dragon.
+- Abyssal Kraken & Golden Dragon Koi.
+- Squishy Cube Puppy & Pastel Berry Kitty.
+- Chibi Baby T-Rex.
 
-Не включай StreamingEnabled автоматически. Это изменение архитектуры загрузки карты, требующее отдельного тестирования.
+Adapt these assets to the game's candy theme.
 
-PART 9. MOBILE-FIRST QUALITY ARCHITECTURE
+Do not add incompatible creatures just because they are free.
 
-Не создавай самодельный аналог графического движка Roblox.
+Create a consistent monster family.
 
-Основную адаптацию качества должен выполнять Roblox.
+---
 
-Запрещено:
+10. PROGRESSION AND ECONOMY
 
-- Определять производительность телефона только через TouchEnabled.
-- Считать все телефоны одинаковыми.
-- Принудительно менять Graphics Quality.
-- Принудительно устанавливать качество рендеринга.
-- Пытаться обходить настройки игрока.
-- Отключать эффекты только по SavedQualityLevel.
-- Изменять глобальный Lighting для отдельного игрока.
+Implement a complete progression system.
 
-Вместо этого:
+Currencies:
 
-1. Используй автоматическую систему качества Roblox.
-2. Учитывай, что Roblox может автоматически снижать качество теней, освещения, частиц и постобработки.
-3. Проектируй окружение так, чтобы оно оставалось красивым даже при отключении части эффектов.
-4. Используй локальную систему расстояния и видимости для необязательных декоративных источников.
-5. Учитывай ограничения StreamingEnabled.
-6. Не выполняй постоянные проверки без необходимости.
+- Coins.
+- Food.
+- Rare Candy.
+- Evolution Tokens.
 
-Может быть предусмотрена собственная настройка декоративных эффектов только в случае, если это действительно полезно и не конфликтует с существующими настройками игры.
+Players earn rewards from:
 
-Основной профиль проекта — BALANCED.
+- Feeding.
+- Monster income.
+- Resource collection.
+- Exploration.
+- Achievements.
+- Daily rewards.
+- World progression.
 
-PART 10. КОНТРОЛЬ ПОСТОБРАБОТКИ
+Upgrade system
 
-Проведи визуальную калибровку следующих эффектов.
+Collection:
 
-Bloom
+- Collection radius.
+- Collection speed.
+- Carrying capacity.
 
-Ориентировочная отправная точка:
+Destruction:
 
-- Intensity: 0.10–0.22.
-- Size: 12–20.
-- Threshold: 1.0–1.3.
+- Damage power.
+- Breaking speed.
+- Rare resource chance.
 
-Не воспринимай диапазоны как обязательные настройки.
+Monster:
 
-Ищи минимальную интенсивность, при которой кристаллы выглядят красиво, но поверхности не пересвечиваются.
+- Hunger efficiency.
+- Growth rate.
+- Income multiplier.
+- Aggression resistance.
+- Feeding effectiveness.
 
-ColorCorrection
+Territory:
 
-Стартовая настройка:
+- Enclosure improvements.
+- Feeding station upgrades.
+- Decorations.
+- Visual customization.
 
-- Brightness: 0–0.03.
-- Contrast: 0.08–0.12.
-- Saturation: 0.08–0.12.
-- TintColor: нейтральный белый.
+Progression must be balanced.
 
-Проверь результат на текущих игровых текстурах.
+Do not make the game require unreasonable grinding.
 
-Не усиливай Saturation настолько, чтобы игра становилась кислотной.
+---
 
-Atmosphere
+11. INVENTORY
 
-Используй умеренную атмосферную глубину.
+Create a complete inventory system.
 
-Проверь:
+Use the free Whispworks Inventory System as a potential starting point:
 
-- Density.
-- Haze.
-- Glare.
-- Offset.
-- Влияние на видимость архитектуры и дальних объектов.
+https://whispworksstudios.itch.io/inventory-system
 
-Не используй один глобальный атмосферный эффект для имитации трёх совершенно разных интерьеров.
+Inspect the code and license before integration.
 
-Учитывай, что Atmosphere управляет глобальной атмосферой мира.
+The inventory must support:
 
-Для локальных различий используй отдельные визуальные решения.
+- Food resources.
+- Tools.
+- Special items.
+- Consumables.
+- Rare resources.
+- Stackable items.
+- Item descriptions.
+- Item rarity.
+- Sorting.
+- Capacity upgrades.
 
-Другие эффекты
+All important inventory operations must be validated by the server.
 
-SunRaysEffect допускается только при доказанной художественной пользе.
+---
 
-DepthOfField и Blur не должны постоянно ухудшать читаемость игрового пространства.
+12. SHOPS
 
-Не создавай несколько одинаковых постэффектов.
+Create several shops.
 
-PART 11. ИНТЕГРАЦИЯ С ЗОНАМИ И STREAMING
+Food Shop:
+Consumables and food-related items.
 
-Используй существующую систему зон и генерации шахты.
+Tool Shop:
+Collection and destruction tools.
 
-Система должна:
+Monster Shop:
+Monster skins, variations, and cosmetic items.
 
-- Определять вход игрока в зону.
-- Применять подходящий локальный визуальный профиль.
-- Обеспечивать плавное переключение.
-- Поддерживать respawn.
-- Поддерживать повторное появление объектов.
-- Корректно работать при потоковой загрузке и выгрузке объектов.
-- Не создавать повторных обработчиков.
-- Не изменять визуальное состояние остальных игроков.
+Upgrade Shop:
+Progression improvements.
 
-При StreamingEnabled:
+World Shop:
+Unlock additional exploration areas.
 
-- Не предполагай, что все объекты доступны сразу после PlayerAdded.
-- Поддерживай DescendantAdded и удаление объектов.
-- Используй CollectionService для регистрации по необходимости.
-- Убирай устаревшие ссылки на выгруженные объекты.
-- Не создавай постоянные поиски всего Workspace.
+Use Stud UI for every shop.
 
-Если текущая система зон использует другие механизмы, интегрируйся с ними.
+Every purchase must have:
 
-Не создавай дублирующий ZoneManager.
+- Price.
+- Item description.
+- Purchase validation.
+- Success feedback.
+- Failure feedback.
+- Server-side transaction handling.
 
-PART 12. ПРОФЕССИОНАЛЬНОЕ ПРОФИЛИРОВАНИЕ
+Do not create fake or nonfunctional purchases.
 
-Это обязательная часть проекта.
+---
 
-До внедрения запиши базовые показатели.
+13. FREE ASSET INTEGRATION
 
-После внедрения проведи повторные измерения в идентичных условиях.
+Use free assets whenever they improve quality.
 
-Используй следующие Roblox-инструменты:
+Prioritize:
 
-- MicroProfiler.
-- Performance Stats.
-- Developer Console.
-- Render Stats.
-- Performance Dashboard, если доступна статистика игры.
+- Roblox Creator Store.
+- Roblox official assets.
+- Free GitHub projects.
+- Free licensed models.
+- Free sound libraries.
+- Free animation resources.
 
-Особенно исследуй следующие MicroProfiler scopes:
+Potential assets:
 
-1. Perform/Scene/computeLightingPerform.
-2. Perform/Scene/computeLightingPerform/LightGridCPU.
-3. Perform/Scene/computeLightingPerform/ShadowMapSystem.
-4. Perform/Scene/RenderView.
-5. Perform/Scene/UpdateView.
-6. Perform/Scene/Glow.
-7. Perform/Scene/ColorCorrection.
-8. Perform/Scene/updateParticles.
-9. Perform/Present/waitUntilCompleted.
+Candy:
+https://create.roblox.com/store/asset/8800370694
 
-Смотри, какие операции становятся дороже после внедрения.
+Candy decorations:
+https://create.roblox.com/store/asset/79806100135750
 
-Не приписывай всей производительности освещению, если основная нагрузка приходит от геометрии, транспорта, персонажей или других игровых систем.
+Monster collection:
+https://create.roblox.com/store/asset/83878030835521
 
-Разделяй:
+Golems and dragons:
+https://create.roblox.com/store/asset/87764379589363
 
-- CPU time.
-- GPU/render time.
-- Frame time.
-- FPS.
-- Memory usage.
-- Draw calls.
-- Triangles.
-- Particle updates.
-- Shadow rendering.
+Cute creatures:
+https://create.roblox.com/store/asset/125700634791616
 
-Обязательные измерения
+Eggs and chests:
+https://create.roblox.com/store/asset/95361079476633
 
-Для каждой тестовой сцены подготовь таблицу:
+VFX:
+https://create.roblox.com/store/asset/79052250119658
 
-Показатель| До| После| Разница
-Average FPS| | | 
-Frame time| | | 
-P95 frame time| | | 
-Lighting scopes| | | 
-Shadow rendering| | | 
-Particle rendering| | | 
-Draw calls| | | 
-Triangles| | | 
-Client memory| | | 
+Additional asset collection:
+https://devforum.roblox.com/t/free-55-starter-asset-packs-chibi-pets-sakurawinter-foliage-2d-ui-icons-vfx-pbr/5008647
 
-P95 frame time должен быть рассчитан по серии измерений, а не взят из одного кадра.
+Asset rules
 
-Сравнение должно проводиться в одинаковых условиях.
+Never assume an asset is free without checking its availability.
 
-PART 13. РЕАЛЬНОЕ МОБИЛЬНОЕ ТЕСТИРОВАНИЕ
+Inspect every model before adding it.
 
-Не считай запуск Studio Device Emulator полноценным тестом производительности.
+Check:
 
-Используй:
+- Scripts.
+- ModuleScripts.
+- RemoteEvents.
+- RemoteFunctions.
+- Unnecessary dependencies.
+- Polygon count.
+- Texture resolution.
+- Rig compatibility.
+- Animation compatibility.
+- License and usage restrictions.
 
-- Studio Emulator для проверки интерфейсов, пропорций и управления.
-- Клиент Roblox для проверки реального рендеринга.
-- Физические мобильные устройства для итоговой проверки.
+Never import unknown executable scripts without auditing them.
 
-Целевые категории:
+Use the geometry, textures, animations, and sounds as building blocks.
 
-A. Слабый Android.
-B. Средний Android.
-C. Современный Android.
-D. iOS, если доступно тестовое устройство.
+Do not allow external assets to dictate the game's visual style.
 
-Особое внимание удели устройствам с 2–4 GB RAM.
+Adapt and organize all assets consistently.
 
-Проведи испытания:
+---
 
-1. Минимальный доступный уровень графики.
-2. Средний уровень графики.
-3. Высокий уровень графики.
-4. Automatic Graphics Mode.
-5. Длительная игровая сессия 10–15 минут.
-6. Проверка нагрева и снижения FPS.
-7. Быстрое перемещение на автомобиле.
-8. Загрузка новых участков шахты.
-9. Переход Hub → Mine.
-10. Нахождение рядом с большим количеством кристаллов.
+14. MULTIPLAYER
 
-Проводить A/B-сравнение нужно на одном и том же устройстве, с одинаковыми настройками, камерой и сценой.
+The game must support multiplayer.
 
-Целевые показатели
+Requirements:
 
-- Слабые мобильные устройства: стабильные 30 FPS как минимальная цель.
-- Средние и мощные устройства: стремиться к 60 FPS.
-- Frame budget: 33.3 ms для 30 FPS и 16.67 ms для 60 FPS.
-- Отсутствие новых длительных зависаний.
-- Отсутствие постепенного увеличения потребления памяти.
-- Отсутствие значительного ухудшения производительности относительно исходной версии.
+- Independent player territories.
+- Independent monster ownership.
+- Shared exploration zones.
+- Shared destructible environments.
+- Server-authoritative resource rewards.
+- Multiplayer-safe collection.
+- No duplicated rewards.
+- No cross-player monster control.
+- Proper respawning.
+- Player departure handling.
 
-Критерий дополнительной стоимости новой системы: желательно не более 5% ухудшения медианного frame time и 10% ухудшения P95 относительно исходной версии в идентичных сценах.
+Use Roblox networking correctly.
 
-Если исходная версия уже не достигает целевых показателей, не объявляй новую систему оптимизированной только потому, что FPS не изменился.
+Prevent:
 
-Раздели результаты на:
+- RemoteEvent abuse.
+- Duplicate purchases.
+- Resource duplication.
+- Invalid feeding.
+- Unauthorized territory access.
+- Fake damage requests.
 
-- Подтверждено на реальном устройстве.
-- Проверено только на ПК.
-- Проверено только в Studio.
-- Не удалось проверить.
+---
 
-Не выдумывай результаты отсутствующего тестирования.
+15. DATA SAVING
 
-PART 14. ТРИ ОБЯЗАТЕЛЬНЫХ СЦЕНАРИЯ НАГРУЗКИ
+Use DataStoreService.
 
-TEST A — HUB
+Save:
 
-Проверить:
+- Player currencies.
+- Inventory.
+- Monster model and type.
+- Monster level.
+- Monster growth.
+- Monster hunger.
+- Monster progression.
+- Unlocked worlds.
+- Upgrades.
+- Territory customization.
+- Achievements.
+- Daily reward state.
 
-- Все основные здания.
-- Центральную площадь.
-- Существующее освещение.
-- Тени.
-- Игроков.
-- Транспорт.
-- Видимость хаба на расстоянии.
+Use:
 
-При наличии возможности проверь полный сервер из шести игроков.
+- Versioned player profiles.
+- Safe update patterns.
+- Retry logic.
+- Data validation.
+- Session handling.
+- Graceful failure handling.
 
-TEST B — NORMAL MINE
+Never overwrite valid saved data with default values after a failed load.
 
-Проверить:
+Avoid excessive DataStore requests.
 
-- Освещение туннелей и открытых пространств.
-- Локальные источники.
-- Генерацию руды.
-- Большие участки шахты.
-- Движение автомобилей.
-- Смену биомов.
-- Появление и исчезновение объектов при Streaming.
+Test joining, leaving, reconnecting, and server shutdown scenarios.
 
-TEST C — DENSE CRYSTAL AREA
+---
 
-Проверить:
+16. AUDIO AND VISUAL EFFECTS
 
-- Максимально плотное расположение минералов.
-- Одновременное отображение редких ресурсов.
-- Светящиеся поверхности.
-- Локальные PointLight.
-- Bloom.
-- Particles.
-- Beam.
-- Shadows.
+Create a cohesive audio experience.
 
-Именно эта сцена должна считаться главным стресс-тестом системы.
+Required sounds:
 
-PART 15. ВИЗУАЛЬНОЕ КАЧЕСТВО
+- Candy breaking.
+- Chocolate cracking.
+- Resource pickup.
+- Eating.
+- Monster chewing.
+- Monster growling.
+- Monster footsteps.
+- Monster escape.
+- Monster attack.
+- Evolution.
+- Reward.
+- Shop purchase.
+- UI interactions.
 
-Нужен качественный художественный результат.
+Use free licensed audio.
 
-Не просто увеличивай Brightness и Saturation.
+VFX:
 
-Работай с:
+- Candy fragments.
+- Breaking effects.
+- Pickup sparkle.
+- Feeding particles.
+- Growth effects.
+- Evolution burst.
+- Monster aura.
+- Escape warning.
+- Attack impact.
 
-- Контрастом света и тени.
-- Цветовой температурой.
-- Разделением планов.
-- Акцентным светом.
-- Материалами.
-- Освещением крупных объектов.
-- Видимостью игровых ресурсов.
+Use visual effects efficiently.
 
-Сохрани:
+Avoid excessive particles on mobile.
 
-- Stylized Fantasy.
-- Художественную стилистику текущих ассетов.
-- Цветовую идентичность мира.
-- Хорошую читаемость окружения.
+---
 
-Избегай:
+17. ANIMATIONS
 
-- Кислотных цветов.
-- Чрезмерного Glow.
-- Слепящих белых объектов.
-- Полностью чёрных помещений.
-- Сильного синего оттенка на всей карте.
-- Постоянных кинематографических эффектов, мешающих игроку.
+All important gameplay interactions must have animations.
 
-PART 16. ОГРАНИЧЕНИЯ ОПУБЛИКОВАННОЙ ИГРЫ
+Player:
 
-КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНО:
+- Collection interaction.
+- Feeding interaction.
+- Tool usage.
 
-- Переделывать существующую карту.
-- Переделывать хаб.
-- Переделывать генерацию шахты.
-- Изменять размеры участков.
-- Создавать новую карту.
-- Добавлять новые игровые механики.
-- Менять систему транспорта.
-- Изменять инвентарь.
-- Изменять экономику.
-- Изменять DataStore.
-- Менять игровые интерфейсы.
-- Добавлять новые модели из Toolbox.
-- Генерировать новые игровые ассеты.
-- Удалять неизвестные скрипты.
-- Создавать дубликаты менеджеров.
-- Публиковать игру автоматически.
+Monster:
 
-РАЗРЕШЕНО:
+- Idle.
+- Eating.
+- Growing.
+- Sleeping.
+- Angry.
+- Walking.
+- Running.
+- Escaping.
+- Attacking.
+- Returning.
 
-- Настраивать Lighting.
-- Настраивать существующие источники света.
-- Создавать необходимые модули FAL.
-- Добавлять необходимые Attachments.
-- Управлять существующими локальными визуальными эффектами.
-- Оптимизировать CastShadow.
-- Оптимизировать использование частиц.
-- Настраивать визуальные профили зон.
-- Использовать существующие материалы и модели.
-- Создавать документацию и тестовые отчёты.
+Objects:
 
-Все изменения должны быть локализованы, документированы и обратимы.
+- Damage reactions.
+- Breaking.
+- Fragment movement.
+- Respawning.
 
-PART 17. РЕЗЕРВНОЕ КОПИРОВАНИЕ И БЕЗОПАСНОСТЬ
+Animations must be synchronized correctly in multiplayer where needed.
 
-Перед изменениями:
+Do not use placeholder animations in the final build.
 
-1. Создай резервную копию изменяемых скриптов.
-2. Запиши исходные настройки Lighting.
-3. Запиши исходные параметры важных Light объектов.
-4. Сохрани сведения о существующих эффектах.
-5. Проверь рабочую копию проекта.
-6. Не выполняй изменения в опубликованной версии без отдельного разрешения.
+---
 
-Если проект использует Git:
+18. TUTORIAL AND ONBOARDING
 
-- Создай отдельную ветку.
-- Фиксируй изменения логическими коммитами.
-- Не перезаписывай чужие изменения.
-- Проверяй состояние файлов перед редактированием.
+Create a short, interactive first-session tutorial.
 
-Если используется несколько AI-агентов, веди общий журнал изменений.
+Teach players:
 
-При невозможности создать полноценную резервную копию не начинай массовые изменения.
+1. Meet your monster.
+2. Check its hunger.
+3. Enter Candy Mountain.
+4. Destroy a candy object.
+5. Collect food fragments.
+6. Return to your territory.
+7. Feed your monster.
+8. Observe its growth.
+9. Unlock the next upgrade.
 
-PART 18. ДОКУМЕНТАЦИЯ
+Use world-space guidance and small Stud UI notifications.
 
-Создай следующие документы:
+Avoid excessive tutorial windows.
 
-FAL_ARCHITECTURE.md
+The tutorial must be skippable after completion.
 
-Полная архитектура системы.
+---
 
-FAL_CONFIGURATION.md
+19. PERFORMANCE
 
-Настройки глобального освещения и локальных эффектов.
+Target:
 
-FAL_ZONE_PROFILES.md
+- Mobile first.
+- PC compatible.
+- Stable multiplayer performance.
 
-Профили Hub, Normal Mine и Rare Crystal Cave.
+Prioritize:
 
-FAL_MOBILE_OPTIMIZATION.md
+- Low part counts.
+- Efficient collision.
+- StreamingEnabled where appropriate.
+- MeshPart reuse.
+- Object pooling.
+- LOD strategies where appropriate.
+- Limited physics fragments.
+- Efficient AI pathfinding.
+- Controlled update frequencies.
+- Optimized particles.
+- Efficient networking.
 
-Методы мобильной оптимизации и измеренные бюджеты.
+Do not continuously update every monster and object at full frequency.
 
-FAL_CRYSTAL_LIGHTING.md
+Use distance-based simulation and visual effects.
 
-Правила создания светящихся кристаллов.
+Do not sacrifice gameplay responsiveness.
 
-FAL_PERFORMANCE_REPORT.md
+---
 
-Замеры производительности до и после внедрения.
+20. PROJECT ARCHITECTURE
 
-FAL_TEST_REPORT.md
+Create a clean and maintainable structure.
 
-Результаты функциональных, визуальных и мобильных тестов.
+Suggested architecture:
 
-FAL_CHANGELOG.md
+ReplicatedStorage:
 
-Полная история изменений.
+- Shared
+- Modules
+- Config
+- Assets
+- Remotes
 
-FAL_ROLLBACK.md
+ServerScriptService:
 
-Инструкция полного возврата прежней системы.
+- Server
+- Services
+- Data
+- AI
+- Economy
+- Destruction
+- Progression
 
-Также веди:
+StarterPlayer:
 
-PROGRESS.md
+- StarterPlayerScripts
+- Controllers
 
-После каждого этапа записывай:
+StarterGui:
 
-- Что выполнено.
-- Какие файлы изменены.
-- Какие тесты пройдены.
-- Какие проблемы найдены.
-- Что осталось сделать.
+- MainHUD
+- InventoryUI
+- MonsterUI
+- ShopUI
+- SettingsUI
 
-PART 19. ПОРЯДОК РАБОТЫ
+Workspace:
 
-Выполняй задачу последовательно.
+- Hub
+- Territories
+- ExplorationWorlds
+- DestructibleObjects
+- MonsterSpawnPoints
 
-PHASE 1 — RESEARCH
+Use modular architecture.
 
-Изучи актуальные документы, форумы и API.
+Avoid giant monolithic scripts.
 
-Проведи аудит проекта.
+Separate client presentation from server gameplay logic.
 
-PHASE 2 — BASELINE
+Document important modules.
 
-Замерь производительность до изменений.
+---
 
-Сохрани исходные настройки и скриншоты.
+21. DEVELOPMENT WORKFLOW
 
-PHASE 3 — ARCHITECTURE
+Before implementation:
 
-Разработай архитектуру FAL с учётом существующих систем.
+1. Inspect the entire existing project.
+2. Inspect current Roblox Studio state.
+3. Check available MCP integrations.
+4. Check existing assets and scripts.
+5. Check available free asset sources.
+6. Inspect relevant documentation.
+7. Check compatibility of external modules.
+8. Create a complete implementation plan.
+9. Identify dependencies and risks.
+10. Record the baseline project state.
 
-PHASE 4 — LIGHTING DESIGN
+During implementation:
 
-Подготовь визуальные профили и сравнение Unified Lighting.
+- Work autonomously.
+- Use Roblox Studio directly.
+- Create and configure objects.
+- Import and inspect assets.
+- Build the environment.
+- Implement gameplay systems.
+- Implement UI.
+- Implement animations.
+- Implement multiplayer.
+- Implement data persistence.
+- Test each major system.
+- Fix discovered issues.
+- Maintain progress notes.
 
-PHASE 5 — IMPLEMENTATION
+Do not repeatedly recreate existing systems.
 
-Реализуй GlobalLighting, ZoneLighting, LocalLight, CrystalLighting, PostProcessing и Performance Diagnostics.
+Do not introduce duplicated interfaces or services.
 
-PHASE 6 — INTEGRATION
+Do not delete existing working content without a clear technical reason.
 
-Интегрируй новую систему с существующей картой и генерацией шахты.
+Do not stop after writing scripts.
 
-PHASE 7 — OPTIMIZATION
+You must actually integrate the systems into Roblox Studio.
 
-Проведи оптимизацию источников света, теней, частиц, прозрачностей и видимости.
+---
 
-PHASE 8 — TESTING
+22. TESTING AND QUALITY ASSURANCE
 
-Проведи тестирование хаба, шахты и плотной кристаллической зоны.
+Perform real tests.
 
-PHASE 9 — VISUAL REVIEW
+Test:
 
-Сделай сравнительные скриншоты и проверь визуальное качество.
+- Single-player.
+- Multiple players.
+- Monster ownership.
+- Hunger progression.
+- Feeding.
+- Growth.
+- Aggression.
+- Monster escape.
+- Monster pathfinding.
+- Destruction.
+- Fragment collection.
+- Inventory.
+- Purchases.
+- World unlocking.
+- Saving.
+- Loading.
+- Respawning.
+- Mobile UI.
+- Performance.
 
-PHASE 10 — FINAL AUDIT
+Use Studio multiplayer testing where available.
 
-Проверь ошибки, дублирующие эффекты, конфликты и производительность.
+Inspect Output.
 
-PHASE 11 — DOCUMENTATION
+Fix all critical errors and warnings.
 
-Заполни все документы и составь итоговый отчёт.
+Verify that every important button works.
 
-Не останавливайся после создания плана. Выполни всю работу, которую позволяют доступные инструменты.
+Verify that the player can complete the entire gameplay loop without manual intervention.
 
-Если не хватает доступа к реальному мобильному устройству, заверши остальные этапы и подготовь точную инструкцию оставшегося аппаратного тестирования. Не выдавай имитацию за реальный тест.
+Do not claim a system works unless it has been tested.
 
-PART 20. КРИТЕРИИ ФИНАЛЬНОЙ ПРИЁМКИ
+---
 
-Система FAL считается готовой, если:
+23. FINAL QUALITY REQUIREMENTS
 
-Визуальная часть
+The finished game must have:
 
-- Хаб получил качественное современное освещение.
-- Шахта стала более атмосферной.
-- Кристаллы визуально выделяются.
-- Редкие месторождения имеют особенное освещение.
-- Сохранён Hybrid Stylized Fantasy.
-- Нет пересветов и кислотных оттенков.
+- A polished Candy Town hub.
+- Multiple exploration worlds.
+- A complete destruction system.
+- Resource collection.
+- A functional inventory.
+- Personal monster territories.
+- Living monster AI.
+- Hunger and aggression.
+- Monster growth and evolution.
+- Feeding animations.
+- Progression and economy.
+- Shops.
+- Multiplayer.
+- Data persistence.
+- Complete Stud UI.
+- Audio and visual effects.
+- Tutorial.
+- Mobile optimization.
 
-Техническая часть
+The result must feel like a real, finished Roblox simulator, not a collection of disconnected free models.
 
-- Нет конфликтующих менеджеров.
-- Нет дублирующихся эффектов.
-- Нет несуществующих API.
-- Нет ошибок Luau.
-- Корректно работает Streaming.
-- Профили зон переключаются правильно.
-- Игроки не влияют друг на друга визуальными настройками.
-- Нет постоянных тяжёлых операций каждый кадр.
+---
 
-Производительность
+24. FINAL INSTRUCTIONS
 
-- Новая система не вызывает значимого падения FPS.
-- Измерены показатели MicroProfiler.
-- Проверены тени и динамические источники.
-- Проверены частицы и постобработка.
-- Проведён нагрузочный тест.
-- Выполнено реальное мобильное тестирование либо честно отмечена невозможность его проведения.
+Think like a professional Roblox studio.
 
-Безопасность
+Prioritize gameplay quality, technical reliability, and visual consistency.
 
-- Исходные игровые системы сохранены.
-- Есть возможность отката.
-- Основная Experience не опубликована автоматически.
+Research before implementing.
 
-PART 21. ФИНАЛЬНЫЙ ОТЧЁТ
+Use free assets intelligently.
 
-В конце предоставь:
+Build systems that work together.
 
-1. Что было обнаружено в старой системе.
-2. Какие проблемы освещения исправлены.
-3. Какие модули реализованы.
-4. Какие свойства Lighting изменены.
-5. Какие источники света оптимизированы.
-6. Какие существующие объекты получили новые параметры.
-7. Какие профили созданы.
-8. Какие тесты проведены.
-9. Сравнение FPS и frame time до/после.
-10. Результаты проверки памяти.
-11. Результаты MicroProfiler.
-12. Список изменённых файлов.
-13. Ссылки на документацию.
-14. Инструкцию по откату.
-15. Нерешённые проблемы, если они остались.
+Do not substitute missing functionality with decorative UI.
 
-Приложи сравнительные изображения:
+Do not leave dead buttons, placeholder panels, empty worlds, or fake progression.
 
-- Hub Before / After.
-- Mine Entrance Before / After.
-- Normal Mine Before / After.
-- Crystal Cave Before / After.
-- Crystal Cluster Before / After.
+Do not stop when the game launches successfully.
 
-Используй одинаковые точки камеры для сравнения.
+The mission is complete only when the complete gameplay loop works, the progression is functional, multiplayer is tested, and the experience is visually polished.
 
-FINAL MISSION
+Maintain a DEVELOPMENT_LOG.md documenting:
 
-Создать для Explore Fantasy Mine законченную систему освещения Fantasy Adaptive Lighting 2.0.
+- Completed systems.
+- Current implementation state.
+- Technical decisions.
+- Known issues.
+- Testing results.
+- Remaining tasks.
 
-Наша цель — получить красивый современный stylized fantasy мир с качественными тенями, естественным светом, выразительными кристаллами и атмосферными шахтами.
+At the end, provide a concise development report with:
 
-При этом игра должна сохранять высокую производительность, особенно на мобильных устройствах.
+1. Implemented systems.
+2. Integrated assets.
+3. External modules.
+4. Multiplayer test results.
+5. Data persistence test results.
+6. Performance findings.
+7. Remaining limitations.
 
-Не жертвуй стабильностью ради эффектов.
-
-Не меняй существующую игру ради демонстрации технологии.
-
-Работай как Senior Roblox Graphics Engineer, Mobile Rendering Engineer и Technical Artist одновременно.
-
-Реализуй полноценную систему в существующем проекте, измерь результат и подтверди качество реальными тестами.
+FINAL GOAL: CREATE A COMPLETE, POLISHED, MULTIPLAYER ROBLOX GAME — FEED THE BEAST.
