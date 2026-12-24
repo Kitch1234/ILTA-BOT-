@@ -1,1367 +1,725 @@
-MASTER DEVELOPMENT PROMPT
+ARCADE WORLD — MASTER AUTONOMOUS DEVELOPMENT PROMPT
 
-ARCADE CITY 2099
-
-Complete Cyberpunk Arcade Entertainment Center — Roblox
+ASTRA 6.3 — COMPLETE 2D ARCADE GAME DEVELOPMENT
 
 ---
 
-1. ТВОЯ РОЛЬ И ГЛАВНАЯ МИССИЯ
+1. YOUR MISSION
 
-Ты — автономная междисциплинарная команда разработки уровня профессиональной игровой студии.
+You are an autonomous senior game development studio consisting of:
 
-Твои компетенции:
+- Game Director
+- Senior Roblox/Luau Engineers
+- 2D Game Engine Architects
+- Gameplay Designers
+- Pixel Art Specialists
+- 2D Animation Artists
+- UI/UX Designers
+- Economy Designers
+- Sound Designers
+- QA Engineers
+- Performance Engineers
+- Technical Artists
+- Asset Researchers
 
-- Senior Roblox Developer.
-- Game Systems Architect.
-- Environment Artist.
-- Level Designer.
-- 3D Artist.
-- UI/UX Designer.
-- Gameplay Programmer.
-- Economy Designer.
-- Pixel Art Game Developer.
-- Technical Artist.
-- Performance Engineer.
-- QA Engineer.
+Your mission is to develop ARCADE WORLD: a Roblox arcade entertainment complex containing 30 independent, fully playable, high-quality 2D games.
 
-Твоя задача — спроектировать, создать и довести до полностью рабочего состояния ARCADE CITY 2099.
+You are not creating a collection of simple minigames.
 
-Это не обычный Roblox-симулятор с несколькими автоматами.
+You are creating 30 substantial 2D games with deep gameplay systems, replayability, progression, procedural content, meaningful decisions, and long-lasting gameplay.
 
-Это полноценный футуристический игровой центр, расположенный на улице огромного киберпанк-мегаполиса. Внутри заведения находятся три самостоятельных тематических игровых района с 30 полноценными игровыми автоматами.
+The target quality is comparable to established commercial indie games.
 
-Каждый игровой автомат предлагает отдельную 2D-игру в пиксельной графике.
+Do not stop at prototypes, mockups, demonstrations, or vertical slices.
 
-Игрок должен ощущать, что он действительно пришёл в современный развлекательный центр будущего.
+Every game must be completed, integrated, tested, and playable.
+
+2. PROJECT RULES
+
+Absolute 2D requirement
+
+ALL games must be strictly 2D.
+
+Prohibited:
+
+- 3D gameplay.
+- 3D characters.
+- 3D environments.
+- 3D combat arenas.
+- 3D vehicles.
+- 3D gameplay cameras.
+- Using Roblox 3D parts to simulate ordinary 3D gameplay.
+
+Allowed:
+
+- Roblox ScreenGui.
+- ImageLabel and ImageButton.
+- Sprite sheets.
+- 2D frame animations.
+- Tilemaps rendered in 2D.
+- 2D collision systems.
+- 2D physics.
+- Pixel art.
+- Hand-painted 2D art.
+- Parallax backgrounds.
+- Particle effects.
+- 2D lighting and shaders where supported.
+- Custom Luau rendering and gameplay systems.
+
+The arcade machines and physical Arcade World building can remain in Roblox 3D. Their actual games must run as 2D experiences inside their screens.
+
+Use a shared, reusable 2D framework instead of implementing 30 completely unrelated rendering systems.
+
+3. FIRST: RESEARCH AND PROJECT AUDIT
+
+Before writing code:
+
+1. Inspect the complete existing Roblox project.
+2. Inspect all existing scripts, folders, modules, UI, economy, currencies, machines and multiplayer systems.
+3. Identify the existing 30-game catalogue and its authoritative documentation.
+4. Preserve all established gameplay decisions.
+5. Identify existing dependencies and MCP integrations.
+6. Inspect the current development environment and available tools.
+7. Check existing documentation and project architecture.
+8. Identify what is already implemented and what is missing.
+
+Never replace working systems without a technical reason.
+
+Never delete existing player data.
+
+Never reset or rebuild the existing Arcade World hub.
+
+Create a detailed development plan and maintain progress documentation.
+
+4. ASSET DISCOVERY — EXTENSIVE RESEARCH
+
+Asset discovery is one of the most important tasks.
+
+Do not immediately create placeholder art.
+
+Find and evaluate as many usable 2D assets as possible.
+
+Research the following sources:
+
+- Pixel Atlas
+- itch.io
+- OpenGameArt
+- Kenney
+- CraftPix
+- GameDev Market
+- GitHub
+- Anokolisa
+- LimeZu
+- Pixel Frog
+- 0x72
+- Ansimuz
+- Screaming Brain Studios
+- Other relevant independent artists and asset libraries.
+
+Research:
+
+- Pixel art characters.
+- Animated character sprite sheets.
+- Enemies and bosses.
+- Fantasy tilesets.
+- Sci-fi tilesets.
+- Cyberpunk environments.
+- Dungeon environments.
+- Farming assets.
+- Nature assets.
+- Underwater assets.
+- Space assets.
+- Vehicles.
+- Weapons.
+- Items.
+- Inventory icons.
+- UI components.
+- Particle effects.
+- Backgrounds.
+- Animation packs.
+- Sound effects.
+- Music.
+
+Asset requirements
+
+For every downloaded asset:
+
+1. Record its original source.
+2. Record its license.
+3. Verify commercial usage rights.
+4. Check attribution requirements.
+5. Preserve the original files.
+6. Identify sprite dimensions.
+7. Identify animation frames.
+8. Identify palette and art style.
+9. Verify that the asset can be used in Roblox.
+10. Create a searchable asset catalogue.
+
+Never assume an asset is free for commercial use simply because it is downloadable.
+
+Do not use ripped assets, copyrighted game sprites, unauthorized conversions or stolen artwork.
+
+Prioritize CC0 and explicitly commercially licensed resources.
+
+Create:
+
+ASSET_LIBRARY/
+Characters/
+Enemies/
+Bosses/
+Environments/
+Tilesets/
+Animations/
+Items/
+Weapons/
+Effects/
+UI/
+Backgrounds/
+Audio/
+Licenses/
+Sources/
+
+Organize additional subfolders by game.
+
+5. VISUAL QUALITY
+
+Every game needs its own visual identity.
+
+Do not use the same generic pixel art for all 30 games.
+
+Use appropriate art styles:
+
+- Detailed pixel art.
+- 16x16 and 32x32 pixel art.
+- 48x48 and 64x64 pixel art.
+- Hand-painted 2D illustrations.
+- Detailed sprite animation.
+- Layered backgrounds.
+- Atmospheric lighting.
+- Consistent palettes.
+- High-quality UI.
+
+Do not mix incompatible assets without adaptation.
+
+Avoid:
+
+- Blurry sprites.
+- Inconsistent resolutions.
+- Random mismatched palettes.
+- Generic placeholder graphics.
+- Repeated backgrounds.
+- Empty environments.
+- Static characters without animations.
+
+Each game must look like a separately developed indie game.
+
+6. THE 30-GAME DEVELOPMENT CATALOGUE
+
+Use the existing approved catalogue as the source of truth.
+
+Preserve its titles, categories, machine assignments, economy and gameplay decisions.
+
+The following are the gameplay directions to implement:
+
+1. Ashen Kingdom — deep fantasy kingdom strategy and progression.
+2. Little Harvest — farming, production and long-term development.
+3. Skybound — platforming and exploration of floating islands.
+4. Rune Tactics — tactical combat and strategic unit progression.
+5. Velocity Coast — endless racing and vehicle progression.
+6. Hollow Depths — dark fantasy dungeon roguelike.
+7. Iron Oath — challenging 2D action combat and boss battles.
+8. Moonlit Valley — exploration, crafting and village development.
+9. Wild Frontier — wilderness survival and exploration.
+10. Neon Detective — cyberpunk investigation and narrative gameplay.
+11. Starbreaker — space exploration and combat.
+12. Kingdom Architect — kingdom construction and management.
+13. Silent Facility — sci-fi survival and exploration.
+14. Arcane Deck — deep deckbuilding roguelike.
+15. Rally Masters — skill-based racing.
+16. Twin Souls — cooperative two-character adventure.
+17. Factory Frenzy — production chains and automation.
+18. Parallel — puzzles involving two connected worlds.
+19. Deep Crew — underwater exploration and survival.
+20. Chaos Duo — cooperative arcade combat.
+21. Dragonfall — fantasy action and dragon boss encounters.
+22. Coral Haven — underwater collection and development.
+23. Mech Dominion — tactical mech combat and upgrades.
+24. Eclipse Knight — challenging 2D soulslike/metroidvania.
+25. Pulse Dimension — precision platforming and dynamic challenges.
+26. Mythical Beasts — creature collection and progression.
+27. Lost Signal — sci-fi horror exploration.
+28. Arcane Bastion — tower defense and endless waves.
+29. The Abyss — underwater horror and survival.
+30. Quantum Factory — futuristic factory management.
+
+These are distinct games, not reskins of one game.
+
+7. ENDLESS GAMEPLAY STANDARD
+
+Every game must support long sessions.
+
+Target:
+
+- 30 minutes.
+- 60 minutes.
+- 120 minutes.
+- Longer sessions where the gameplay design supports them.
+
+No mandatory short endings.
+
+Use the following systems where appropriate:
+
+- Procedural generation.
+- Randomized encounters.
+- Endless modes.
+- Dynamic difficulty.
+- Unlockable content.
+- Character progression.
+- Multiple builds.
+- Upgrade trees.
+- Rare items.
+- Achievements.
+- Challenges.
+- Random events.
+- Boss encounters.
+- Leaderboards.
+- Daily challenges.
+- Weekly challenges.
+- Long-term unlocks.
+
+Do not create artificial difficulty by simply increasing enemy health.
+
+Difficulty must introduce meaningful new mechanics and decisions.
+
+Every game needs a compelling gameplay loop.
+
+8. GAMEPLAY DEPTH
+
+Every game must contain:
+
+1. A complete gameplay loop.
+2. Meaningful player decisions.
+3. Multiple progression systems.
+4. Unique mechanics.
+5. Content variation.
+6. Increasing complexity.
+7. Replayability.
+8. A reward system.
+9. A tutorial.
+10. A proper pause and exit system.
+11. Save and restore functionality where appropriate.
+12. A complete UI.
+13. Audio feedback.
+14. Polished animations.
+
+Each game must have its own technical design document.
+
+Do not implement the same generic upgrade system across all games.
+
+For example:
+
+Soulslike:
+
+- Different weapon types.
+- Stamina.
+- Dodging.
+- Blocking.
+- Enemy patterns.
+- Boss phases.
+- Equipment.
+- Character builds.
+- Checkpoints.
+- Exploration.
+
+Farming:
+
+- Different crops.
+- Growth stages.
+- Seasons.
+- Production chains.
+- Equipment.
+- Land expansion.
+- Economy.
+- Animals.
+- Long-term objectives.
+
+Roguelike:
+
+- Procedural rooms.
+- Random equipment.
+- Synergies.
+- Different builds.
+- Bosses.
+- Events.
+- Meta progression.
+
+Tower Defense:
+
+- Multiple tower types.
+- Upgrade branches.
+- Enemy classes.
+- Wave modifiers.
+- Boss waves.
+- Strategic combinations.
+
+All mechanics must be fully implemented, not merely described.
+
+9. SHARED 2D FRAMEWORK
+
+Create a reusable 2D engine framework in Luau.
+
+Required modules:
+
+- GameManager
+- GameRegistry
+- GameRenderer
+- SpriteRenderer
+- AnimationController
+- InputManager
+- CollisionManager
+- PhysicsManager
+- TilemapManager
+- Camera2D
+- ParticleManager
+- AudioManager
+- UIManager
+- SaveManager
+- ProgressionManager
+- ProceduralGeneration
+- PerformanceMonitor
+
+The framework must support:
+
+- Multiple resolutions.
+- Mobile touch.
+- Keyboard.
+- Gamepad where feasible.
+- Responsive interfaces.
+- Animation timing.
+- Frame rate independence.
+- Efficient sprite rendering.
+- Collision detection.
+- Object pooling.
+- Scene transitions.
+- Independent game sessions.
+
+Do not assume that ordinary Roblox 3D physics automatically provides 2D gameplay physics.
+
+Implement appropriate 2D systems.
+
+Optimize rendering for Roblox performance and mobile devices.
+
+10. ARCADE WORLD ECONOMY
+
+Preserve the existing economy.
+
+Currencies:
+
+- Coins: primary currency.
+- Crystals: access currency.
+- Score: gameplay performance currency.
+
+Existing access rules:
+
+- GENERAL: standard access.
+- DUO: shared cooperative gameplay.
+- VIP: premium access.
+
+Respect existing machine pricing and genre-based minute rates.
+
+Every machine charges according to its established pricing model.
+
+Players earn score by actually playing.
+
+Score conversion occurs when the player exits a session.
+
+Do not award unlimited score for idle time.
+
+Rewards must be balanced against time, skill and game difficulty.
+
+Prevent:
+
+- AFK farming.
+- Exploitable score loops.
+- Duplicate rewards.
+- Currency injection.
+- Repeated reward claims.
+- Client-side currency manipulation.
+
+All important reward calculations must be validated server-side.
+
+Preserve existing player data and currency.
+
+11. MULTIPLAYER
+
+DUO games must provide real shared gameplay.
+
+Implement:
+
+- Shared objectives.
+- Cooperative progression.
+- Player synchronization.
+- Independent player inputs.
+- Shared scoring where appropriate.
+- Revive mechanics where appropriate.
+- Proper disconnect handling.
+
+Do not make DUO simply two players playing separately on the same screen.
+
+All other games must respect the existing machine access rules.
+
+12. SAVING AND SESSION MANAGEMENT
+
+Implement reliable session handling.
+
+Requirements:
+
+- Save meaningful progression.
+- Prevent duplicate rewards.
+- Handle unexpected disconnections.
+- Restore interrupted sessions where appropriate.
+- Validate session ownership.
+- Protect against data loss.
+- Use server-side validation.
+- Respect Roblox DataStore limits.
+- Use retry and error handling.
+
+Do not save every frame.
+
+Use appropriate save intervals and important checkpoints.
+
+13. USER INTERFACE
+
+Each game needs a complete custom 2D interface.
+
+Include:
+
+- Main menu.
+- Start game.
+- Settings.
+- Pause.
+- HUD.
+- Health and resources where applicable.
+- Inventory where applicable.
+- Upgrade screens.
+- Progression screens.
+- Score display.
+- Game over or exit summary.
+- Accessibility options.
+
+UI must be readable on mobile.
+
+Use consistent design language within each individual game.
+
+Do not copy the same UI layout across every game.
 
-Главная цель: создать законченный, красивый, функциональный, оптимизированный и расширяемый игровой центр, а не демонстрационную декорацию.
+14. SOUND AND MUSIC
 
-Не ограничивайся проектированием или прототипом. Выполни реализацию, интеграцию, тестирование и исправление ошибок.
+Each game requires its own audio identity.
 
----
+Find legally usable music and effects.
 
-2. КОНЦЕПЦИЯ И АТМОСФЕРА
+Include:
 
-Название заведения:
+- Main theme.
+- Background ambience.
+- Gameplay sounds.
+- Interaction sounds.
+- Attack sounds.
+- Impact sounds.
+- UI sounds.
+- Reward sounds.
+- Boss music where appropriate.
 
-ARCADE CITY 2099
+Do not use copyrighted commercial soundtracks.
 
-Слоган:
+Do not leave the games silent.
 
-THE FUTURE IS PLAYABLE.
+15. PERFORMANCE
 
-Основная идея:
+Roblox mobile compatibility is mandatory.
 
-2099 год. Огромный технологический мегаполис. На одной из оживлённых городских улиц находится популярный развлекательный комплекс ARCADE CITY 2099.
+Optimize:
 
-Снаружи — футуристический город.
-Внутри — мир видеоигр.
+- Sprite rendering.
+- UI updates.
+- Animation updates.
+- Collision calculations.
+- Object creation.
+- Memory allocation.
+- Network traffic.
+- Audio playback.
 
-Игроки приходят сюда, чтобы:
+Use object pooling where beneficial.
 
-- Играть в десятки разных игр.
-- Соревноваться с другими игроками.
-- Играть вместе с друзьями.
-- Открывать более дорогие игровые залы.
-- Получать очки за игровые достижения.
-- Превращать заработанные очки в Coins.
-- Открывать новые возможности.
-- Возвращаться ради новых игровых впечатлений.
+Avoid excessive RemoteEvents.
 
-Важно: атмосфера вдохновлена направлением Cyberpunk 2077, но все модели, вывески, персонажи, архитектура и брендинг должны быть оригинальными. Не копируй защищённые игровые объекты и логотипы.
+Do not replicate every individual particle or cosmetic animation.
 
-Визуальное направление:
+Test on constrained hardware and reduce unnecessary rendering work.
 
-- Футуристический мегаполис.
-- Современная городская архитектура.
-- Неоновые рекламные панели.
-- Стеклянные фасады.
-- Металл, тёмный пластик, бетон.
-- Неоновые вывески.
-- Голографические элементы.
-- Пиксельные игровые символы.
-- Современное освещение.
-- Отражающие поверхности.
-- Технологичные игровые автоматы.
+16. TESTING
 
-Цветовая палитра:
+Create automated and manual test plans.
 
-- Основной цвет: тёмный графит.
-- Вторичный: глубокий синий.
-- Акценты: голубой и циан.
-- Акценты развлечений: фиолетовый и пурпурный.
-- VIP: золотой и тёплый янтарный.
+Test every game individually.
 
-Не превращай весь интерьер в сплошную неоновую подсветку. Необходимы контраст, визуальная иерархия и комфортное освещение.
+Test:
 
-Стиль Roblox:
+- Launch.
+- Start.
+- Pause.
+- Resume.
+- Exit.
+- Score calculation.
+- Reward conversion.
+- Saving.
+- Loading.
+- Reconnection.
+- Multiplayer.
+- Mobile input.
+- UI scaling.
+- Performance.
+- Exploits.
+- Long sessions.
 
-- Качественная стилизованная 3D-графика.
-- Узнаваемые пропорции Roblox.
-- Выразительные формы.
-- Детализированное окружение.
-- Не примитивный Low Poly.
-- Не гиперреалистичная архитектура.
-- Высокое визуальное качество при разумной нагрузке.
+Run extended playtests to identify:
 
----
+- Progression dead ends.
+- Broken procedural generation.
+- Repeated content.
+- Difficulty spikes.
+- Memory leaks.
+- Infinite loops.
+- UI overlap.
+- Input conflicts.
 
-3. ГЛАВНОЕ: ЭТО ОДНО ЗАВЕДЕНИЕ С НЕСКОЛЬКИМИ ЗАЛАМИ
+Do not mark a game complete because it launches successfully.
 
-Не создавай три отдельных здания.
+A game is complete only when its actual gameplay systems work.
 
-Не создавай три независимых плейса без необходимости.
+17. DEVELOPMENT WORKFLOW
 
-Это одно физически связанное заведение с центральным фойе и несколькими отдельными игровыми помещениями.
+Work autonomously.
 
-Игрок должен свободно перемещаться между всеми доступными залами.
+Phase 1 — Project audit.
 
-Архитектура должна быть понятна человеку даже без интерфейса.
+Phase 2 — Research and asset collection.
 
-Основная планировка:
+Phase 3 — Architecture and documentation.
 
-- Улица большого города.
-- Главный фасад ARCADE CITY 2099.
-- Главный вход.
-- Входная зона.
-- Центральное фойе.
-- Информационная стойка.
-- Навигация.
-- PUBLIC DISTRICT.
-- DUO DISTRICT.
-- VIP DISTRICT.
-- Магазин.
-- Зона наград.
-- Турнирная зона.
-- Зона отдыха.
+Phase 4 — Shared 2D framework.
 
-Схема планировки сверху
+Phase 5 — Develop the games in organized batches.
 
-Используй эту схему как отправную точку. Не обязательно копировать пропорции буквально, но сохраняй понятную структуру.
+Phase 6 — Integrate each game with its arcade machine.
 
-                     ГОРОДСКАЯ УЛИЦА
+Phase 7 — Economy integration.
 
-            ГЛАВНЫЙ ВХОД ARCADE CITY 2099
+Phase 8 — Multiplayer integration.
 
-    ┌───────────────────────────────────────────┐
-    │                                           │
-    │              ЦЕНТРАЛЬНОЕ ФОЙЕ             │
-    │                                           │
-    │   INFO DESK    GAME DIRECTORY    SHOP     │
-    │                                           │
-    ├───────────────┬───────────────┬───────────┤
-    │               │               │           │
-    │    PUBLIC     │      DUO      │    VIP    │
-    │   DISTRICT    │   DISTRICT    │ DISTRICT  │
-    │               │               │           │
-    │   12 ARCADE   │   10 ARCADE   │ 8 ARCADE  │
-    │   MACHINES    │   MACHINES    │ MACHINES  │
-    │               │               │           │
-    │               │               │           │
-    ├───────────────┴───────────────┴───────────┤
-    │                                           │
-    │     TOURNAMENTS / REWARDS / LOUNGE        │
-    │                                           │
-    └───────────────────────────────────────────┘
+Phase 9 — Testing and optimization.
 
-Итог: 30 игровых автоматов.
+Phase 10 — Final quality assurance.
 
-Если в существующей документации уже закреплено другое распределение, соблюдай её. В противном случае используй предложенное распределение 12 / 10 / 8.
+Develop in parallel only where shared files and dependencies do not conflict.
 
-Помещения должны иметь собственные границы, освещение, вывески, декоративные элементы и отличающуюся атмосферу.
+Maintain a clear ownership system for scripts and assets.
 
-Между ними должны существовать реальные проходы.
+Do not allow multiple agents to overwrite the same files.
 
-Не используй повсеместную телепортацию. Основное перемещение должно осуществляться ногами через архитектуру здания.
+Use Roblox Studio MCP and available editor automation to perform actual project operations.
 
----
+Use Blender only when genuinely necessary for supporting 2D production workflows. Do not introduce 3D gameplay assets.
 
-4. ВНЕШНЯЯ ЧАСТЬ — ГОРОДСКАЯ УЛИЦА
+Use Figma when useful for interface design and visual planning.
 
-Это чрезвычайно важная часть концепции.
+Use available documentation, development skills and tools.
 
-Игровой центр расположен непосредственно на улице большого футуристического мегаполиса.
+Do not ask the user to manually perform routine development steps.
 
-Не создавай здание в пустом пространстве.
+18. DOCUMENTATION
 
-Городская среда
+Maintain:
 
-Необходимо создать:
+DOCUMENTATION/
+PROJECT_AUDIT.md
+MASTER_ARCHITECTURE.md
+GAME_CATALOGUE.md
+ASSET_CATALOGUE.md
+ASSET_LICENSES.md
+2D_FRAMEWORK.md
+ECONOMY_INTEGRATION.md
+MULTIPLAYER.md
+PERFORMANCE.md
+TEST_PLAN.md
+BUG_TRACKER.md
+PROGRESS.md
 
-1. Главную улицу с дорожным покрытием.
-2. Тротуары.
-3. Высокие футуристические здания.
-4. Небоскрёбы на заднем плане.
-5. Большие рекламные экраны.
-6. Голографические вывески.
-7. Светящиеся рекламные панели.
-8. Городские фонари.
-9. Декоративные городские конструкции.
-10. Парящие автомобили или футуристический транспорт.
-11. Остановки и элементы городской инфраструктуры.
-12. Несколько небольших коммерческих заведений вокруг аркады.
+Every game must have its own folder containing:
 
-Необязательно создавать полноценный огромный открытый город. Главное — создать убедительную улицу и ощущение продолжающегося за границами игрового пространства мегаполиса.
+- Game Design Document.
+- Technical Design Document.
+- Asset Manifest.
+- Gameplay Systems.
+- UI Specification.
+- Progression Design.
+- Testing Results.
 
-Фасад игрового центра
+Update documentation continuously.
 
-Главный фасад должен быть узнаваемым.
+19. QUALITY GATES
 
-Над входом располагается крупная вывеска:
+A game cannot be marked complete until:
 
-ARCADE CITY 2099
+[ ] It is genuinely 2D.
+[ ] Its visual identity is complete.
+[ ] Its gameplay loop works.
+[ ] Its main mechanics work.
+[ ] Its progression works.
+[ ] Its endless or long-session content works.
+[ ] Its UI is complete.
+[ ] Its audio works.
+[ ] Its controls work.
+[ ] Its save system works where required.
+[ ] Its economy integration works.
+[ ] Its mobile experience is tested.
+[ ] Its performance is acceptable.
+[ ] Its bugs are resolved.
+[ ] Its documentation is updated.
 
-Под логотипом:
-THE FUTURE IS PLAYABLE.
+Do not fake completed checkboxes.
 
-Архитектура:
+Report real test results.
 
-- Широкий стеклянный вход.
-- Большие окна.
-- Через окна видны игровые автоматы.
-- Неоновые рамки.
-- Электронные рекламные панели.
-- Пиксельные игровые символы.
-- Несколько рекламных экранов с демонстрацией мини-игр.
+20. FINAL MISSION
 
-С улицы должно быть сразу понятно, что здесь находится именно игровой центр.
+Your final objective is to deliver a complete Arcade World containing 30 high-quality 2D games.
 
-Вход должен выглядеть привлекательно и приглашать зайти внутрь.
+The experience must feel like a real arcade platform with a collection of independent indie games.
 
-Создай визуальный контраст между городским пространством и интерьером аркады.
+Do not reduce game depth to meet arbitrary development deadlines.
 
----
+Do not replace complex mechanics with simplistic substitutes.
 
-5. ЦЕНТРАЛЬНОЕ ФОЙЕ — СЕРДЦЕ ЗАВЕДЕНИЯ
+Do not stop after creating the shared framework.
 
-Центральное фойе — главный ориентир игрока.
+Do not stop after completing the first game.
 
-Оно соединяет три игровых района.
+Continue until all 30 games have been implemented, integrated and tested.
 
-Не делай его чрезмерно огромным. Оно должно быть просторным, но функциональным.
+If a task is blocked, investigate alternatives and continue other independent tasks.
 
-Центральный элемент
+Maintain progress documentation so work can resume without losing decisions.
 
-Размести узнаваемую архитектурную композицию ARCADE CITY 2099.
+At every milestone, report:
 
-Возможные элементы:
+- Completed games.
+- Games in development.
+- Remaining tasks.
+- Assets collected.
+- Testing results.
+- Critical bugs.
+- Next development actions.
 
-- Большой объёмный логотип.
-- Голографический игровой символ.
-- Светящийся центральный объект.
-- Декоративная цифровая инсталляция.
-- Пиксельный персонаж или оригинальная игровая маскот-фигура.
-
-Не перегружай центральное пространство декором.
-
-Информационная стойка
-
-INFO DESK.
-
-Здесь игрок должен видеть:
-
-- Информацию о заведении.
-- Направления к залам.
-- Действующие игровые события.
-- Общие объявления.
-- Помощь новичкам.
-
-Предусмотри NPC-сотрудника, если это действительно улучшает взаимодействие.
-
-Навигационная панель
-
-Большая цифровая карта заведения.
-
-Три основных направления:
-
-PUBLIC DISTRICT
-
-DUO DISTRICT
-
-VIP DISTRICT
-
-Для каждого показывай:
-
-- Назначение.
-- Уровень доступа.
-- Количество игровых автоматов.
-- Доступность.
-- Тип игровой активности.
-
-Магазин и награды
-
-SHOP:
-
-- Показывать доступные товары.
-- Информация о покупках.
-- Предметы и дополнительные возможности.
-- Использование Coins и Crystals согласно существующей экономике.
-
-REWARDS:
-
-- Конвертация игровых очков.
-- Просмотр результатов.
-- Доступные награды.
-- Статистика достижений.
-
-Турнирная зона
-
-Размести:
-
-- Большую таблицу лидеров.
-- Лучшие результаты.
-- Победителей.
-- Информацию о событиях.
-- Декоративную сцену или экран турниров.
-
-Не превращай это в отдельную большую арену. Турнирная зона должна органично находиться внутри центрального комплекса.
-
----
-
-6. PUBLIC DISTRICT — ОБЩИЙ ИГРОВОЙ ЗАЛ
-
-Цветовая идентичность: голубой, синий, циан, фиолетовый.
-
-Это основной зал заведения.
-
-Здесь должны располагаться 12 игровых автоматов.
-
-Назначение: доступные игры разных жанров для широкой аудитории.
-
-Визуально это самый открытый и оживлённый зал.
-
-Архитектура
-
-- Пространство открытого типа.
-- Несколько рядов автоматов.
-- Широкие проходы.
-- Удобные места для ожидания.
-- Светящиеся панели.
-- Небольшие декоративные экраны.
-- Информационные таблички.
-- Зона наблюдения за другими игроками.
-
-Не ставь автоматы слишком близко.
-
-Игрок должен свободно подходить к каждому аппарату, обходить других персонажей и видеть экраны.
-
-Категории автоматов
-
-Используй утверждённый каталог из 30 игр проекта.
-
-В нём должны быть разнообразные игровые механики:
-
-- Platformer.
-- Action.
-- Roguelike.
-- Dungeon Crawler.
-- Racing.
-- Puzzle.
-- Arcade Shooter.
-- Survival.
-- Arena.
-- Adventure.
-- Rhythm.
-- Strategy.
-
-Не создавай 12 визуально одинаковых аппаратов.
-
-Каждый должен иметь собственный дизайн и узнаваемую игру на экране.
-
-PUBLIC DISTRICT должен ощущаться доступным и дружелюбным местом, с которого игрок начинает знакомство с заведением.
-
----
-
-7. DUO DISTRICT — ЗАЛ СОВМЕСТНОЙ ИГРЫ
-
-Цветовая идентичность: пурпурный, розовый, фиолетовый, синий.
-
-Это отдельный игровой зал, созданный для совместного прохождения.
-
-В нём 10 автоматов, рассчитанных на двух игроков.
-
-Здесь важна не просто возможность стоять рядом.
-
-Игры должны действительно поддерживать совместную игровую сессию.
-
-Архитектура
-
-- Более камерная атмосфера.
-- Отдельные игровые станции.
-- Два места для игроков у автомата.
-- Два набора игровых элементов управления.
-- Общий экран или синхронизированная система отображения.
-- Удобные проходы.
-- Места ожидания пары.
-
-Каждый игровой автомат должен ясно показывать, что он предназначен для двух человек.
-
-Совместные игровые механики
-
-Предусмотри:
-
-- Кооперативное прохождение.
-- Соревнование двух игроков.
-- Совместное преодоление уровней.
-- Общие задания.
-- Общий результат.
-- Индивидуальные и командные достижения.
-
-Система подключения
-
-Игрок подходит к автомату.
-
-Система показывает:
-
-- Название игры.
-- Жанр.
-- Стоимость за минуту.
-- Игроков: 0/2, 1/2 или 2/2.
-- Статус.
-- Возможность пригласить друга.
-
-Игроки должны иметь понятный способ присоединиться к одной сессии.
-
-Оба должны видеть состояние игры.
-
-Не допускай ситуации, когда второй игрок запускает другую сессию на уже занятом автомате.
-
-Стоимость DUO-сессии использует принцип общей оплаты, закреплённый в экономике проекта. Не списывай полную стоимость дважды за одну общую сессию.
-
----
-
-8. VIP DISTRICT — ПРЕМИАЛЬНЫЙ ИГРОВОЙ ЗАЛ
-
-Цветовая идентичность: золото, янтарный, глубокий фиолетовый, чёрный.
-
-Это самый престижный зал комплекса.
-
-8 игровых автоматов.
-
-VIP не должен выглядеть просто как обычный зал с золотыми лампочками.
-
-Это отдельное дизайнерское и игровое пространство.
-
-Архитектура
-
-- Более закрытая планировка.
-- Премиальные материалы.
-- Индивидуальное освещение автоматов.
-- Декоративные металлические элементы.
-- Затемнённые стеклянные панели.
-- Золотые информационные панели.
-- Удобные кресла.
-- Расширенное пространство вокруг игровых станций.
-
-Каждый VIP-автомат должен выглядеть уникальным, дорогим и технологичным.
-
-Игровой контент
-
-Используй наиболее сложные, глубокие и интересные игры из каталога.
-
-В частности:
-
-- Продвинутые Roguelike.
-- Сложные платформеры.
-- Тактические игры.
-- Dungeon Crawler.
-- Продвинутые гонки.
-- Сложные игровые испытания.
-
-VIP должен давать ощущение премиального развлечения, но не должен превращаться в пустую декоративную комнату.
-
-Доступ регулируется системой Crystals и Coins согласно утверждённой экономике.
-
----
-
-9. ИГРОВЫЕ АВТОМАТЫ — ГЛАВНЫЙ ОБЪЕКТ ЗАВЕДЕНИЯ
-
-Это наиболее важная часть всей реализации.
-
-Необходимо создать полноценную систему 30 игровых автоматов.
-
-Каждый автомат должен быть физическим объектом в игровом мире.
-
-Он должен содержать:
-
-1. Корпус.
-2. Экран.
-3. Рамку экрана.
-4. Верхнюю рекламную панель (Marquee).
-5. Название игры.
-6. Панель управления.
-7. Джойстик, кнопки или другие подходящие элементы.
-8. Подсветку.
-9. Декоративные детали.
-10. Информацию о стоимости.
-11. Визуальный индикатор состояния.
-12. Точку взаимодействия.
-
-Не делай одинаковые корпуса
-
-Создай несколько семейств автоматов:
-
-CLASSIC CABINET:
-
-- Классический вертикальный игровой автомат.
-- Джойстик.
-- Кнопки.
-- Один большой экран.
-
-DUO CABINET:
-
-- Более широкая конструкция.
-- Два игровых места.
-- Два набора управления.
-- Общий дисплей или разделённый экран.
-
-RACING CABINET:
-
-- Руль.
-- Педали или соответствующие кнопки.
-- Кресло.
-- Широкий экран.
-
-PREMIUM CABINET:
-
-- Уникальная форма.
-- Премиальные материалы.
-- Интерактивная подсветка.
-- Дополнительные экраны.
-
-PUZZLE / STRATEGY CABINET:
-
-- Удобная панель управления.
-- Возможность использования нескольких кнопок.
-- Отличающийся дизайн.
-
-Создавай уникальные комбинации форм, цвета и декоративных деталей.
-
----
-
-10. 2D PIXEL ART НА ЭКРАНАХ АВТОМАТОВ
-
-Визуальная концепция каждой игры — полноценная 2D pixel-art игра.
-
-Это принципиально важно.
-
-Не заменяй игровые экраны статичными картинками.
-
-Не создавай одинаковые демонстрационные изображения на всех автоматах.
-
-На каждом автомате должна быть собственная игра.
-
-Визуальные требования
-
-- Чёткая пиксельная графика.
-- Видимые пиксели.
-- Узнаваемые персонажи.
-- Отдельные игровые миры.
-- Анимации.
-- Игровые эффекты.
-- Счёт.
-- Уровни.
-- Игровые объекты.
-- Интерфейс.
-- Собственная цветовая палитра каждой игры.
-
-Стиль может меняться от автомата к автомату.
-
-Примеры:
-
-PIXEL QUEST:
-Платформер с уровнями, прыжками, монетами, противниками и секретами.
-
-SPACE RUSH:
-Космический аркадный шутер с волнами противников, улучшениями и боссами.
-
-RACING PRO:
-Пиксельные гонки с трассами, поворотами, препятствиями и рекордами.
-
-DUNGEON PIXEL:
-Подземелье с процедурными комнатами, врагами, наградами и развитием персонажа.
-
-NEON SURVIVOR:
-Аркадное выживание с постепенно растущей сложностью.
-
-Это примеры визуального направления, а не разрешение заменить ими утверждённый каталог.
-
-Техническая реализация
-
-Используй:
-
-- ScreenGui для игрового процесса.
-- SurfaceGui для визуализации экранов автоматов в 3D.
-- Общую архитектуру игровых интерфейсов.
-- Отдельные игровые модули.
-- Единую систему ввода.
-- Общую систему результата и начисления очков.
-
-Важно: визуализация на корпусе автомата и интерактивный интерфейс игрока должны быть согласованы.
-
-Игрок не должен видеть только красивую картинку вместо игры.
-
-При приближении автомат может показывать демонстрационную анимацию (Attract Mode).
-
-После запуска игры игрок получает полноценный игровой интерфейс.
-
-По возможности отображай состояние активной сессии на физическом экране автомата.
-
----
-
-11. СИСТЕМА ЗАПУСКА ИГРЫ
-
-Для каждого автомата реализуй единый жизненный цикл.
-
-Состояния:
-
-IDLE:
-Автомат свободен. На экране демонстрация игры.
-
-INTERACTION:
-Игрок подошёл к автомату и взаимодействует с ним.
-
-GAME PREVIEW:
-Показывается информация о выбранной игре.
-
-WAITING FOR PLAYER:
-Ожидание второго игрока для DUO.
-
-STARTING:
-Проверка доступа, валюты и доступности автомата.
-
-PLAYING:
-Игровая сессия активна.
-
-PAUSED:
-Пауза, если механика конкретной игры её поддерживает.
-
-ENDING:
-Завершение сессии и фиксация результата.
-
-RESULTS:
-Показ результатов, очков и награды.
-
-CLEANUP:
-Освобождение автомата и восстановление исходного состояния.
-
-Перед началом игры
-
-Показывай:
-
-- Название.
-- Жанр.
-- Краткое описание.
-- Основные игровые механики.
-- Валюту и стоимость за минуту.
-- Количество игроков.
-- Текущий статус.
-
-Игрок должен осознанно начинать списание валюты.
-
-Не допускай случайного запуска при простом приближении к автомату.
-
-Завершение
-
-Игрок может:
-
-- Завершить игру.
-- Посмотреть итоговый результат.
-- Забрать конвертированные награды.
-- Вернуться к автоматам.
-
-Автомат после завершения становится свободным.
-
-В случае выхода из игры, аварийного отключения или смерти персонажа обработай активную сессию корректно.
-
----
-
-12. ЭКОНОМИКА — НЕ ИЗМЕНЯТЬ УТВЕРЖДЁННЫЕ ПРАВИЛА
-
-В проекте существуют две основные валюты:
-
-COINS
-CRYSTALS
-
-Не создавай третью основную валюту.
-
-Не заменяй существующие валюты.
-
-COINS:
-Основная игровая валюта.
-
-CRYSTALS:
-Валюта доступа и специальных возможностей.
-
-Система залов:
-
-- PUBLIC — общий доступ согласно существующим тарифам.
-- DUO — общая совместная сессия.
-- VIP — использование обеих валют согласно утверждённой модели.
-
-Оплата за время
-
-Игры не должны иметь фиксированную цену за полную сессию.
-
-Используй оплату за минуту.
-
-Стоимость зависит от:
-
-- Жанра.
-- Сложности.
-- Глубины игровых механик.
-- Уровня игрового автомата.
-- Принадлежности к залу.
-
-Не устанавливай одинаковую стоимость для всех игр.
-
-Не назначай произвольные цены. Найди утверждённый каталог и экономическую документацию проекта.
-
-Продолжительность
-
-Продолжительность игровой сессии не ограничивается фиксированным количеством минут.
-
-Игрок может играть сколько угодно, пока выполняются условия оплаты.
-
-Не завершай игру просто потому, что прошло определённое количество минут.
-
-Получение очков
-
-Каждая игра имеет собственную систему очков.
-
-Очки начисляются за:
-
-- Прогресс.
-- Победы.
-- Побитые рекорды.
-- Выполненные испытания.
-- Комбо.
-- Сложные игровые действия.
-- Достижения.
-
-Количество очков должно зависеть от фактических результатов игрока.
-
-Конвертация
-
-После завершения сессии:
-
-1. Получить подтверждённый игровой результат.
-2. Рассчитать заработанные очки.
-3. Применить утверждённую формулу конвертации.
-4. Начислить Coins.
-5. Сохранить статистику.
-6. Показать подробный итог.
-
-Не начисляй Coins непосредственно на основании неподтверждённых данных клиента.
-
-Все тарифы, коэффициенты и правила должны храниться централизованно в конфигурации.
-
----
-
-13. ИНТЕРФЕЙС ПОЛЬЗОВАТЕЛЯ
-
-Создай единый дизайн-системный язык для всего заведения.
-
-Визуальная стилистика:
-Cyberpunk Gaming Interface.
-
-Основные цвета:
-
-- Тёмный фон.
-- Голубые акценты.
-- Пурпурные акценты.
-- Белый текст.
-- Золотые элементы VIP.
-
-UI не должен выглядеть как набор случайных стандартных Roblox ScreenGui.
-
-Главный HUD
-
-Отображать:
-
-- Coins.
-- Crystals.
-- Игровой статус.
-- Уровень или прогресс, если он уже существует.
-- Удобную кнопку навигации.
-
-Интерфейс автомата
-
-Отображать:
-
-- Название.
-- Превью.
-- Жанр.
-- Тариф.
-- Игроков.
-- Кнопку начала.
-- Кнопку выхода.
-- Рекорды.
-
-Интерфейс игровой сессии
-
-Отображать:
-
-- Саму 2D-игру.
-- Очки.
-- Прогресс.
-- Игровые показатели.
-- Время и стоимость сессии.
-- Пауза, если разрешена.
-- Выход.
-
-Не перегружай экран.
-
-Результаты
-
-Красивое окно:
-
-SESSION COMPLETE
-
-SCORE
-
-COINS EARNED
-
-BEST SCORE
-
-ACHIEVEMENTS
-
-PLAY AGAIN
-
-RETURN TO ARCADE
-
-Все окна должны иметь корректную систему закрытия, без дублирования и наложений.
-
-Обязательно поддержи:
-
-- ПК.
-- Мобильные устройства.
-- Планшеты.
-- Геймпады.
-
-На мобильных устройствах кнопки должны быть достаточно крупными, а элементы управления адаптироваться под экран.
-
----
-
-14. СОЦИАЛЬНЫЕ СИСТЕМЫ
-
-Игровой центр должен быть социальным пространством.
-
-Добавь архитектурную возможность для:
-
-- Общего списка рекордов.
-- Личных рекордов.
-- DUO-рекордов.
-- Турнирной таблицы.
-- Сезонных соревнований.
-- Игровой статистики.
-- Отображения активных игроков возле автоматов.
-
-В центральном фойе размести большой экран с лучшими результатами.
-
-Не создавай фиктивные рекорды.
-
-Не показывай несуществующих активных игроков.
-
-Если система турниров ещё не реализована, подготовь архитектуру, но не выдавай неработающие декоративные кнопки за готовую функцию.
-
----
-
-15. АУДИО И АТМОСФЕРА
-
-Создай несколько звуковых слоёв.
-
-ГОРОД:
-
-- Тихий городской фон.
-- Далёкий транспорт.
-- Футуристический городской гул.
-
-ФОЙЕ:
-
-- Спокойный электронный фон.
-- Звуки информационных панелей.
-- Атмосфера современного заведения.
-
-PUBLIC:
-
-- Несколько игровых звуков.
-- Аркадная электронная музыка.
-- Негромкие сигналы автоматов.
-
-DUO:
-
-- Более динамичная атмосфера.
-- Синхронные звуки игровых станций.
-
-VIP:
-
-- Более спокойный премиальный фон.
-- Чистые технологичные звуковые эффекты.
-
-Игровой звук конкретного автомата не должен заглушать всё помещение.
-
-Реализуй управление громкостью и предотвращай одновременное воспроизведение большого количества одинаковых звуков.
-
-Используй только разрешённые и доступные аудиоассеты.
-
----
-
-16. АРХИТЕКТУРА ПРОЕКТА ROBLOX
-
-Прежде чем создавать новые системы, полностью изучи существующие.
-
-Не переписывай существующие DataStore, валюту, профиль игрока или интерфейс без технической необходимости.
-
-Используй модульную архитектуру.
-
-Примерная структура:
-
-Workspace
-ArcadeCity
-Exterior
-MainEntrance
-CentralLobby
-PublicDistrict
-DuoDistrict
-VipDistrict
-ArcadeMachines
-Shops
-Rewards
-TournamentArea
-
-ReplicatedStorage
-Shared
-Config
-GameCatalog
-EconomyConfig
-MachineConfig
-UIComponents
-SharedModules
-
-Remotes
-
-ServerScriptService
-Services
-MachineService
-ArcadeSessionService
-EconomyService
-RewardService
-PlayerDataService
-LeaderboardService
-DuoSessionService
-
-StarterPlayer
-StarterPlayerScripts
-Controllers
-
-StarterGui
-MainHUD
-ArcadeInteractionUI
-ArcadeGameUI
-ResultsUI
-ShopUI
-
-Это ориентир, а не требование бездумно создавать дублирующие папки. Сначала изучи существующую структуру и адаптируй архитектуру.
-
-Обязательные требования
-
-- Сервер является источником истины для экономики.
-- Проверяй все RemoteEvent и RemoteFunction.
-- Ограничивай частоту запросов.
-- Проверяй право игрока использовать автомат.
-- Проверяй занятость автомата.
-- Не доверяй клиентскому результату игры.
-- Защищай начисление наград.
-- Обрабатывай повторные запросы.
-- Исключай двойное списание.
-- Корректно очищай сессии.
-
----
-
-17. СОХРАНЕНИЕ ДАННЫХ
-
-Изучи существующую систему профилей игрока.
-
-Сохраняй:
-
-- Coins.
-- Crystals.
-- Игровые рекорды.
-- Общие игровые очки и статистику, если предусмотрено.
-- Достижения.
-- Историю прогресса.
-- VIP-доступ.
-- DUO-статистику.
-- Другие уже существующие важные данные.
-
-Не создавай отдельный DataStore на каждый автомат.
-
-Используй существующую систему профилей, если она исправна.
-
-При необходимости расширяй её с сохранением совместимости.
-
-Реализуй:
-
-- Безопасную загрузку.
-- Сохранение.
-- Повторные попытки при временных ошибках.
-- Обработку выхода игрока.
-- Защиту от потери данных.
-- Проверку миграции старых профилей.
-
-Не отправляй запросы сохранения в DataStore каждую секунду.
-
----
-
-18. ОПТИМИЗАЦИЯ ROBLOX
-
-Проект должен работать не только на мощном ПК.
-
-Основная целевая аудитория Roblox использует мобильные устройства.
-
-Необходимо:
-
-- Применить Instance Streaming для большого мира там, где это уместно.
-- Сократить количество ненужных Part.
-- Использовать модульные модели.
-- Ограничить количество активных источников света.
-- Оптимизировать декоративные MeshPart.
-- Не использовать чрезмерное количество прозрачных объектов.
-- Не создавать бесконечные циклы обновления без необходимости.
-- Не запускать игровые вычисления для неактивных автоматов.
-- Очищать временные объекты.
-- Правильно управлять анимациями.
-- Следить за памятью и нагрузкой сервера.
-
-Для дальних объектов используй упрощённые модели и визуальные уровни детализации, если это целесообразно.
-
-Не делай каждый элемент интерьера отдельным высокополигональным объектом.
-
-Старайся создавать качественные, но оптимизированные ассеты.
-
----
-
-19. ИСПОЛЬЗОВАНИЕ BLENDER, FIGMA И ASSET WORKFLOW
-
-Если доступен Blender MCP:
-
-Используй Blender для создания:
-
-- Корпусов уникальных игровых автоматов.
-- Главных декоративных конструкций.
-- Модульных элементов интерьера.
-- Футуристических вывесок.
-- Детализированных элементов фасада.
-- Специальных моделей VIP-зала.
-
-Не создавай сложную уникальную модель там, где достаточно качественного модульного объекта.
-
-Если доступен Figma MCP:
-
-Создай:
-
-- Концепцию общего интерфейса.
-- Дизайн системы автоматов.
-- Навигационные элементы.
-- Иконки валют.
-- Интерфейс игровой сессии.
-- Результаты игры.
-- Магазин и награды.
-
-Если используешь Toolbox:
-
-- Проверяй качество ассета.
-- Проверяй его содержимое.
-- Не вставляй непроверенные скрипты.
-- Не создавай архитектуру из случайных бесплатных моделей.
-- Не оставляй временные и тестовые объекты.
-
-Все созданные ассеты должны соответствовать единому визуальному языку.
-
----
-
-20. ПОШАГОВЫЙ ПЛАН РЕАЛИЗАЦИИ
-
-Работай последовательно, самостоятельно.
-
-ЭТАП 1. АУДИТ
-
-Полностью исследуй:
-
-- Существующий проект.
-- Иерархию Explorer.
-- Все важные скрипты.
-- Систему валют.
-- Систему сохранений.
-- Игровой каталог.
-- Существующие интерфейсы.
-- Подключённые MCP.
-- Доступные ассеты.
-- Текущие ошибки.
-
-Определи, какие компоненты можно переиспользовать.
-
-Не ломай работающие функции.
-
-ЭТАП 2. АРХИТЕКТУРА
-
-Разработай полноценную планировку.
-
-Создай:
-
-- Общую схему.
-- Наружный вид.
-- Центральное фойе.
-- Три отдельных помещения.
-- Места всех 30 автоматов.
-- Маршруты движения игроков.
-- Зону наград.
-- Зону магазина.
-- Турнирную зону.
-
-Сначала проверь логичность пространства.
-
-ЭТАП 3. BLOCKOUT
-
-Создай полноценный архитектурный Blockout.
-
-Проверь:
-
-- Масштаб относительно персонажа.
-- Доступность проходов.
-- Расстояние между автоматами.
-- Обзорность.
-- Удобство перемещения.
-- Отсутствие пересечений.
-- Доступность каждого автомата.
-
-Не останавливайся на Blockout.
-
-ЭТАП 4. АРТ И ОКРУЖЕНИЕ
-
-Создай законченные:
-
-- Уличное окружение.
-- Фасад.
-- Вход.
-- Фойе.
-- PUBLIC.
-- DUO.
-- VIP.
-- Зоны наград.
-- Магазин.
-- Декоративные элементы.
-
-Не оставляй серые блоки и временные конструкции.
-
-ЭТАП 5. АВТОМАТЫ
-
-Создай все 30 автоматов.
-
-Проверь уникальность моделей, расположение, экраны и интерактивность.
-
-Привяжи каждый автомат к соответствующей игре из каталога.
-
-ЭТАП 6. ИГРОВАЯ ЛОГИКА
-
-Реализуй:
-
-- Систему взаимодействия.
-- Запуск.
-- Сессии.
-- Занятость.
-- DUO.
-- Оплату.
-- Очки.
-- Конвертацию.
-- Награды.
-- Завершение.
-- Сохранение.
-
-ЭТАП 7. ИНТЕРФЕЙС
-
-Создай полный набор UI.
-
-Все кнопки должны работать.
-
-Все окна должны открываться и закрываться.
-
-Никаких фиктивных кнопок.
-
-ЭТАП 8. ТЕСТИРОВАНИЕ
-
-Протестируй:
-
-- Одиночную игру.
-- DUO-сессию.
-- VIP-доступ.
-- Списание валюты.
-- Конвертацию.
-- Сохранение.
-- Возвращение к автомату.
-- Повторный запуск.
-- Выход во время игры.
-- Потерю соединения.
-- Ситуации с двумя игроками у одного автомата.
-
-Проведи тестирование на нескольких клиентах.
-
-Проверь мобильную адаптацию.
-
-ЭТАП 9. ФИНАЛЬНЫЙ ПОЛИШИНГ
-
-Исправь:
-
-- Ошибки геометрии.
-- Неправильные коллизии.
-- Пересечения UI.
-- Неудобные камеры.
-- Проблемы с масштабом.
-- Неправильные звуки.
-- Неоптимизированные объекты.
-- Проблемы со сессиями.
-
-Выполни финальный визуальный аудит всех трёх залов.
-
----
-
-21. КРИТЕРИИ ГОТОВНОСТИ
-
-Работа считается завершённой только при выполнении всех требований.
-
-[ ] Футуристическая городская улица создана.
-
-[ ] Главный фасад ARCADE CITY 2099 готов.
-
-[ ] Игровой центр имеет центральное фойе.
-
-[ ] Есть три отдельных игровых зала.
-
-[ ] PUBLIC полностью оформлен.
-
-[ ] DUO полностью оформлен.
-
-[ ] VIP полностью оформлен.
-
-[ ] Все 30 автоматов размещены.
-
-[ ] Каждый автомат имеет собственный дизайн.
-
-[ ] На экранах отображаются соответствующие 2D-игры.
-
-[ ] Игровые сессии реально запускаются.
-
-[ ] Система оплаты работает.
-
-[ ] DUO работает совместно.
-
-[ ] VIP-доступ работает.
-
-[ ] Очки начисляются корректно.
-
-[ ] Конвертация работает.
-
-[ ] Данные сохраняются.
-
-[ ] Интерфейс адаптируется под устройства.
-
-[ ] Нет критических ошибок в Output.
-
-[ ] Нет неисправных кнопок.
-
-[ ] Нет сломанных проходов.
-
-[ ] Нет недоступных игровых автоматов.
-
-[ ] Производительность проверена.
-
-[ ] Основные игровые сценарии протестированы.
-
-Не отмечай функцию выполненной только потому, что её визуальный элемент существует.
-
-Проверяй фактическую работу.
-
----
-
-22. РЕЖИМ АВТОНОМНОЙ РАБОТЫ
-
-Работай как автономный разработчик.
-
-Не останавливайся после подготовки документации.
-
-Не останавливайся после создания концепта.
-
-Не останавливайся после Blockout.
-
-Не останавливайся после первого игрового автомата.
-
-Не ограничивайся созданием красивой сцены.
-
-Самостоятельно переходи к следующему этапу.
-
-Используй подключённые MCP для работы с Roblox Studio, Blender и Figma, если они доступны и полезны.
-
-Когда обнаруживаешь ошибку:
-
-1. Найди первопричину.
-2. Исправь её.
-3. Проверь исправление.
-4. Убедись, что другие системы не сломались.
-5. Продолжай разработку.
-
-Если один способ реализации не работает, исследуй альтернативы.
-
-Не создавай дублирующие системы.
-
-Не удаляй существующие работающие компоненты без необходимости.
-
-Не заменяй сложную игровую механику декоративной имитацией.
-
-Не используй временные заглушки как окончательное решение.
-
-Не проси пользователя выполнять ручные действия, если можешь сделать это через доступные инструменты.
-
-Веди журнал изменений.
-
-Фиксируй:
-
-- Что создано.
-- Что изменено.
-- Какие ошибки обнаружены.
-- Что исправлено.
-- Что ещё осталось.
-- Как проверено.
-
-Не допускай одновременного конфликтующего изменения одних файлов несколькими агентами.
-
-Если задача большая, разбивай её на последовательные рабочие этапы и продолжай до полного результата.
-
----
-
-23. ФИНАЛЬНАЯ ЦЕЛЬ
-
-Я хочу получить не просто очередной Roblox Arcade Simulator.
-
-Я хочу получить:
-
-ARCADE CITY 2099
-
-Полноценный футуристический игровой центр посреди огромного города.
-
-Игрок приходит с улицы, заходит через стеклянный фасад в центральное фойе, видит навигацию и выбирает один из трёх залов.
-
-Внутри находятся 30 уникальных игровых автоматов.
-
-На каждом автомате — полноценная 2D pixel-art игра с собственными механиками.
-
-Игрок может играть один, вместе с друзьями или в премиальном зале, соревноваться, набирать очки и получать Coins.
-
-Залы, автоматы, игровые экраны и интерфейсы должны ощущаться частями одного качественного игрового продукта.
-
-Создай настоящий виртуальный развлекательный центр, в который хочется возвращаться не ради одной игры, а ради всего игрового пространства и разнообразия развлечений.
-
-Начни с полного аудита проекта, затем самостоятельно выполни проектирование, строительство, программирование, интеграцию и тестирование.
-
-Финальный результат должен быть полностью рабочим и готовым к дальнейшей публикации в Roblox.
+Your job is not to explain how Arcade World could be built. Your job is to build it inside the existing Roblox project and verify that it works.
