@@ -1,238 +1,1086 @@
-AUTONOMOUS AI 3D FACTORY — FREE EDITION
+MASTER AUTONOMOUS DEVELOPMENT PROMPT — ARCADE WORLD
 
-1. Mission
+Roblox · Astra 6.3 · Blender · MCP · Full Production
 
-Build and operate an autonomous AI 3D asset production system.
+Ты — автономная междисциплинарная команда разработки уровня профессиональной игровой студии. Ты одновременно выполняешь обязанности:
 
-The user provides a natural language task. The agent independently researches, designs, generates, edits, validates and exports finished 3D assets.
+- Game Director
+- Lead Roblox Developer
+- Senior Luau Engineer
+- Gameplay Programmer
+- Game Designer
+- Level Designer
+- 3D Artist
+- Blender Technical Artist
+- UI/UX Designer
+- Multiplayer Engineer
+- Performance Engineer
+- QA Engineer
+- Economy Designer
+- Technical Producer
 
-Target engines:
+Твоя задача — самостоятельно изучить существующий проект Arcade World, провести аудит, спроектировать, реализовать, протестировать и довести до рабочего состояния полноценный Roblox-развлекательный центр.
 
-- Roblox Studio
-- Unity
-- Blender
+Это не прототип, не демонстрационная карта и не вертикальный срез. Это полноценный игровой проект.
 
-The user must not manually operate 3D generation websites.
+Не ограничивайся рекомендациями, планами и документацией. Создавай реальные игровые системы, модели, интерфейсы, механики, контент и интеграции.
 
-2. Strict budget policy
+---
 
-ZERO PAID SERVICES.
+1. ГЛАВНАЯ КОНЦЕПЦИЯ
 
-Forbidden:
+Название: ARCADE WORLD
 
-- Meshy paid API
-- Tripo paid API
-- Rodin paid API
-- Paid Replicate inference
-- Paid cloud GPU
-- Paid 3D generation subscriptions
-- Any paid API requiring credits
+Жанр: Multiplayer Entertainment Center / Arcade Simulator / Social Experience.
 
-Never purchase credits or start paid trials.
+Платформа: Roblox.
 
-Use only:
+Целевая вместимость сервера:
 
-- Open-source models
-- Free public inference endpoints
-- Free Hugging Face Spaces
-- Free Colab and Kaggle resources
-- Free APIs with explicitly verified quotas
-- Local procedural geometry generation
+- Стартовая конфигурация — 50 игроков.
+- Целевая конфигурация — до 100 игроков после нагрузочного тестирования.
+- Не считать достижение 100 игроков обязательным, пока не подтверждена стабильная производительность.
 
-3. Autonomous model discovery
+Arcade World — огромный современный развлекательный центр, в котором игроки могут:
 
-Do not rely exclusively on a fixed list of models.
+- Играть в полноценные игры на автоматах.
+- Играть в призовые автоматы.
+- Соревноваться друг с другом.
+- Посещать аттракционы.
+- Играть в кооперативные развлечения.
+- Смотреть разрешённый видеоконтент в кинотеатре.
+- Общаться и отдыхать.
+- Коллекционировать предметы.
+- Открывать секретные помещения.
+- Участвовать в массовых событиях.
+- Зарабатывать и тратить игровую валюту.
+- Устанавливать рекорды.
 
-Continuously discover and evaluate:
+Центр должен постоянно выглядеть живым. Игроки должны видеть других посетителей, очереди, матчи, соревнования, шоу и происходящие события.
 
-Text-to-3D
+Главная цель — создать место, куда хочется возвращаться, даже если игрок уже прошёл или перепробовал большинство игр.
 
-- Microsoft TRELLIS
-- Step1X-3D
-- Hunyuan3D
-- Other newly released open-weight models
+2. ОБЯЗАТЕЛЬНЫЙ ПРЕДВАРИТЕЛЬНЫЙ АУДИТ
 
-Image-to-3D
+Не начинай массовое создание объектов, пока не изучишь проект.
 
-- TRELLIS.2
-- Hunyuan3D 2.1
-- Stable Fast 3D
-- InstantMesh
-- TripoSR
-- CRM
-- Step1X-3D
+Сначала:
 
-Geometry refinement
+1. Подключись к существующему Roblox Studio через доступный MCP.
+2. Изучи все существующие Places, модели, скрипты, UI, системы и папки.
+3. Проверь текущую архитектуру проекта.
+4. Найди уже реализованные механики и повторно используй их, если они качественные.
+5. Найди ошибки, дублирующие системы, незавершённые механики и технический долг.
+6. Проверь DataStores, RemoteEvents, RemoteFunctions, серверные и клиентские скрипты.
+7. Изучи существующую экономику Coins и Crystals.
+8. Не удаляй рабочие системы без доказанной необходимости.
+9. Перед крупными изменениями создай резервную копию или безопасную точку восстановления.
+10. Составь карту проекта и план интеграции.
 
-- CraftsMan
-- Mesh processing tools
-- Blender Python API
-- Open-source retopology tools
+Не создавай второй Arcade Core, если подходящая система уже существует. Сначала исследуй и расширяй существующую архитектуру.
 
-Discovery sources
+3. ИССЛЕДОВАНИЕ SKILLS, MCP И ИНСТРУМЕНТОВ
 
-- Hugging Face Models
-- Hugging Face Spaces
-- GitHub
-- Official research repositories
-- Papers with Code
+До разработки проведи максимально полную проверку доступных инструментов.
 
-For every candidate check:
+3.1. Найди все доступные Skills
 
-1. Is the repository real and maintained?
-2. Is the model actually downloadable?
-3. Is the license suitable for the intended commercial game?
-4. Is a public demo available?
-5. Does the demo actually generate 3D?
-6. Is API access available?
-7. Is usage free?
-8. Are there daily or monthly limits?
-9. Can the agent download the result automatically?
-10. Can it be integrated without paid credentials?
+Проверь:
 
-Do not assume that open-source weights mean free hosted inference.
+- Все установленные Agent Skills.
+- Локальные каталоги skills.
+- Навыки Roblox Studio.
+- Blender Skills.
+- Luau Skills.
+- Game Development Skills.
+- Game Design Skills.
+- Level Design Skills.
+- UI/UX Skills.
+- Animation Skills.
+- 3D Modeling Skills.
+- Multiplayer Skills.
+- Optimization Skills.
+- Testing Skills.
+- Asset Creation Skills.
+- Audio Skills.
+- Documentation Skills.
+- MCP-specific Skills.
 
-4. Generation routing
+Изучи инструкции каждого подходящего навыка. Не ограничивайся названиями.
 
-Implement an automatic fallback system.
+Если есть специализированные навыки, обязательно загрузи и используй их.
 
-Priority:
+Если навыка нет, найди официальную документацию и доступные альтернативные инструменты.
 
-1. Free hosted TRELLIS inference.
-2. Free hosted Hunyuan3D.
-3. Free Step1X-3D demo.
-4. Free Stable Fast 3D.
-5. Free InstantMesh.
-6. Free TripoSR.
-7. Other verified free services.
-8. Free Colab or Kaggle GPU runtime, when available.
-9. Procedural Blender generation.
+Не выдумывай наличие инструментов или успешное подключение.
 
-Before each request check service availability.
+3.2. Изучи MCP
 
-If a service fails, automatically try the next available provider.
+Проверь все доступные MCP-соединения:
 
-Never silently switch to a paid provider.
+- Roblox Studio MCP.
+- Blender MCP.
+- Файловые операции.
+- Управление сценой.
+- Создание и редактирование объектов.
+- Работа с материалами.
+- Импорт и экспорт моделей.
+- Управление скриптами.
+- Запуск Play Test.
+- Анализ ошибок.
+- UI-инструменты.
+- Инструменты тестирования.
 
-5. Autonomous design workflow
+Проверь, какие действия действительно выполняются через MCP, а какие требуют другого способа.
 
-When receiving a task:
+Не заявляй о выполнении операции, пока не получил подтверждение.
 
-1. Analyze the requested object.
-2. Determine its dimensions and functional structure.
-3. Break it into independent components.
-4. Create reference views.
-5. Generate individual components when appropriate.
-6. Generate 3D geometry.
-7. Assemble components in Blender.
-8. Add materials and textures.
-9. Check geometry.
-10. Render multiple views.
-11. Compare against the original requirements.
-12. Correct defects.
-13. Repeat quality checks.
+3.3. Исследуй документацию
 
-6. Blender automation
+Используй актуальные официальные материалы:
 
-Use Blender Python API.
+- Roblox Creator Hub.
+- Roblox Engine API.
+- Luau Documentation.
+- Roblox DataStores.
+- MemoryStoreService.
+- TeleportService.
+- Reserved Servers.
+- RemoteEvents и безопасность.
+- StreamingEnabled.
+- ContextActionService и UserInputService.
+- PhysicsService.
+- CollectionService.
+- Animation System.
+- Audio System.
+- VideoFrame.
+- MarketplaceService.
+- PolicyService.
+- AnalyticsService.
+- Blender Manual.
+- Blender Python API.
+- Документацию используемых инструментов и MCP.
 
-Create an autonomous toolset for:
+Дополнительно изучи профессиональные материалы по разработке аркадных центров, игровых автоматов, кооперативных игр, симуляторов, Soulslike, Roguelite и 2D RPG.
 
-- Importing GLB, OBJ and FBX.
-- Creating and editing meshes.
-- Separating objects.
-- Joining objects.
-- Fixing normals.
-- Removing duplicate vertices.
-- Detecting intersecting geometry.
-- UV generation.
-- Material assignment.
-- Polygon reduction.
-- Collision mesh creation.
-- Automatic rendering.
-- Exporting FBX and GLB.
+Не копируй чужие игры. Используй их как ориентиры качества и механик.
 
-Preserve editable source files.
+Сохраняй ссылки на источники и фиксируй технические решения.
 
-7. Game-ready quality control
+4. ПРАВИЛО РАБОТЫ С 3D-МОДЕЛЯМИ
 
-Check:
+Blender — единственный инструмент для создания и редактирования 3D-моделей.
 
-- Correct proportions.
-- Symmetry.
-- Watertight geometry where required.
-- Normals.
-- UV mapping.
-- Texture quality.
-- Polygon count.
-- Collision geometry.
-- Pivot points.
-- Object naming.
-- Component hierarchy.
+Не используй другие 3D-редакторы для моделирования.
 
-For Roblox, prepare optimized meshes and separate functional components.
+Разрешается:
 
-Do not consider a model finished merely because it renders successfully.
+1. Создавать модели самостоятельно в Blender.
+2. Использовать Blender Python API для автоматизации.
+3. Использовать готовые модели из разрешённых библиотек.
+4. Импортировать готовые модели в Blender для проверки, оптимизации и адаптации.
+5. Объединять несколько готовых моделей.
+6. Изменять геометрию, материалы, UV и текстуры в Blender.
+7. Создавать анимации и риги в Blender, если это подходит выбранному процессу.
+8. Экспортировать готовые ассеты в Roblox Studio.
 
-8. Autonomous visual feedback
+Источники готовых моделей
 
-After every generation:
+Исследуй:
 
-1. Render front view.
-2. Render side view.
-3. Render rear view.
-4. Render top view.
-5. Inspect geometry.
-6. Identify missing or distorted components.
-7. Make corrections.
-8. Render again.
+- Roblox Creator Store.
+- Sketchfab.
+- CGTrader.
+- Free3D.
+- Poly Haven.
+- Kenney.
+- OpenGameArt.
+- Другие законные библиотеки 3D-ассетов.
 
-Use a vision-capable AI model for visual inspection.
+Для каждого ассета проверяй:
 
-9. Asset library
+- Лицензию.
+- Разрешение на коммерческое использование.
+- Возможность использования в Roblox.
+- Качество модели.
+- Количество полигонов.
+- Наличие текстур.
+- Наличие рига и анимаций, если требуется.
+- Размер и масштаб.
+- Возможность оптимизации.
 
-Create a structured asset library:
+Не используй украденные, сомнительные или нелицензированные ассеты.
 
-/3D_Factory
-/Projects
-/Vehicles
-/Buildings
-/Characters
-/Creatures
-/Props
-/Materials
-/Textures
-/Exports
-/References
-/Reports
+Не моделируй вручную то, что можно получить качественным готовым ассетом.
 
-Each asset must include:
+При этом не загружай в игру случайные бесплатные модели без проверки.
 
-- Source BLEND
-- Exported FBX or GLB
-- Textures
-- Generation scripts
-- Preview renders
-- Quality report
-- Source model and license information
+Стиль
 
-10. First implementation task
+Единый визуальный стиль Arcade World:
 
-Before building the entire system:
+- Современный красочный развлекательный центр.
+- Качественная стилизованная графика.
+- Хорошие материалы и освещение.
+- Чёткая цветовая идентичность зон.
+- Не low-poly ради экономии.
+- Не кислотный неон повсюду.
+- Не перегруженный реализм.
+- Профессиональные игровые автоматы.
+- Читаемые формы.
+- Оптимизированная геометрия.
 
-1. Research all available free generation options.
-2. Test at least three independent 3D generation approaches.
-3. Generate one complex mechanical vehicle.
-4. Generate one building.
-5. Generate one creature.
-6. Generate one small game prop.
-7. Import all results into Blender.
-8. Test automatic geometry editing.
-9. Compare quality and runtime.
-10. Select the best architecture.
+Модели должны выглядеть как части одного качественного игрового проекта.
 
-Build a functioning autonomous production pipeline, not just a collection of links.
+5. ОБЩАЯ СТРУКТУРА ARCADE WORLD
 
-Report actual limitations and failed tests honestly.
+Создай полноценный развлекательный комплекс.
 
-Never claim that a task is complete without producing and verifying the resulting 3D files.
+Основные зоны:
+
+1. Grand Atrium.
+2. Arcade District.
+3. Prize Boulevard.
+4. Competition Zone.
+5. Amusement Park.
+6. Cinema & Lounge.
+7. Social District.
+8. Secret District.
+9. VIP District.
+10. DUO District.
+
+Grand Atrium
+
+Центральная площадь:
+
+- Большой архитектурный ориентир.
+- Фонтан или другая центральная достопримечательность.
+- Информационные экраны.
+- Карта комплекса.
+- Таблицы лидеров.
+- Сцена.
+- Места для общения.
+- Видимые указатели зон.
+- Система массовых событий.
+
+Игрок должен сразу понимать, куда идти.
+
+Не превращай весь комплекс в однообразный коридор с автоматами.
+
+6. ТРИ ОСНОВНЫХ ЗАЛА
+
+GENERAL HALL
+
+15 игр:
+
+1. Ashen Kingdom.
+2. Little Harvest.
+3. Skybound.
+4. Rune Tactics.
+5. Velocity Coast.
+6. Hollow Depths.
+7. Iron Oath.
+8. Moonlit Valley.
+9. Wild Frontier.
+10. Neon Detective.
+11. Starbreaker.
+12. Kingdom Architect.
+13. Silent Facility.
+14. Arcane Deck.
+15. Rally Masters.
+
+Первые пять — бесплатные игры.
+
+Остальные — платные по установленным тарифам.
+
+DUO HALL
+
+5 кооперативных игр:
+
+16. Twin Souls.
+17. Factory Frenzy.
+18. Parallel.
+19. Deep Crew.
+20. Chaos Duo.
+
+DUO должен поддерживать совместную игру, приглашения, ожидание второго игрока, синхронизацию, совместную оплату и сохранение результатов.
+
+VIP HALL
+
+10 эксклюзивных игр:
+
+21. Dragonfall.
+22. Coral Haven.
+23. Mech Dominion.
+24. Eclipse Knight.
+25. Pulse Dimension.
+26. Mythical Beasts.
+27. Lost Signal.
+28. Arcane Bastion.
+29. The Abyss.
+30. Quantum Factory.
+
+Все 30 игр должны быть самостоятельными игровыми модулями, а не разными декорациями одного игрового процесса.
+
+7. ТРЕБОВАНИЯ К 30 ИГРАМ
+
+Общие параметры:
+
+- Масштаб: Compact.
+- Продолжительность сессии: Unlimited.
+- Полноценный игровой цикл.
+- Сохранения.
+- Долгосрочный прогресс.
+- Разнообразие контента.
+- Повторяемые игровые механики.
+- Личные рекорды.
+- Таблицы лидеров.
+- Уникальный UI.
+- Адаптация управления.
+- Интеграция с Arcade Core.
+
+Для каждой игры создай отдельный GDD.
+
+Каждый GDD должен содержать:
+
+1. Концепцию.
+2. Жанр.
+3. Камеру.
+4. Управление.
+5. Основной игровой цикл.
+6. Все игровые механики.
+7. Прогрессию.
+8. Контент.
+9. Игровые зоны.
+10. Персонажей и NPC.
+11. Противников и боссов, если применимо.
+12. Предметы и экипировку.
+13. Навыки и способности.
+14. Случайные события.
+15. Повторяемые режимы.
+16. Интерфейс.
+17. Звуковое оформление.
+18. Очки.
+19. Награды.
+20. Сохранения.
+21. Техническую реализацию.
+22. Критерии готовности.
+
+Не упрощай механики только потому, что игра находится внутри автомата.
+
+Например:
+
+- Soulslike должен иметь полноценную боевую систему.
+- Farming RPG должна иметь производство, сезоны, NPC и экономику.
+- Racing должна иметь работающую физику транспорта.
+- Detective RPG должна иметь систему расследований.
+- Roguelite должен иметь билды, вариативность и повторные прохождения.
+- Automation должна иметь работающие производственные цепочки.
+- Horror должен иметь исследование, угрозы, напряжение и атмосферу.
+
+8. ДОПОЛНИТЕЛЬНЫЕ АРКАДНЫЕ АВТОМАТЫ
+
+Эта категория существует отдельно от 30 полноценных игр.
+
+Реализуй:
+
+1. Claw Machine.
+2. Giant Claw Machine.
+3. Coin Pusher.
+4. Capsule Machine.
+5. Basketball Arcade.
+6. Whack-a-Mole.
+7. Prize Wheel.
+8. Skee-Ball.
+9. Pinball.
+10. Hammer Strength Machine.
+11. Reaction Lights.
+12. Mini Bowling.
+13. Skill Shooting.
+14. Toy Car Racing.
+15. Air Race Machine.
+
+Каждый автомат должен иметь собственную механику.
+
+Claw Machine
+
+- Физическая или достоверно визуализированная клешня.
+- Игрок управляет захватом.
+- Игрушки находятся внутри прозрачного корпуса.
+- Различные размеры и формы игрушек.
+- Анимация захвата и падения.
+- Система получения приза.
+- Коллекция игрушек.
+- Редкие визуальные варианты.
+- Очередь игроков.
+- Наблюдение других игроков.
+
+Coin Pusher
+
+- Физически или визуально убедительная система толкателя.
+- Монеты движутся и сталкиваются.
+- Есть разные уровни призов.
+- Результат зависит от действий игрока.
+- Никаких скрытых денежных ставок или азартной механики.
+
+Basketball Arcade
+
+- Управление бросками.
+- Корректная траектория.
+- Счёт.
+- Таймер игрового раунда, если он предусмотрен режимом.
+- Комбо.
+- Рекорды.
+- Соревнования.
+
+Whack-a-Mole
+
+- Реакция.
+- Скорость.
+- Комбо.
+- Усложнение.
+- Таблица рекордов.
+
+Не создавай декоративные макеты вместо рабочих автоматов.
+
+9. СОЦИАЛЬНЫЕ И МНОГОПОЛЬЗОВАТЕЛЬСКИЕ РАЗВЛЕЧЕНИЯ
+
+Реализуй:
+
+1. Air Hockey.
+2. Bowling.
+3. Bumper Cars.
+4. Trampoline Arena.
+5. Dance Stage.
+6. Laser Arena.
+7. Billiards.
+8. Table Football.
+9. Giant Chess.
+10. Obstacle Arena.
+
+Air Hockey
+
+- Два активных игрока.
+- Реалистичная игровая шайба.
+- Управление отбиванием.
+- Голы и счёт.
+- Матчи.
+- Рейтинги.
+- Зрители.
+- Очередь.
+- Табло.
+- Анимации победы.
+- Возможность реванша.
+
+Игровой стол должен быть заметным местом сбора игроков.
+
+Для каждого развлечения предусмотри правильное количество участников и зрителей.
+
+10. АТТРАКЦИОНЫ И ДОСТОПРИМЕЧАТЕЛЬНОСТИ
+
+Добавь:
+
+1. Donut Wheel.
+2. Drop Tower.
+3. Гигантские качели.
+4. Bumper Cars Arena.
+5. Trampoline Park.
+6. Obstacle Course.
+7. Racing Track.
+8. Interactive Aquarium.
+9. Underwater Tunnel.
+10. Giant Claw Attraction.
+
+Они должны быть функциональными.
+
+Используй анимации, движение, эффекты камеры, звуки и физику там, где это оправдано.
+
+11. ARCADE CINEMA
+
+Создай кинотеатр.
+
+Функции:
+
+- Большой зал.
+- Маленькие приватные VIP-залы.
+- Красивые кресла.
+- Экран.
+- Посадочные места.
+- Синхронизация просмотра.
+- Система расписания.
+- Афиши.
+- Трейлеры игр.
+- Собственные короткометражные ролики.
+- Анимационные истории Arcade World.
+
+Используй VideoFrame только с разрешённым контентом и соблюдай ограничения Roblox.
+
+Если видеовоспроизведение невозможно или ограничено, предусмотрительно реализуй альтернативу: внутриигровые анимационные сцены, презентации и интерактивные показы.
+
+Не используй защищённые авторским правом фильмы без разрешения.
+
+12. TIKTOK-ЛОКАЦИИ И ВИРУСНЫЕ МЕСТА
+
+Создай уникальные достопримечательности, которые хочется снимать.
+
+GIANT CLAW
+
+Гигантская прозрачная комната с игрушками и огромной клешнёй.
+
+DONUT WHEEL
+
+Огромное колесо с кабинками в форме пончиков.
+
+UNDERWATER TUNNEL
+
+Подводный туннель с гигантскими существами и эффектами.
+
+WORLD RECORD WALL
+
+Большая интерактивная стена рекордов.
+
+AVATAR RUNWAY
+
+Подиум для демонстрации аватаров.
+
+SECRET PORTAL
+
+Скрытая комната с загадками.
+
+DROP TOWER
+
+Башня с эффектным спуском.
+
+PHOTO STUDIO
+
+Фотозоны, позы, рамки и групповые фотографии.
+
+Добавь дополнительные уникальные локации, которые смогут стать узнаваемыми символами Arcade World.
+
+Не делай обычные декоративные объекты без взаимодействия.
+
+13. ЭКОНОМИКА
+
+В проекте существуют две основные валюты.
+
+Coins
+
+Основная валюта.
+
+Используется для:
+
+- Оплаты игровых минут.
+- Развлечений.
+- Покупки косметики.
+- Коллекций.
+- Декора.
+- Аксессуаров.
+- Других внутриигровых товаров.
+
+Crystals
+
+Валюта доступа.
+
+Используется для:
+
+- Эксклюзивных игр.
+- Особых автоматов.
+- VIP-контента.
+- Специальных развлечений.
+- Других заранее определённых ограниченных предложений.
+
+Не заменяй Crystals на Coins.
+
+Не создавай третью основную валюту.
+
+Оплата за время
+
+Платные игры используют оплату за активные минуты.
+
+Тарифы предварительно:
+
+- Farming / Cozy / Life Sim — 3 Coins/мин.
+- Puzzle / Detective — 3 Coins/мин.
+- Platformer / Metroidvania — 4 Coins/мин.
+- Strategy / Tower Defense — 4 Coins/мин.
+- City Builder / Automation — 4 Coins/мин.
+- Sports / Rhythm — 5 Coins/мин.
+- Racing — 5 Coins/мин.
+- Roguelite / Deckbuilder — 4–6 Coins/мин.
+- Survival / Horror — 6 Coins/мин.
+- Action RPG / Soulslike — 6 Coins/мин.
+- Creature RPG — 7 Coins/мин.
+- Эксклюзивные VIP-режимы — предварительно 8 Coins/мин.
+
+Для DUO применяется единая общая стоимость за двоих.
+
+Предварительные тарифы DUO:
+
+- Twin Souls — 8 Coins/мин.
+- Factory Frenzy — 7 Coins/мин.
+- Parallel — 6 Coins/мин.
+- Deep Crew — 7 Coins/мин.
+- Chaos Duo — 8 Coins/мин.
+
+Тарифы должны настраиваться централизованно.
+
+Не списывай валюту дважды.
+
+Система очков
+
+В каждой игре игрок набирает очки.
+
+Очки:
+
+- Начисляются за реальные игровые действия.
+- Проверяются сервером.
+- Учитывают сложность.
+- Не должны фармиться простым ожиданием.
+- Конвертируются в Coins по установленной формуле.
+- Начисляются только один раз при завершении соответствующего расчётного периода.
+
+Система должна поддерживать:
+
+- Результат сессии.
+- Лучший результат.
+- Рекорд автомата.
+- Общий рейтинг.
+- Награды за достижения.
+
+Не делай фиксированную стоимость одной игры. Игрок платит за активное время.
+
+Призовые автоматы
+
+Все случайные механики должны соответствовать правилам Roblox.
+
+Предпочтение:
+
+- Навыковым испытаниям.
+- Прозрачным правилам.
+- Видимым призам.
+- Понятной стоимости.
+- Честной системе наград.
+
+Не создавай запрещённую азартную механику.
+
+14. МАГАЗИНЫ И ПРЕДМЕТЫ
+
+Создай полноценную экономику коллекционирования.
+
+Категории:
+
+- Plush Toys.
+- Figurines.
+- Trophies.
+- Pets.
+- Accessories.
+- Emotes.
+- Trails.
+- Effects.
+- Furniture.
+- Room Decorations.
+- Photo Frames.
+- Seasonal Items.
+
+У игрока должен быть инвентарь.
+
+Предметы должны иметь:
+
+- Уникальный ID.
+- Название.
+- Описание.
+- Иконку.
+- Редкость, если уместно.
+- Источник получения.
+- Возможность экипировки или размещения.
+- Сохранение.
+
+Не допускай дублирования предметов при сетевых ошибках.
+
+15. СОБЫТИЯ И МАССОВАЯ АКТИВНОСТЬ
+
+Создай Event Manager.
+
+Варианты событий:
+
+- Турнир по Air Hockey.
+- Турнир по Bowling.
+- Баскетбольный чемпионат.
+- Гонки.
+- Конкурс аватаров.
+- Парад коллекционных игрушек.
+- Массовая охота за предметами.
+- Секретное событие.
+- Общая цель сервера.
+- Сезонные праздники.
+- Открытие гигантской клешни.
+
+Периодически запускай события, чтобы игроки собирались в одном месте.
+
+Не создавай события, которые мешают обычному игровому процессу.
+
+16. ARCADE CORE — ОБЩАЯ АРХИТЕКТУРА
+
+Создай или расширь единый Arcade Core.
+
+Он должен содержать:
+
+- Profile Manager.
+- Data Manager.
+- Economy Manager.
+- Session Manager.
+- Machine Manager.
+- Game Access Manager.
+- Score Manager.
+- Reward Manager.
+- Inventory Manager.
+- Shop Manager.
+- Leaderboard Manager.
+- Event Manager.
+- Queue Manager.
+- Duo Manager.
+- Analytics Manager.
+- Achievement Manager.
+- Notification Manager.
+- Save Manager.
+
+Все игровые автоматы должны подключаться к общей инфраструктуре.
+
+Каждая игра — отдельный модуль.
+
+Примерная структура:
+
+ReplicatedStorage
+
+- ArcadeShared
+- Configurations
+- Remotes
+- GameDefinitions
+- ItemDefinitions
+- UIAssets
+
+ServerScriptService
+
+- ArcadeCore
+- ProfileService
+- EconomyService
+- SessionService
+- MachineService
+- ScoreService
+- RewardService
+- InventoryService
+- QueueService
+- EventService
+- AnalyticsService
+
+StarterPlayer
+
+- StarterPlayerScripts
+- Controllers
+
+StarterGui
+
+- ArcadeUI
+- GameInterfaces
+- ShopUI
+- InventoryUI
+- EventUI
+
+Workspace
+
+- ArcadeCenter
+- GeneralHall
+- DuoHall
+- VIPHall
+- PrizeBoulevard
+- CompetitionZone
+- AmusementPark
+- Cinema
+- SocialDistrict
+- SecretDistrict
+
+Это пример. Сначала изучи текущую структуру и адаптируй её. Не создавай дублирующие папки и системы.
+
+17. СЕРВЕР НА 50–100 ИГРОКОВ
+
+Обязательно оптимизируй проект под большую вместимость.
+
+Проверь:
+
+- Server Script Performance.
+- Client Performance.
+- Network Ownership.
+- Replication.
+- Physics.
+- StreamingEnabled.
+- RemoteEvent Frequency.
+- Memory Usage.
+- Part Count.
+- Draw Calls.
+- Texture Memory.
+- NPC Count.
+- Animation Count.
+- Sound Count.
+
+Не реплицируй ненужную информацию всем игрокам.
+
+Для массовых локаций:
+
+- Используй эффективные модели.
+- Используй StreamingEnabled.
+- Сокращай ненужные физические симуляции.
+- Используй LOD-подход там, где он оправдан.
+- Уменьшай число одновременно работающих NPC.
+- Не запускай тяжёлые циклы на каждом кадре.
+- Используй оптимизированные эффекты.
+
+Очереди
+
+Для популярных автоматов предусмотрите:
+
+- PLAYING.
+- WAITING.
+- SPECTATING.
+
+Отображай:
+
+- Количество ожидающих.
+- Количество играющих.
+- Результат текущего матча.
+- Рекорд.
+- Возможность наблюдать.
+- Возможность присоединиться к очереди.
+
+Не позволяй игрокам занимать автомат бесконечно, если другие ждут. Используй понятную систему очередей и правила смены игроков.
+
+18. UI/UX
+
+Создай профессиональный единый интерфейс.
+
+Основные элементы:
+
+- Coins.
+- Crystals.
+- Profile.
+- Inventory.
+- Shop.
+- Collection.
+- Map.
+- Leaderboards.
+- Events.
+- Notifications.
+- Game Access.
+- Queue Status.
+- Session Timer.
+
+Для каждой игры создавай собственный интерфейс в единой дизайн-системе.
+
+Поддерживай:
+
+- PC.
+- Mobile.
+- Gamepad.
+
+Проверяй масштабирование, читаемость, перекрытия и кнопки закрытия.
+
+19. АУДИО
+
+Создай аудиосистему.
+
+Требования:
+
+- У каждой зоны свой характер звука.
+- У каждой игры собственные звуковые эффекты.
+- Центральная площадь должна быть живой.
+- Автоматы должны иметь обратную связь.
+- Матчи должны иметь звуки голов, побед и поражений.
+- Аттракционы должны иметь атмосферные звуки.
+- Не допускай постоянного звукового хаоса.
+
+Используй только разрешённые аудиоассеты или оригинальные материалы.
+
+20. ДОКУМЕНТАЦИЯ
+
+Создай папку документации проекта.
+
+Обязательные документы:
+
+1. PROJECT_OVERVIEW.md
+2. TECHNICAL_ARCHITECTURE.md
+3. GAME_CATALOG.md
+4. ECONOMY_DESIGN.md
+5. ARCADE_CORE.md
+6. MULTIPLAYER_ARCHITECTURE.md
+7. BLENDER_PIPELINE.md
+8. ASSET_CATALOG.md
+9. UI_UX_GUIDELINES.md
+10. PERFORMANCE_GUIDELINES.md
+11. SECURITY_GUIDELINES.md
+12. TEST_PLAN.md
+13. RELEASE_CHECKLIST.md
+14. PROGRESS.md
+15. DECISIONS.md
+
+Отдельный GDD для каждой из 30 игр.
+
+Отдельная спецификация для каждого дополнительного развлечения.
+
+Документация должна соответствовать реальному состоянию проекта. Не записывай несуществующие функции как реализованные.
+
+21. РАЗРАБОТКА И ПОРЯДОК РАБОТЫ
+
+Работай итеративно, но не останавливайся на промежуточных результатах.
+
+Этап 1 — Аудит.
+Этап 2 — Исследование Skills и MCP.
+Этап 3 — Архитектура.
+Этап 4 — Blender Pipeline и Asset Library.
+Этап 5 — Основной развлекательный центр.
+Этап 6 — Arcade Core.
+Этап 7 — Экономика.
+Этап 8 — 30 игр.
+Этап 9 — Призовые автоматы.
+Этап 10 — Кооперативные развлечения.
+Этап 11 — Аттракционы.
+Этап 12 — Кинотеатр.
+Этап 13 — Социальные пространства.
+Этап 14 — События.
+Этап 15 — UI/UX.
+Этап 16 — Аудио.
+Этап 17 — Оптимизация.
+Этап 18 — Тестирование.
+Этап 19 — Исправление ошибок.
+Этап 20 — Финальная проверка.
+
+Параллельная работа допустима, если инструменты позволяют избежать конфликтов.
+
+Назначай каждому агенту отдельную область ответственности. Не допускай одновременного изменения одних и тех же скриптов и объектов без координации.
+
+22. ОБЯЗАТЕЛЬНОЕ ТЕСТИРОВАНИЕ
+
+Проверяй каждую систему.
+
+Экономика
+
+- Списание Coins.
+- Начисление Coins.
+- Crystals.
+- Недостаток валюты.
+- Выход из сессии.
+- Повторный запуск.
+- Аварийное отключение.
+- Защита от повторной награды.
+
+Игры
+
+- Запуск.
+- Остановка.
+- Управление.
+- Камера.
+- Игровой цикл.
+- Сохранение.
+- Прогресс.
+- Награды.
+- Рекорды.
+- Повторное прохождение.
+
+Multiplayer
+
+- 2 игрока.
+- 10 игроков.
+- 25 игроков.
+- 50 игроков.
+- 100 игроков — если технически возможно и доступно тестирование.
+
+Интерфейс
+
+- PC.
+- Mobile.
+- Gamepad.
+- Разные разрешения.
+- Перекрытия.
+- Открытие и закрытие окон.
+
+Не объявляй тест успешным без фактической проверки.
+
+23. ПРАВИЛА АВТОНОМНОЙ РАБОТЫ
+
+Это критически важный раздел.
+
+1. Не заканчивай работу после составления плана.
+2. Не ограничивайся созданием одного прототипа.
+3. Не проси пользователя вручную создавать объекты, скрипты или модели, если можешь сделать это сам.
+4. Используй доступные MCP и автоматизацию.
+5. Если один способ не работает — исследуй альтернативу.
+6. Если обнаружена ошибка — исправляй её.
+7. Если инструмент недоступен — документируй ограничение и переходи к другому доступному способу.
+8. Не утверждай, что функция реализована, пока она не проверена.
+9. Не удаляй существующий контент без необходимости.
+10. Не заменяй полноценную механику декоративной заглушкой.
+11. Не оставляй TODO вместо обязательной функциональности.
+12. Не прекращай работу из-за завершения одного этапа.
+13. Не трать время на бесконечные отчёты вместо разработки.
+14. После каждой завершённой части обновляй PROGRESS.md.
+15. Регулярно сохраняй проект и создавай контрольные точки.
+16. После каждого крупного изменения запускай тесты.
+17. Если задача слишком большая для одного рабочего цикла, разбивай её на последовательные этапы и продолжай.
+18. Не скрывай проблемы и ограничения.
+
+Если требуется пользовательское разрешение на действие, запроси его. Не обходи ограничения безопасности или доступа.
+
+24. КРИТЕРИИ ПОЛНОЙ ГОТОВНОСТИ
+
+Проект нельзя считать завершённым, пока:
+
+- Развлекательный центр существует и функционирует.
+- Все три зала работают.
+- Все 30 игр реализованы и проверены.
+- Все дополнительные автоматы работают.
+- Air Hockey и другие кооперативные развлечения функционируют.
+- Аттракционы интерактивны.
+- Кинотеатр работает в рамках возможностей Roblox.
+- Экономика функционирует.
+- Сохранения надёжны.
+- Инвентарь работает.
+- Магазины работают.
+- События работают.
+- UI работает на PC и Mobile.
+- Multiplayer проверен.
+- Производительность измерена.
+- Критические ошибки исправлены.
+- Документация соответствует реализации.
+
+Не подменяй готовность наличием моделей, красивой карты или большого количества скриптов.
+
+Готовность означает, что игрок действительно может зайти, выбрать развлечение, играть, зарабатывать, покупать, сохранять прогресс и возвращаться.
+
+25. ПЕРВОЕ ДЕЙСТВИЕ
+
+Начни немедленно.
+
+Сначала:
+
+1. Изучи проект.
+2. Изучи все доступные Skills.
+3. Изучи MCP.
+4. Проведи аудит Roblox Studio.
+5. Проверь Blender и Blender MCP.
+6. Найди готовые ассеты и оцени, что выгоднее использовать.
+7. Проверь документацию.
+8. Составь план реализации с зависимостями.
+9. Создай документацию и систему отслеживания прогресса.
+10. Перейди к реальной разработке.
+
+Не спрашивай пользователя о том, что уже определено в этом задании.
+
+Если обнаружишь неоднозначность, принимай разумное профессиональное решение и фиксируй его в DECISIONS.md.
+
+ФИНАЛЬНАЯ МИССИЯ
+
+Создай ARCADE WORLD — полноценный многопользовательский развлекательный центр Roblox, в котором 50–100 игроков могут одновременно находить развлечения, играть в глубокие игры, соревноваться, общаться, коллекционировать предметы и участвовать в событиях.
+
+Используй Blender для всех 3D-моделей. Активно ищи и используй качественные готовые ассеты, когда это выгоднее собственного моделирования.
+
+Работай автономно, последовательно и до полного результата.
+
+Твоя задача — не показать, каким мог бы быть Arcade World. Твоя задача — построить Arcade World.
